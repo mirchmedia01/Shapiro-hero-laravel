@@ -3,6 +3,7 @@
 namespace App\Services;
 
 use App\Models\Post;
+use App\Support\SiteUrl;
 
 class SeoService
 {
@@ -12,19 +13,20 @@ class SeoService
 
     public function forPage(string $title, string $description, ?string $canonicalUrl = null, ?string $image = null): array
     {
-        $url = $canonicalUrl ?: url()->current();
+        $url = SiteUrl::page($canonicalUrl ?: url()->current());
         $canonical = str_ends_with($url, '/') ? $url : $url.'/';
-        $ogImage = $image ? asset($image) : asset($this->defaultImage);
+        $ogImage = SiteUrl::asset($image ?: $this->defaultImage);
+        $base = SiteUrl::base();
 
         $schema = [
             '@context' => 'https://schema.org',
             '@graph' => [
                 [
                     '@type' => 'LegalService',
-                    '@id' => url('/').'/#organization',
+                    '@id' => $base.'/#organization',
                     'name' => 'Adam L. Shapiro & Associates, P.C.',
-                    'url' => url('/'),
-                    'logo' => asset('/assets/media/branding/shapiro-logo.png'),
+                    'url' => $base.'/',
+                    'logo' => SiteUrl::asset('/assets/media/branding/shapiro-logo.png'),
                     'telephone' => '+1-970-742-7476',
                     'priceRange' => '$$$',
                     'address' => [
@@ -51,10 +53,10 @@ class SeoService
                 ],
                 [
                     '@type' => 'WebSite',
-                    '@id' => url('/').'/#website',
-                    'url' => url('/'),
+                    '@id' => $base.'/#website',
+                    'url' => $base.'/',
                     'name' => $this->siteName,
-                    'publisher' => ['@id' => url('/').'/#organization'],
+                    'publisher' => ['@id' => $base.'/#organization'],
                 ],
                 [
                     '@type' => 'WebPage',
@@ -62,7 +64,7 @@ class SeoService
                     'url' => $canonical,
                     'name' => $title,
                     'description' => $description,
-                    'isPartOf' => ['@id' => url('/').'/#website'],
+                    'isPartOf' => ['@id' => $base.'/#website'],
                 ],
             ],
         ];
@@ -84,13 +86,11 @@ class SeoService
 
     public function forPost(Post $post): array
     {
-        $canonical = $post->canonical_url ?: url("/blog/{$post->slug}/");
-        if (! str_ends_with($canonical, '/')) {
-            $canonical .= '/';
-        }
+        // Always self-referencing www, regardless of any stored canonical host.
+        $canonical = SiteUrl::base()."/blog/{$post->slug}/";
         $title = $post->meta_title ?: $post->title.' | Shapiro The Hero';
         $description = $post->meta_description ?: ($post->excerpt ?: substr(strip_tags($post->content), 0, 160));
-        $ogImage = $post->featured_image ? asset($post->featured_image) : asset($this->defaultImage);
+        $ogImage = SiteUrl::asset($post->featured_image ?: $this->defaultImage);
 
         $schema = [
             '@context' => 'https://schema.org',
@@ -112,7 +112,7 @@ class SeoService
                         'name' => 'Adam L. Shapiro & Associates, P.C.',
                         'logo' => [
                             '@type' => 'ImageObject',
-                            'url' => asset('/assets/media/branding/shapiro-logo.png'),
+                            'url' => SiteUrl::asset('/assets/media/branding/shapiro-logo.png'),
                         ],
                     ],
                     'image' => [
@@ -129,13 +129,13 @@ class SeoService
                             '@type' => 'ListItem',
                             'position' => 1,
                             'name' => 'Home',
-                            'item' => url('/'),
+                            'item' => SiteUrl::base().'/',
                         ],
                         [
                             '@type' => 'ListItem',
                             'position' => 2,
                             'name' => 'Blog',
-                            'item' => url('/blog'),
+                            'item' => SiteUrl::base().'/blog/',
                         ],
                         [
                             '@type' => 'ListItem',

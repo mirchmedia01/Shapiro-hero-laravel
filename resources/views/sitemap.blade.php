@@ -10,7 +10,7 @@
 
     @foreach ($posts as $post)
     <url>
-        <loc>{{ rtrim(url('/blog/' . $post->slug), '/') }}/</loc>
+        <loc>{{ \App\Support\SiteUrl::base() }}/blog/{{ $post->slug }}/</loc>
         <lastmod>{{ ($post->updated_at ?? $post->published_at ?? now())->toAtomString() }}</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
@@ -19,7 +19,7 @@
 
     @foreach ($tags as $tag)
     <url>
-        <loc>{{ rtrim(url('/blog/tag/' . $tag->slug), '/') }}/</loc>
+        <loc>{{ \App\Support\SiteUrl::base() }}/blog/tag/{{ $tag->slug }}/</loc>
         <changefreq>weekly</changefreq>
         <priority>0.6</priority>
     </url>

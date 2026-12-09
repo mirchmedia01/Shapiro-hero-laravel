@@ -5,7 +5,7 @@
     <div style="position: relative; overflow: hidden; aspect-ratio: 16/10; min-height: 230px; background-color: #f1f5f9;">
         <a href="{{ route('blog.show', $post->slug) }}" style="display: block; width: 100%; height: 100%;">
             @if($post->featured_image)
-                <img loading="lazy" decoding="async" src="{{ asset(ltrim($post->featured_image, '/')) }}" alt="{{ $post->featured_image_alt ?? $post->title }}" style="width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform 0.4s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" onerror="this.onerror=null;this.src='{{ asset('assets/media/branding/shapiro-logo.png') }}';this.style.objectFit='contain';this.style.background='#0b1b3d';this.style.padding='2rem';">
+                <img loading="lazy" decoding="async" src="{{ \App\Support\SiteUrl::asset($post->featured_image) }}" alt="{{ $post->featured_image_alt ?? $post->title }}" style="width: 100%; height: 100%; object-fit: cover; object-position: center top; transition: transform 0.4s ease;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'" onerror="this.onerror=null;this.src='{{ asset('assets/media/branding/shapiro-logo.png') }}';this.style.objectFit='contain';this.style.background='#0b1b3d';this.style.padding='2rem';">
             @else
                 <img loading="lazy" decoding="async" src="{{ asset('assets/media/branding/shapiro-logo.png') }}" alt="{{ $post->title }}" style="width: 100%; height: 100%; object-fit: contain; padding: 2rem; background: #0b1b3d;">
             @endif

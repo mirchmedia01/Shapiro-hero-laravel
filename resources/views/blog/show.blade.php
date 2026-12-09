@@ -172,7 +172,7 @@
                     {{-- Featured Hero Image --}}
                     @if($post->featured_image)
                     <div style="margin-bottom: 2.5rem; border-radius: 14px; overflow: hidden; border: 1px solid #e2e8f0; box-shadow: 0 4px 12px rgba(0,0,0,0.06);">
-                        <img src="{{ asset(ltrim($post->featured_image, '/')) }}" alt="{{ $post->featured_image_alt ?? $post->title }}" style="width: 100%; height: auto; max-height: 480px; object-fit: cover; display: block;" loading="lazy" onerror="this.onerror=null;this.src='{{ asset('assets/media/branding/shapiro-logo.png') }}';this.style.objectFit='contain';this.style.background='#0b1b3d';this.style.padding='3rem';">
+                        <img src="{{ \App\Support\SiteUrl::asset($post->featured_image) }}" alt="{{ $post->featured_image_alt ?? $post->title }}" style="width: 100%; height: auto; max-height: 480px; object-fit: cover; display: block;" loading="lazy" onerror="this.onerror=null;this.src='{{ asset('assets/media/branding/shapiro-logo.png') }}';this.style.objectFit='contain';this.style.background='#0b1b3d';this.style.padding='3rem';">
                     </div>
                     @endif
 

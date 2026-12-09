@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Support\SiteUrl;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
@@ -57,13 +58,23 @@ class Post extends Model
             return $value;
         }
 
-        $replacement = '<a href="https://shapirothehero.com" target="_blank" rel="noopener noreferrer" class="blog-site-url">https://shapirothehero.com</a>';
+        $replacement = '<a href="https://www.shapirothehero.com" target="_blank" rel="noopener noreferrer" class="blog-site-url">https://www.shapirothehero.com</a>';
 
-        return preg_replace(
+        $value = preg_replace(
             '/<a\s+href="[^"]*(?:\/|\/\?utm_source=[^"]*)">\s*(?:<span[^>]*>)?\/(?:<\/span>)?\s*<\/a>/i',
             $replacement,
             $value
         );
+
+        // Strip chatgpt tracking params from internal links, then force www on links and images.
+        $value = preg_replace('#(https?://(?:www\.)?shapirothehero\.com/?)\?utm_source=chatgpt\.com#i', '$1', $value);
+
+        return SiteUrl::www($value);
+    }
+
+    public function getCanonicalUrlAttribute(?string $value): ?string
+    {
+        return SiteUrl::www($value);
     }
 
     public function getEstimatedReadingTimeAttribute(): int

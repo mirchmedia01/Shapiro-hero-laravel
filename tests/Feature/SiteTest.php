@@ -461,7 +461,7 @@ class SiteTest extends TestCase
         $blogPost = $this->get('/blog/what-to-do-after-an-e-bike-or-electric-scooter-accident-in-new-york/');
         $blogPost->assertStatus(200);
         $blogPost->assertSee('Visit the main website');
-        $blogPost->assertSee('https://shapirothehero.com');
+        $blogPost->assertSee('https://www.shapirothehero.com');
         $blogPost->assertDontSee('<a href="/">/</a>', false);
 
         // 3. Blog Inner Page: Redesigned Editorial Layout & Author Profile Box
@@ -519,5 +519,36 @@ class SiteTest extends TestCase
         // 5. Footer social buttons are circular with dedicated styling
         $home->assertSee('footer-social-btn');
         $this->assertStringContainsString('.footer-social-btn', $css);
+    }
+
+    public function test_blog_canonical_schema_ids_and_sitemap_use_www(): void
+    {
+        $post = Post::published()->first();
+        $this->assertNotNull($post);
+
+        $html = $this->get("/blog/{$post->slug}/")->assertStatus(200)->getContent();
+        $this->assertStringContainsString('<link rel="canonical" href="'.\App\Support\SiteUrl::base().'/blog/'.$post->slug.'/">', $html);
+        $this->assertStringNotContainsString('//shapirothehero.com', $html);
+        $this->assertStringNotContainsString('utm_source=chatgpt', $html);
+
+        $home = $this->get('/')->getContent();
+        $this->assertStringContainsString('"@id": "'.\App\Support\SiteUrl::base().'/#organization"', $home);
+        $this->assertStringContainsString('"@id": "'.\App\Support\SiteUrl::base().'/#website"', $home);
+        $this->assertStringNotContainsString('//#', $home);
+
+        $sitemap = $this->get('/sitemap.xml')->getContent();
+        $this->assertStringNotContainsString('//shapirothehero.com', $sitemap);
+        $this->assertStringNotContainsString('%e2%80%91', strtolower($sitemap));
+    }
+
+    public function test_tag_slugs_are_normalized_to_plain_hyphens(): void
+    {
+        $tag = new Tag(['name' => 'x', 'slug' => "e\u{2011}bike-tips"]);
+        $this->assertSame('e-bike-tips', $tag->slug);
+
+        $encoded = new Tag(['name' => 'x', 'slug' => 'e%e2%80%91bike-tips']);
+        $this->assertSame('e-bike-tips', $encoded->slug);
+
+        $this->get('/blog/tag/e-bike-accident-compensation-tips-new-york/')->assertStatus(200);
     }
 }

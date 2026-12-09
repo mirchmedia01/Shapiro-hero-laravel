@@ -4,13 +4,14 @@ namespace App\Http\Controllers;
 
 use App\Models\Post;
 use App\Models\Tag;
+use App\Support\SiteUrl;
 use Illuminate\Http\Response;
 
 class SitemapController extends Controller
 {
     public function index(): Response
     {
-        $baseUrl = rtrim(url('/'), '/');
+        $baseUrl = SiteUrl::base();
 
         $staticUrls = [
             ['loc' => $baseUrl.'/', 'priority' => '1.0', 'changefreq' => 'weekly'],
