@@ -527,7 +527,7 @@
     <div class="container">
         <div class="responsive-two-col ratio-1-11" style="align-items: stretch; gap: 3.5rem; background: linear-gradient(135deg, #1e3a8a 0%, #0b1b3d 100%); border-radius: var(--radius-2xl); padding: 3.5rem 3rem; color: #ffffff; box-shadow: var(--shadow-xl); position: relative; overflow: hidden;">
             {{-- Subtle Hero Shield Watermark --}}
-            <img src="{{ asset('assets/media/branding/shapiro-badge-round.png') }}" alt="" aria-hidden="true" style="position: absolute; right: -40px; bottom: -40px; width: 320px; height: 320px; opacity: 0.05; filter: grayscale(100%) brightness(200%); pointer-events: none;">
+            <img src="{{ asset('assets/media/branding/shapiro-badge-round.png') }}" alt="Adam L. Shapiro &amp; Associates round badge" aria-hidden="true" style="position: absolute; right: -40px; bottom: -40px; width: 320px; height: 320px; opacity: 0.05; filter: grayscale(100%) brightness(200%); pointer-events: none;">
 
             <div style="display: flex; flex-direction: column; justify-content: center;">
                 <div style="display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.25); padding: 0.35rem 0.9rem; border-radius: var(--radius-full); margin-bottom: 1rem; width: fit-content !important; max-width: max-content !important; align-self: flex-start !important;">
@@ -965,7 +965,7 @@
                             <div class="client-card-user">
                                 <div class="client-avatar-wrap">
                                     <img src="{{ asset('assets/media/clients/james-anderson.jpg') }}" alt="James Anderson review avatar" loading="lazy">
-                                    <img src="{{ asset('assets/media/clients/client-avatar-vt.png') }}" alt="" style="display:none;" loading="lazy">
+                                    <img src="{{ asset('assets/media/clients/client-avatar-vt.png') }}" alt="Client avatar" style="display:none;" loading="lazy">
                                 </div>
                                 <div class="client-author-info">
                                     <h3 class="client-card-author">James Anderson</h3>

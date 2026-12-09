@@ -7,6 +7,10 @@
     {{-- SEO Standards --}}
     @include('partials.seo')
 
+    {{-- Favicon (from shapiro-badge-round.png) --}}
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+
     {{-- Google Fonts --}}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
