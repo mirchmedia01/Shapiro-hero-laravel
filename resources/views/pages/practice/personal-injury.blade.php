@@ -11,7 +11,7 @@
             <div>
                 <span class="badge badge-accent" style="margin-bottom: 1.25rem;">NYC Accident Attorney</span>
                 <h1 class="heading-xl" style="color: #ffffff; margin-bottom: 1.5rem;">
-                    Personal Injury Lawyer New York City — <span style="color: var(--color-accent-light);">NYC Accident Attorney</span> Serving Queens, Brooklyn, Manhattan &amp; All Five Boroughs
+                    NYC <span style="color: var(--color-accent-light);">Personal Injury Lawyer</span> for Queens, Brooklyn, Manhattan, the Bronx &amp; Staten Island
                 </h1>
                 <p style="font-size: 1.125rem; line-height: 1.7; color: #cbd5e1; margin-bottom: 1.5rem;">
                     Someone's negligence put you in a hospital bed. Now their insurance company is working to make sure they pay you as little as possible. We fight back.
@@ -78,7 +78,7 @@
     <div class="container">
         <div class="section-header">
             <span class="section-subtitle">Aggressive Litigation</span>
-            <h2 class="heading-lg">How We Build Your Case to Win</h2>
+            <h2 class="heading-lg">How We Build Your Case</h2>
             <p>To win a personal injury claim in New York, four legal pillars must be firmly established.</p>
         </div>
 
@@ -91,7 +91,7 @@
             <div class="card" style="border-top: 4px solid var(--color-primary);">
                 <span style="font-size: 2rem; font-weight: 800; color: var(--color-accent); margin-bottom: 0.5rem; display: block;">02</span>
                 <h3 class="card-title">Breach of Duty</h3>
-                <p class="card-text">We present irrefutable evidence proving the defendant violated their duty through carelessness, omission, or reckless conduct.</p>
+                <p class="card-text">We gather the evidence showing the defendant violated their duty through carelessness, omission, or reckless conduct.</p>
             </div>
             <div class="card" style="border-top: 4px solid var(--color-primary);">
                 <span style="font-size: 2rem; font-weight: 800; color: var(--color-accent); margin-bottom: 0.5rem; display: block;">03</span>
@@ -101,7 +101,7 @@
             <div class="card" style="border-top: 4px solid var(--color-primary);">
                 <span style="font-size: 2rem; font-weight: 800; color: var(--color-accent); margin-bottom: 0.5rem; display: block;">04</span>
                 <h3 class="card-title">Measurable Harm</h3>
-                <p class="card-text">We compute and document your complete economic losses and non-economic suffering to demand maximum compensation.</p>
+                <p class="card-text">We compute and document your complete economic losses and non-economic suffering so the full cost of your injury is on the record.</p>
             </div>
         </div>
 
@@ -141,25 +141,25 @@
 
                 <div class="checklist-two-col">
                     <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; font-weight: 500;">
-                        <span style="color: var(--color-accent); font-weight: bold;">✓</span> Car, Truck &amp; Motorcycle Crashes
+                        <span style="color: var(--color-accent); font-weight: bold;">✓</span> <a href="{{ route('practice.motor-vehicle') }}" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-accent);">Car, Truck &amp; Motorcycle Crashes</a>
                     </div>
                     <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; font-weight: 500;">
-                        <span style="color: var(--color-accent); font-weight: bold;">✓</span> Construction &amp; Labor Law §240/241
+                        <span style="color: var(--color-accent); font-weight: bold;">✓</span> <a href="{{ route('practice.construction-accident') }}" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-accent);">Construction &amp; Labor Law §240/241</a>
                     </div>
                     <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; font-weight: 500;">
-                        <span style="color: var(--color-accent); font-weight: bold;">✓</span> Slip, Trip &amp; Fall Accidents
+                        <span style="color: var(--color-accent); font-weight: bold;">✓</span> <a href="{{ route('practice.slip-trip-fall') }}" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-accent);">Slip, Trip &amp; Fall Accidents</a>
                     </div>
                     <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; font-weight: 500;">
-                        <span style="color: var(--color-accent); font-weight: bold;">✓</span> Medical Malpractice &amp; Errors
+                        <span style="color: var(--color-accent); font-weight: bold;">✓</span> <a href="{{ route('practice.medical-malpractice') }}" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-accent);">Medical Malpractice &amp; Errors</a>
                     </div>
                     <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; font-weight: 500;">
-                        <span style="color: var(--color-accent); font-weight: bold;">✓</span> Wrongful Death Actions
+                        <span style="color: var(--color-accent); font-weight: bold;">✓</span> <a href="{{ route('practice.wrongful-death') }}" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-accent);">Wrongful Death Actions</a>
                     </div>
                     <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; font-weight: 500;">
-                        <span style="color: var(--color-accent); font-weight: bold;">✓</span> Workers' Comp &amp; 3rd-Party Claims
+                        <span style="color: var(--color-accent); font-weight: bold;">✓</span> <a href="{{ route('practice.workers-compensation') }}" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-accent);">Workers' Comp &amp; 3rd-Party Claims</a>
                     </div>
                     <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; font-weight: 500;">
-                        <span style="color: var(--color-accent); font-weight: bold;">✓</span> E-Bike &amp; Electric Scooter Crashes
+                        <span style="color: var(--color-accent); font-weight: bold;">✓</span> <a href="{{ route('practice.ebike-scooter') }}" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-accent);">E-Bike &amp; Electric Scooter Crashes</a>
                     </div>
                     <div style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.95rem; font-weight: 500;">
                         <span style="color: var(--color-accent); font-weight: bold;">✓</span> Pedestrian Knockdowns
@@ -175,6 +175,9 @@
                 <p style="color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">
                     Each case type has its own legal nuances, statutory deadlines, and tactical requirements. We have mastered every single one.
                 </p>
+                <p style="color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">
+                    Related reading: <a href="{{ route('blog.show', 'how-to-get-a-copy-of-your-police-accident-report-in-nyc') }}" style="color: var(--color-primary-blue); font-weight: 600;">how to get your NYC police accident report</a>.
+                </p>
                 <div class="btn-action-row">
                     <a href="{{ route('contact') }}" class="btn btn-accent btn-md">Discuss Your Case &rarr;</a>
                     <a href="tel:+19707427476" class="btn btn-outline btn-md">Call (970) SHAPIRO</a>
@@ -186,6 +189,19 @@
                     <img src="{{ asset('assets/media/practice-areas/construction-accident-lawyer.png') }}" alt="Accident Cases Handled by Shapiro" style="width: 100%; height: 500px; object-fit: cover;">
                 </div>
             </div>
+        </div>
+    </div>
+</section>
+
+{{-- Catastrophic Injuries --}}
+<section class="section">
+    <div class="container">
+        <div class="card" style="max-width: 900px; margin: 0 auto; padding: 2.5rem; background: #ffffff; border: 1px solid var(--color-border); border-radius: var(--radius-xl); border-top: 4px solid var(--color-primary);">
+            <span class="section-subtitle">Serious Injury Claims</span>
+            <h2 class="heading-lg" style="margin-bottom: 1.25rem;">Catastrophic injuries: brain and spinal cord</h2>
+            <p style="color: var(--color-text-muted); line-height: 1.7; margin: 0;">
+                Some injuries change everything: a traumatic brain injury after a fall from a scaffold, or a spinal cord injury after a crash. These cases need medical experts, a long-term view of care and lost earnings, and a lawyer who won't take a quick settlement. Adam handles catastrophic injury claims arising from motor vehicle crashes, construction accidents, falls and medical errors.
+            </p>
         </div>
     </div>
 </section>
@@ -282,6 +298,9 @@
                     </p>
                 </div>
                 <p style="color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">
+                    <a href="{{ route('about') }}" style="color: var(--color-primary-blue); font-weight: 700;">Read more about Adam's background on both sides &rarr;</a>
+                </p>
+                <p style="color: var(--color-text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">
                     <strong>Serving All Five Boroughs and Long Island:</strong> Queens (Forest Hills, Flushing, Jamaica, Astoria), Brooklyn, Manhattan, The Bronx, Staten Island, and Nassau County.
                 </p>
                 <div class="btn-action-row">
@@ -308,77 +327,7 @@
             <p>Direct, straightforward answers from 30+ years of New York courtroom experience.</p>
         </div>
 
-        <div class="faq-list" style="max-width: 900px; margin: 0 auto;">
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>How do I know if I have a personal injury case?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>If someone else's negligence caused your injury and you suffered real harm because of it, you likely have a case. The best way to know for certain is a free call with Adam. No obligation, no pressure.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What does it cost to hire a personal injury lawyer?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Nothing upfront. We work on contingency. You pay nothing unless we win your case. No hourly fees, and no out-of-pocket costs during the litigation.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Should I talk to the insurance company before calling you?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>No. Do not give a recorded statement, accept any offer, or sign anything before speaking with us. A single recorded statement can seriously damage your claim. Call us first.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if my injury does not seem that serious right now?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Some injuries worsen days or weeks after the accident. A gap in medical treatment is one of the first things insurers use to reduce your claim. See a doctor immediately after any accident, even if you feel fine initially.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if the accident was partly my fault?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>You can still recover under New York's pure comparative negligence law. Your compensation is reduced by your share of fault, but not eliminated. Call us and we will tell you exactly where you stand.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>How long will my case take?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Straightforward cases can settle in months. Complex cases involving serious injuries or disputed liability can take longer. We keep you informed at every stage and we never push you toward a fast settlement that undervalues your claim.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Do you handle cases in Spanish?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Yes. Full legal services in English and Spanish. Hablamos Español. We ensure language is never an obstacle to justice.</p>
-                </div>
-            </div>
-        </div>
+        @include('partials.faq-list', ['faqs' => $faqs])
     </div>
 </section>
 

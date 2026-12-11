@@ -58,12 +58,19 @@ class PageController extends Controller
 
     public function personalInjury(): View
     {
+        $faqs = PageFaqs::for('pi');
+
         $seo = $this->seoService->forPage(
-            title: 'Personal Injury Lawyer NYC & Queens NY | Catastrophic, Spinal Cord & Brain Injury',
-            description: 'Shapiro is a trusted personal injury lawyer in NYC, Forest Hills, and Queens, NY, serving catastrophic, spinal cord, brain and serious injury victims with experienced legal representation and personalized support.'
+            title: 'Personal Injury Lawyer NYC | Brain & Spinal Injury | Shapiro',
+            description: 'NYC personal injury lawyer Adam Shapiro, a former insurance defense attorney, helps people hurt in all five boroughs. Call 970-742-7476.',
+            options: [
+                'breadcrumb' => 'Personal Injury Lawyer NYC',
+                'service' => ['type' => 'Personal injury law', 'areas' => ['New York City']],
+                'faqs' => $faqs,
+            ]
         );
 
-        return view('pages.practice.personal-injury', compact('seo'));
+        return view('pages.practice.personal-injury', compact('seo', 'faqs'));
     }
 
     public function motorVehicle(): View
