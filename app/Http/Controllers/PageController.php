@@ -119,12 +119,19 @@ class PageController extends Controller
 
     public function medicalMalpractice(): View
     {
+        $faqs = PageFaqs::for('medmal');
+
         $seo = $this->seoService->forPage(
-            title: 'Medical Malpractice Lawyer NYC | Surgical Errors & Hospital Negligence | Shapiro',
-            description: 'Need a Medical Malpractice Lawyer NYC? Shapiro handles surgical errors, hospital negligence, misdiagnosis, birth injuries, and medical malpractice claims, helping injured clients pursue compensation throughout New York.'
+            title: 'Medical Malpractice Lawyer Queens NY | Shapiro',
+            description: 'Hurt by a doctor\'s or hospital\'s mistake in Queens or NYC? Adam Shapiro explains what you must prove and handles malpractice claims. Call 970-742-7476.',
+            options: [
+                'breadcrumb' => 'Medical Malpractice Lawyer Queens NY',
+                'service' => ['type' => 'Medical malpractice law', 'areas' => ['Queens', 'New York City']],
+                'faqs' => $faqs,
+            ]
         );
 
-        return view('pages.practice.medical-malpractice', compact('seo'));
+        return view('pages.practice.medical-malpractice', compact('seo', 'faqs'));
     }
 
     public function wrongfulDeath(): View

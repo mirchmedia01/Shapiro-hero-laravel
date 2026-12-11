@@ -14,7 +14,7 @@
             <div>
                 <span class="badge badge-accent" style="margin-bottom: 1.25rem;">Medical Negligence Litigators</span>
                 <h1 class="heading-xl" style="color: #ffffff; margin-bottom: 1.5rem;">
-                    Medical Malpractice Lawyer New York City — <span style="color: var(--color-accent-light);">Surgical Error &amp; Hospital Negligence</span> Attorney Queens, Brooklyn, Manhattan &amp; All Five Boroughs
+                    Medical Malpractice Lawyer for Queens &amp; NYC — <span style="color: var(--color-accent-light);">Surgical Error &amp; Hospital Negligence</span> Attorney
                 </h1>
                 <p style="font-size: 1.125rem; line-height: 1.7; color: #cbd5e1; margin-bottom: 1.25rem;">
                     You trusted a doctor. A hospital. A surgeon. And something went wrong that should not have gone wrong. Now you are dealing with consequences that will follow you for years, maybe forever.
@@ -78,6 +78,37 @@
     </div>
 </section>
 
+{{-- What You Have To Prove & Deadline --}}
+<section class="section">
+    <div class="container">
+        <div class="grid grid-2" style="gap: 2rem; align-items: stretch;">
+            <div class="card" style="padding: 2.5rem;">
+                <span class="badge badge-gold" style="margin-bottom: 1rem; align-self: flex-start;">Burden of Proof</span>
+                <h2 class="heading-md" style="margin-bottom: 1rem;">What do you have to prove in a medical malpractice case?</h2>
+                <ul style="list-style: none; padding: 0; margin: 0 0 1rem; display: flex; flex-direction: column; gap: 0.75rem; color: var(--color-text-muted); line-height: 1.6;">
+                    <li><strong style="color: var(--color-primary);">A doctor–patient relationship:</strong> the provider was responsible for your care.</li>
+                    <li><strong style="color: var(--color-primary);">A departure from accepted practice:</strong> they did something a careful provider wouldn't have done, or failed to do something they should have.</li>
+                    <li><strong style="color: var(--color-primary);">Causation:</strong> that departure caused your injury or made it worse.</li>
+                    <li><strong style="color: var(--color-primary);">Damages:</strong> real harm, such as added medical treatment, lost income, pain and suffering, or a permanent injury.</li>
+                </ul>
+                <p style="color: var(--color-text-muted); line-height: 1.7; margin: 0;">
+                    Proving all four takes your complete medical records and a qualified medical expert. <a href="{{ route('blog.show', 'medical-malpractice-claims-what-proof-you-need-to-win-your-case') }}" style="color: var(--color-primary-blue); font-weight: 700;">Read more about what you need to prove &rarr;</a>
+                </p>
+            </div>
+            <div class="card" style="padding: 2.5rem;">
+                <span class="badge badge-red" style="margin-bottom: 1rem; align-self: flex-start;">Deadlines</span>
+                <h2 class="heading-md" style="margin-bottom: 1rem;">How long do you have to file a medical malpractice claim in New York?</h2>
+                <p style="color: var(--color-text-muted); line-height: 1.7; margin: 0 0 1rem;">
+                    In most cases, two and a half years from the malpractice or from the end of continuous treatment for the same condition. Some cases, such as a missed cancer diagnosis or an object left in the body, have special rules on when the clock starts. Claims against a public hospital, such as an NYC Health + Hospitals facility, usually need a Notice of Claim within 90 days. Because these deadlines are short and technical, call as soon as you suspect a problem.
+                </p>
+                <p style="color: var(--color-text-muted); line-height: 1.7; margin: 0;">
+                    See also: <a href="{{ route('blog.show', 'the-most-common-medical-malpractice-errors-in-new-york-hospitals') }}" style="color: var(--color-primary-blue); font-weight: 700;">common medical malpractice errors in New York hospitals</a>. If a loved one died because of a medical mistake, the family may have a <a href="{{ route('practice.wrongful-death') }}" style="color: var(--color-primary-blue); font-weight: 700;">wrongful death claim</a>.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
 {{-- Case Types Grid --}}
 <section class="section section-alt">
     <div class="container">
@@ -106,18 +137,13 @@
 
         <div class="grid grid-3" style="gap: 2rem; margin-bottom: 3.5rem;">
             <div class="card" style="border-top: 4px solid var(--color-primary); padding: 2rem;">
-                <h4 class="card-title">Surgical &amp; Anesthesia Errors</h4>
-                <p class="card-text">Surgical errors, wrong-site surgery, foreign objects left in the body after surgery, and anesthesia errors and complications.</p>
+                <h4 class="card-title">Surgical Errors</h4>
+                <p class="card-text">Surgical errors, wrong-site surgery, and foreign objects left in the body after surgery.</p>
             </div>
 
             <div class="card" style="border-top: 4px solid var(--color-primary); padding: 2rem;">
                 <h4 class="card-title">Misdiagnosis &amp; Cancer Delay</h4>
                 <p class="card-text">Misdiagnosis, delayed diagnosis, and failure to diagnose cancer, allowing conditions to worsen in ways proper treatment would have prevented.</p>
-            </div>
-
-            <div class="card" style="border-top: 4px solid var(--color-primary); padding: 2rem;">
-                <h4 class="card-title">Birth Injuries</h4>
-                <p class="card-text">Delivery room negligence, cerebral palsy, oxygen deprivation, and permanent nerve injuries affecting a child’s entire future.</p>
             </div>
 
             <div class="card" style="border-top: 4px solid var(--color-primary); padding: 2rem;">
@@ -171,15 +197,8 @@
             </div>
         </div>
 
-        {{-- Deep Dive Section 2: Birth Injuries, ER & Hospital Negligence --}}
-        <div class="grid grid-3" style="gap: 2rem; margin-bottom: 3.5rem;">
-            <div class="card" style="padding: 2rem; background: #ffffff;">
-                <h4 style="color: var(--color-primary); font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem;">Birth Injuries — Fighting for Your Child's Future</h4>
-                <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7; margin: 0;">
-                    Birth injuries are among the highest-value medical malpractice cases in New York because the damages can span an entire lifetime. When oxygen is cut off during delivery and a child develops cerebral palsy, or forceps are applied incorrectly and cause permanent nerve damage, the consequences follow that child into every school year, every medical appointment, every part of a life that was supposed to begin without that weight. When a delivery room mistake costs a child a normal life, the hospital and the delivering physician must answer for it fully. We fight for the child and the family carrying that future alongside them.
-                </p>
-            </div>
-
+        {{-- Deep Dive Section 2: ER & Hospital Negligence --}}
+        <div class="grid grid-2" style="gap: 2rem; margin-bottom: 3.5rem;">
             <div class="card" style="padding: 2rem; background: #ffffff;">
                 <h4 style="color: var(--color-primary); font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem;">Emergency Room Malpractice</h4>
                 <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7; margin: 0;">
@@ -287,77 +306,7 @@
             <p>Direct legal insight into New York medical negligence and hospital liability claims.</p>
         </div>
 
-        <div class="faq-list" style="max-width: 900px; margin: 0 auto;">
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>How do I know if I have a medical malpractice case?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>If a healthcare provider made an error that a reasonably competent provider would not have made, and that error caused you serious harm, you may have a case. Call us. We review the facts and tell you exactly where you stand.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>How long do I have to file a medical malpractice claim in New York?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Two years and six months from the date of the malpractice in most cases. Public hospital cases require a Notice of Claim within 90 days. Cancer misdiagnosis cases follow different rules under Lavern’s Law. Call us immediately and do not assume you know which deadline applies.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Do I need a medical expert to file a case?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Yes. New York requires a Certificate of Merit filed with every medical malpractice complaint. We retain the expert, review the records, and build that foundation before we file anything.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if the doctor says the outcome was just a known risk?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Known risks are not automatically malpractice. But if the risk materialized because of negligence, that is a different matter. We investigate what happened and whether the standard of care was followed. The doctor’s explanation is the beginning of the inquiry, not the end.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if the malpractice happened at a city or public hospital?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>A Notice of Claim must be filed within 90 days of the malpractice. This is a hard deadline with very limited exceptions. Call us the same day you suspect negligence at a public hospital.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Is there a limit on how much I can recover?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>No. New York has no cap on medical malpractice damages. We fight for the full amount your case is worth.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Do you charge anything upfront?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Nothing. Contingency fee only. No win, no fee.</p>
-                </div>
-            </div>
-        </div>
+        @include('partials.faq-list', ['faqs' => $faqs])
     </div>
 </section>
 
@@ -370,6 +319,9 @@
                 <h2 class="heading-lg" style="margin-bottom: 1.25rem;">Talk to Adam Before the Hospital's Legal Team Gets Further Ahead</h2>
                 <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.5rem;">
                     Hospitals start building their defense the day something goes wrong. Before you sign any documents, give any recorded statement, or accept any explanation from the hospital, call us first.
+                </p>
+                <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.5rem;">
+                    Learn more about <a href="{{ route('practice.personal-injury') }}" style="color: var(--color-primary-blue); font-weight: 600;">New York personal injury cases</a> or <a href="{{ route('about') }}" style="color: var(--color-primary-blue); font-weight: 600;">Adam's background</a>.
                 </p>
                 <div style="background: var(--color-bg-alt); padding: 1.75rem; border-radius: var(--radius-lg); margin-bottom: 2rem; border-left: 4px solid var(--color-accent);">
                     <div style="font-weight: 700; color: var(--color-primary); font-size: 1.15rem; margin-bottom: 0.5rem;">Free Confidential Consultation</div>
