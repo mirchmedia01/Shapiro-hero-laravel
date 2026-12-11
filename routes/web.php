@@ -36,6 +36,17 @@ Route::prefix('/')->group(function () {
     Route::get('/electrical-bicycle-scooter', [PageController::class, 'ebikeScooter'])->name('practice.ebike-scooter');
 });
 
+// Retired blog service archives and the old non-breaking-hyphen tag URL (SH-F10). Must precede the blog group.
+Route::redirect('/blog/service/any-motor-vehicle', '/any-motor-vehicle/', 301);
+Route::redirect('/blog/service/motor-vehicle-accidents', '/electrical-bicycle-scooter/', 301);
+Route::redirect('/blog/service/personal-injury', '/personal-injury-lawyer-new-york/', 301);
+Route::redirect('/blog/service/slip-trip-fall', '/slip-trip-fall/', 301);
+Route::redirect('/blog/service/workers-compensation', '/workers-compensation/', 301);
+Route::redirect('/blog/service/medical-malpractice', '/medical-malpractice/', 301);
+foreach (['', '/'] as $suffix) {
+    Route::redirect("/blog/tag/e\u{2011}bike-accident-compensation-tips-new-york{$suffix}", '/blog/tag/e-bike-accident-compensation-tips-new-york/', 301);
+}
+
 // Dynamic Blog Routes
 Route::prefix('blog')->name('blog.')->group(function () {
     Route::get('/', [BlogController::class, 'index'])->name('index');

@@ -3,7 +3,11 @@
     @if(!empty($seo['description']))
     <meta name="description" content="{{ $seo['description'] }}">
     @endif
+    @if(!empty($seo['noindex']))
+    <meta name="robots" content="noindex,follow">
+    @else
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    @endif
     <link rel="canonical" href="{{ $seo['canonical'] ?? url()->current() }}">
 
     {{-- Open Graph / Facebook --}}

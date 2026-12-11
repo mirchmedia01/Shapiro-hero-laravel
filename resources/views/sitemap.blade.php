@@ -17,11 +17,4 @@
     </url>
     @endforeach
 
-    @foreach ($tags as $tag)
-    <url>
-        <loc>{{ \App\Support\SiteUrl::base() }}/blog/tag/{{ $tag->slug }}/</loc>
-        <changefreq>weekly</changefreq>
-        <priority>0.6</priority>
-    </url>
-    @endforeach
 </urlset>
