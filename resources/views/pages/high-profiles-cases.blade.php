@@ -144,6 +144,7 @@
                     <p style="color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.7; flex-grow: 1;">
                         Represented a client in a high-profile civil matter involving hip-hop mogul Sean Combs, drawing significant media coverage from the <em>New York Post</em> and other major metropolitan outlets.
                     </p>
+                    <x-results-disclaimer />
                 </div>
 
                 {{-- Case 2 --}}
@@ -158,6 +159,7 @@
                     <p style="color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.7; flex-grow: 1;">
                         Litigated a complex civil matter against the internationally known musician and former lead singer of The Smiths, covered extensively by multiple New York news outlets.
                     </p>
+                    <x-results-disclaimer />
                 </div>
 
                 {{-- Case 3 --}}
@@ -172,6 +174,7 @@
                     <p style="color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.7; flex-grow: 1;">
                         Filed a $10 million suit after dozens of visitors were struck and injured when the Bronx Zoo's aerial tram malfunctioned. Covered by CBS, NBC, and the <em>New York Post</em>.
                     </p>
+                    <x-results-disclaimer />
                 </div>
 
                 {{-- Case 4 --}}
@@ -186,6 +189,7 @@
                     <p style="color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.7; flex-grow: 1;">
                         Sued the FDNY after firefighters dropped a 500-pound man down a flight of stairs during an emergency response, causing serious injury. Featured prominently in the <em>New York Post</em>.
                     </p>
+                    <x-results-disclaimer />
                 </div>
 
                 {{-- Case 5 --}}
@@ -200,6 +204,7 @@
                     <p style="color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.7; flex-grow: 1;">
                         Represented an injury victim in a premises liability matter against the iconic New York City restaurant, resulting in media coverage and successful case resolution.
                     </p>
+                    <x-results-disclaimer />
                 </div>
 
                 {{-- Case 6 --}}
@@ -214,6 +219,7 @@
                     <p style="color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.7; flex-grow: 1;">
                         Litigated against the NYPD in a high-profile matter involving a police officer and a gun-related incident that garnered citywide media attention and investigative scrutiny.
                     </p>
+                    <x-results-disclaimer />
                 </div>
 
                 {{-- Case 7 --}}
@@ -228,6 +234,7 @@
                     <p style="color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.7; flex-grow: 1;">
                         Represented a window washer seriously injured on the job in a prominent construction liability case featured by New York media, enforcing strict owner liability under state law.
                     </p>
+                    <x-results-disclaimer />
                 </div>
 
                 {{-- Case 8 --}}
@@ -242,6 +249,7 @@
                     <p style="color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.7; flex-grow: 1;">
                         Handled a multi-party lawsuit arising from a serious collision involving a funeral procession. Covered twice by New York media due to its complex, multi-defendant nature.
                     </p>
+                    <x-results-disclaimer />
                 </div>
 
                 {{-- Case 9 --}}
@@ -256,6 +264,7 @@
                     <p style="color: var(--color-text-muted); font-size: 0.9375rem; line-height: 1.7; flex-grow: 1;">
                         Successfully litigated cases against NYC Department of Parks &amp; Recreation, Department of Sanitation, and Department of Environmental Protection on behalf of injured New Yorkers.
                     </p>
+                    <x-results-disclaimer />
                 </div>
             </div>
         </div>
@@ -302,6 +311,7 @@
                             <span>NY Supreme Court</span>
                             <span>Premises Liability</span>
                         </div>
+                        <x-results-disclaimer />
                     </div>
                 </div>
 
@@ -326,6 +336,7 @@
                             <span>MTA Transit Tort Unit</span>
                             <span>Municipal Transit</span>
                         </div>
+                        <x-results-disclaimer />
                     </div>
                 </div>
 
@@ -350,6 +361,7 @@
                             <span>U.S. District Court</span>
                             <span>Commercial Freight</span>
                         </div>
+                        <x-results-disclaimer />
                     </div>
                 </div>
 
@@ -374,6 +386,7 @@
                             <span>Queens Supreme Court</span>
                             <span>Pedestrian Rights</span>
                         </div>
+                        <x-results-disclaimer />
                     </div>
                 </div>
 
@@ -398,6 +411,7 @@
                             <span>Bronx Supreme Court</span>
                             <span>High-Profile Action</span>
                         </div>
+                        <x-results-disclaimer />
                     </div>
                 </div>
 
@@ -422,6 +436,7 @@
                             <span>Kings County Civil</span>
                             <span>Municipal Negligence</span>
                         </div>
+                        <x-results-disclaimer />
                     </div>
                 </div>
 
@@ -446,6 +461,7 @@
                             <span>NY Supreme Court</span>
                             <span>Medical Malpractice</span>
                         </div>
+                        <x-results-disclaimer />
                     </div>
                 </div>
 
@@ -470,6 +486,7 @@
                             <span>Nassau Supreme Court</span>
                             <span>Motorcycle Collision</span>
                         </div>
+                        <x-results-disclaimer />
                     </div>
                 </div>
 
@@ -494,6 +511,7 @@
                             <span>Kings County Special</span>
                             <span>Civil Rights Litigation</span>
                         </div>
+                        <x-results-disclaimer />
                     </div>
                 </div>
 
@@ -518,6 +536,7 @@
                             <span>Richmond Supreme Court</span>
                             <span>Construction Labor Law</span>
                         </div>
+                        <x-results-disclaimer />
                     </div>
                 </div>
 
@@ -542,6 +561,7 @@
                             <span>Manhattan Civil Part</span>
                             <span>Workplace Liability</span>
                         </div>
+                        <x-results-disclaimer />
                     </div>
                 </div>
 
@@ -566,6 +586,7 @@
                             <span>Bronx Supreme Court</span>
                             <span>Public Transit Injury</span>
                         </div>
+                        <x-results-disclaimer />
                     </div>
                 </div>
             </div>
@@ -591,7 +612,7 @@
                                 <x-icon name="phone" size="20" />
                             </div>
                             <div>
-                                <div style="font-size: 0.8125rem; color: var(--color-text-muted);">Direct Line Available 24/7</div>
+                                <div style="font-size: 0.8125rem; color: var(--color-text-muted);">Direct Line: Monday to Friday, 8am to 7pm</div>
                                 <a href="tel:+19707427476" style="font-size: 1.25rem; font-weight: 800; color: var(--color-primary);">(970) SHAPIRO / 970 742-7476</a>
                             </div>
                         </div>
@@ -609,7 +630,7 @@
 
                     <div style="background: var(--color-bg-alt); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 1.25rem; font-size: 0.875rem; color: var(--color-text-muted); display: flex; align-items: center; gap: 0.75rem;">
                         <x-icon name="shield" size="22" class="text-red" />
-                        <div><strong>100% Contingency Guarantee:</strong> You pay nothing unless we recover compensation for you. All case reviews are strictly confidential.</div>
+                        <div><strong>No fee unless we win.</strong> You pay nothing unless we recover compensation for you. All case reviews are strictly confidential.</div>
                     </div>
                 </div>
 

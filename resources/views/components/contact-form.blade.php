@@ -223,7 +223,7 @@
                     <span class="trust-divider">&bull;</span>
                     <span class="trust-item">
                         <x-icon name="clock" size="13" />
-                        <span>24/7 Rapid Response</span>
+                        <span>Monday to Friday, 8am to 7pm</span>
                     </span>
                 </div>
                 <p class="form-legal-note">

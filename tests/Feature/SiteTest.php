@@ -316,8 +316,10 @@ class SiteTest extends TestCase
         $response = $this->get('/');
         $response->assertStatus(200);
 
-        $response->assertSee('$100M+');
-        $response->assertSee('25+ Years');
+        $response->assertDontSee('$100M+');
+        $response->assertSee('Since 1994');
+        $response->assertSee('30+ Years');
+        $response->assertSee('No fee unless we win');
         $response->assertSee('Our Superpower Is Results');
         $response->assertSee('Our Practice Areas');
     }
@@ -386,12 +388,13 @@ class SiteTest extends TestCase
         $mv->assertDontSee('ebike-scooter-accident-lawyer.jpg');
         $mv->assertSee('motor-vehicle-accident-lawyer.jpg');
 
-        // 3. Pre-Footer Banner and 24/7 Rapid Response Badge (logo removed per user request)
+        // 3. Pre-Footer Banner and business-hours Badge (logo removed per user request)
         $home = $this->get('/');
         $home->assertStatus(200);
         $home->assertSee('pre-footer-banner');
         $home->assertDontSee('pre-footer-logo');
-        $home->assertSee('24/7 Rapid Response');
+        $home->assertSee('Monday to Friday, 8am to 7pm');
+        $home->assertDontSee('24/7');
         $home->assertSee('Searching For A Professional Law Firm?');
         $home->assertSee('Book Consultation Now');
     }
@@ -550,5 +553,17 @@ class SiteTest extends TestCase
         $this->assertSame('e-bike-tips', $encoded->slug);
 
         $this->get('/blog/tag/e-bike-accident-compensation-tips-new-york/')->assertStatus(200);
+    }
+
+    public function test_retired_blog_service_urls_redirect_and_leave_the_sitemap(): void
+    {
+        $this->get('/blog/service/slip-trip-fall/')->assertStatus(301)->assertRedirect('/slip-trip-fall/');
+        $this->get('/blog/service/motor-vehicle-accidents/')->assertStatus(301)->assertRedirect('/electrical-bicycle-scooter/');
+        $this->get('/blog/tag/e%E2%80%91bike-accident-compensation-tips-new-york')->assertStatus(301)
+            ->assertRedirect('/blog/tag/e-bike-accident-compensation-tips-new-york/');
+
+        $sitemap = $this->get('/sitemap.xml')->getContent();
+        $this->assertStringNotContainsString('/blog/service/', $sitemap);
+        $this->assertStringNotContainsString('/blog/tag/', $sitemap);
     }
 }

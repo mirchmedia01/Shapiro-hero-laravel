@@ -24,7 +24,7 @@
                 </h1>
 
                 <p style="font-size: 1.125rem; line-height: 1.7; color: #cbd5e1; margin-bottom: 2.25rem; max-width: 620px; width: 100%; word-break: normal; overflow-wrap: break-word;">
-                    When you're hit, we hit back harder. Adam L. Shapiro is the shield between you and the insurance giants. Over 25+ years of aggressive trial representation across New York City and Long Island. <strong>No fee unless we win your case.</strong>
+                    When you're hit, we hit back harder. Adam L. Shapiro is the shield between you and the insurance giants. Over 30+ years of aggressive trial representation across New York City and Long Island. <strong>No fee unless we win your case.</strong>
                 </p>
 
                 <div class="btn-action-row" style="margin-bottom: 2.5rem;">
@@ -41,16 +41,16 @@
                 {{-- Trust Stats Bar --}}
                 <div class="hero-trust-stats" style="display: flex; gap: 2rem; border-top: 1px solid rgba(255,255,255,0.15); padding-top: 1.5rem; flex-wrap: wrap;">
                     <div>
-                        <div class="stat-number" style="font-size: 1.75rem; font-weight: 800; color: #ffffff; font-family: var(--font-heading);">$100M+</div>
-                        <div class="stat-label" style="font-size: 0.8125rem; color: #94a3b8;">Recovered for Clients</div>
+                        <div class="stat-number" style="font-size: 1.75rem; font-weight: 800; color: #ffffff; font-family: var(--font-heading);">Since 1994</div>
+                        <div class="stat-label" style="font-size: 0.8125rem; color: #94a3b8;">Fighting for Injury Victims</div>
                     </div>
                     <div>
-                        <div class="stat-number" style="font-size: 1.75rem; font-weight: 800; color: #ffffff; font-family: var(--font-heading);">25+ Years</div>
+                        <div class="stat-number" style="font-size: 1.75rem; font-weight: 800; color: #ffffff; font-family: var(--font-heading);">30+ Years</div>
                         <div class="stat-label" style="font-size: 0.8125rem; color: #94a3b8;">Trial Experience</div>
                     </div>
                     <div>
-                        <div class="stat-number" style="font-size: 1.75rem; font-weight: 800; color: #ffffff; font-family: var(--font-heading);">$0 Upfront</div>
-                        <div class="stat-label" style="font-size: 0.8125rem; color: #94a3b8;">No Win, No Fee Guarantee</div>
+                        <div class="stat-number" style="font-size: 1.75rem; font-weight: 800; color: #ffffff; font-family: var(--font-heading);">No fee unless we win</div>
+                        <div class="stat-label" style="font-size: 0.8125rem; color: #94a3b8;">Free case review</div>
                     </div>
                 </div>
             </div>
@@ -225,7 +225,7 @@
             {{-- Practice 5: Medical Malpractice & Surgical Errors --}}
             <div class="practice-card">
                 <div class="practice-card-media">
-                    <img src="{{ asset('assets/media/practice-areas/medical-malpractice-attorney.png') }}" alt="Medical Malpractice and Surgical Errors" class="practice-card-image" loading="lazy">
+                    <img src="{{ asset('assets/media/practice-areas/medical-malpractice-attorney.webp') }}" alt="Medical Malpractice and Surgical Errors" class="practice-card-image" loading="lazy">
                 </div>
                 <div class="practice-card-body">
                     <h3 class="practice-card-title">Medical Malpractice &amp; Surgical Errors</h3>
@@ -408,7 +408,7 @@
             <div style="max-width: 680px;">
                 <h3 style="font-size: 1.85rem; font-weight: 900; color: #ffffff; margin-bottom: 0.5rem; font-family: var(--font-heading);">Ready to seek Justice?</h3>
                 <p style="font-size: 1.05rem; color: #cbd5e1; margin: 0; line-height: 1.6;">
-                    Join thousands of satisfied clients who turned their tragedy into a legal victory. We are available 24/7 to hear your story.
+                    Join thousands of satisfied clients who turned their tragedy into a legal victory. We are here Monday to Friday, 8am to 7pm to hear your story.
                 </p>
             </div>
             <div>
@@ -822,7 +822,7 @@
                         </div>
                     </div>
                     <h3 class="ig-reel-title">Need A Hero? Meet Adam L. Shapiro</h3>
-                    <p class="ig-reel-caption">25+ years fighting passionately for injury victims across Manhattan, Brooklyn, Queens, Bronx, and Long Island.</p>
+                    <p class="ig-reel-caption">30+ years fighting passionately for injury victims across Manhattan, Brooklyn, Queens, Bronx, and Long Island.</p>
                     <div class="ig-reel-audio">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
                         <span>Original Audio &bull; Shapiro Law Office</span>
@@ -1125,6 +1125,8 @@
             <button type="button" class="client-dot" data-index="5" aria-label="Slide 6"></button>
         </div>
 
+        <div style="text-align: center;"><x-results-disclaimer /></div>
+
         {{-- Trust Rating Badges Pill (Google 4.5/5, Yelp Top Pro, AVVO Superb from Live Site) --}}
         <div style="margin-top: 2.25rem; display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
             <div style="display: inline-flex; align-items: center; gap: 0.6rem; background: #ffffff; border: 1.5px solid #e2e8f0; box-shadow: 0 4px 15px rgba(0,0,0,0.06); padding: 0.6rem 1.4rem; border-radius: 30px; color: #0f172a; font-weight: 700; font-size: 0.95rem;">
@@ -1168,7 +1170,7 @@
                     </span>
                     <div>
                         <strong>Still have questions?</strong>
-                        <p>Our injury hotline is answered 24/7.</p>
+                        <p>Our hotline is open Monday to Friday, 8am to 7pm.</p>
                         <a href="tel:+19707427476">(970) 742-7476</a>
                     </div>
                 </div>
@@ -1192,7 +1194,7 @@
                         <span class="faq-icon" aria-hidden="true">+</span>
                     </button>
                     <div class="faq-answer">
-                        <p>Our main office is open Monday through Friday from 8:00 AM to 7:00 PM. However, our 24/7 Injury Hotline (970-742-7476) is always available for emergencies.</p>
+                        <p>Our main office is open Monday through Friday from 8:00 AM to 7:00 PM. You can reach us at (970) 742-7476 during those hours.</p>
                     </div>
                 </div>
 
@@ -1269,7 +1271,7 @@
                     Book A Consultation
                 </h2>
                 <p style="font-size: 1.125rem; line-height: 1.7; color: var(--color-text-muted); margin-bottom: 2rem;">
-                    Join thousands of satisfied clients who turned their tragedy into a legal victory. We are available 24/7 to hear your story. Time is critical in personal injury cases due to strict New York statutes of limitations. Do not speak with insurance adjusters before knowing your true rights.
+                    Join thousands of satisfied clients who turned their tragedy into a legal victory. We are here Monday to Friday, 8am to 7pm to hear your story. Time is critical in personal injury cases due to strict New York statutes of limitations. Do not speak with insurance adjusters before knowing your true rights.
                 </p>
 
                 <div style="display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2.5rem;">

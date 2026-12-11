@@ -23,7 +23,7 @@
                 </p>
                 <div class="btn-action-row">
                     <a href="{{ route('contact') }}" class="btn btn-accent btn-lg">
-                        <span>Schedule Free Consultation</span>
+                        <span>Free case review</span>
                         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
                     </a>
                     <a href="tel:+19707427476" class="btn btn-outline-white btn-lg">
@@ -87,7 +87,7 @@
                         <span class="badge badge-gold" style="font-size: 0.875rem; padding: 0.5rem 1rem;">30+ Years of Dual-Perspective Trial Mastery</span>
                     </div>
                     <div class="btn-action-row" style="flex-wrap: nowrap !important; gap: 1rem;">
-                        <a href="{{ route('contact') }}" class="btn btn-accent btn-md">Schedule Free Consultation &rarr;</a>
+                        <a href="{{ route('contact') }}" class="btn btn-accent btn-md">Free case review &rarr;</a>
                         <a href="tel:+19707427476" class="btn btn-outline btn-md">Call (970) 742-7476</a>
                     </div>
                 </div>

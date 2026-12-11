@@ -185,7 +185,7 @@
                         <x-icon name="phone-call" size="24" />
                     </div>
                     <div>
-                        <div style="font-size: 0.8125rem; font-weight: 700; color: var(--color-text-muted); text-transform: uppercase;">24/7 Rapid Response Line</div>
+                        <div style="font-size: 0.8125rem; font-weight: 700; color: var(--color-text-muted); text-transform: uppercase;">Call us, Monday to Friday, 8am to 7pm</div>
                         <a href="tel:+19707427476" style="font-size: 1.5rem; font-weight: 800; color: var(--color-primary); font-family: var(--font-heading); text-decoration: none;">(970) SHAPIRO</a>
                     </div>
                 </div>

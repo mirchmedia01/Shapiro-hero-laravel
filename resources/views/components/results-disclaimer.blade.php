@@ -1,0 +1,1 @@
+<p class="results-disclaimer" style="margin: 0.85rem 0 0; font-size: 0.8125rem; line-height: 1.5; font-style: italic; color: var(--color-text-muted);">Prior results do not guarantee a similar outcome.</p>

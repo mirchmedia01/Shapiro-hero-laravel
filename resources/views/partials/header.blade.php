@@ -3,7 +3,7 @@
     <div class="header-top-bar">
         <div class="container header-top-inner">
             <div class="header-top-left">
-                <span class="badge badge-gold" style="font-size: 0.7rem; padding: 0.2rem 0.6rem;">Available 24/7</span>
+                <span class="badge badge-gold" style="font-size: 0.7rem; padding: 0.2rem 0.6rem;">Monday to Friday, 8am to 7pm</span>
                 <span style="display: none;" class="sm-inline">Need A Hero? Call Shapiro &bull; NYC &amp; Long Island Injury Lawyers</span>
             </div>
             <div class="header-top-right">

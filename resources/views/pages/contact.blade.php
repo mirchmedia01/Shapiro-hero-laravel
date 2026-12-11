@@ -10,7 +10,7 @@
                 <div>
                     <div style="display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(220, 38, 38, 0.15); border: 1px solid rgba(220, 38, 38, 0.4); padding: 0.4rem 1rem; border-radius: var(--radius-full); margin-bottom: 1.5rem; width: fit-content; max-width: max-content; align-self: flex-start;">
                         <span style="display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #ef4444;"></span>
-                        <span style="font-size: 0.8125rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: #fca5a5;">Available 24/7 For Emergency Consultation</span>
+                        <span style="font-size: 0.8125rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: #fca5a5;">Monday to Friday, 8am to 7pm</span>
                     </div>
 
                     <h1 class="heading-xl" style="color: #ffffff; margin-bottom: 1.25rem;">
@@ -19,7 +19,7 @@
                     </h1>
 
                     <p style="font-size: 1.125rem; line-height: 1.7; color: #cbd5e1; margin-bottom: 2rem;">
-                        Injured in New York? Don't navigate the legal system alone. Contact Attorney Adam L. Shapiro directly for aggressive, experienced representation. Available 24/7.
+                        Injured in New York? Don't navigate the legal system alone. Contact Attorney Adam L. Shapiro directly for aggressive, experienced representation. Monday to Friday, 8am to 7pm.
                     </p>
 
                     <div class="btn-action-row" style="margin-bottom: 2rem;">
@@ -51,14 +51,14 @@
         <div class="container">
             <div class="grid grid-3" style="gap: 2rem; align-items: stretch;">
                 
-                {{-- 24/7 Hotline Card --}}
+                {{-- Hotline Card --}}
                 <div class="card card-dark" style="padding: 2.25rem; display: flex; flex-direction: column;">
-                    <span class="badge badge-gold" style="margin-bottom: 0.75rem; align-self: flex-start;">24/7 Hotline</span>
+                    <span class="badge badge-gold" style="margin-bottom: 0.75rem; align-self: flex-start;">Monday to Friday, 8am to 7pm</span>
                     <h2 style="font-size: 1.5rem; font-weight: 800; color: #ffffff; margin-bottom: 0.5rem;">
                         Direct Emergency Support
                     </h2>
                     <p style="color: #cbd5e1; font-size: 0.9375rem; line-height: 1.6; margin-bottom: 1.5rem; flex-grow: 1;">
-                        Accidents happen at all hours. Our legal team is reachable around the clock to provide immediate emergency guidance.
+                        Our legal team is reachable Monday to Friday, 8am to 7pm to provide guidance on your next steps.
                     </p>
                     <div style="display: flex; flex-direction: column; gap: 1rem; margin-top: auto;">
                         <a href="tel:+19707427476" style="display: flex; align-items: center; gap: 0.75rem; color: #ffffff; text-decoration: none; font-size: 1.2rem; font-weight: 800;">
@@ -191,7 +191,7 @@
                     <div style="width: 60px; height: 60px; border-radius: 50%; background: rgba(30, 58, 138, 0.1); display: flex; align-items: center; justify-content: center; color: var(--color-primary-blue); margin-bottom: 1rem;">
                         <x-icon name="scale" size="28" />
                     </div>
-                    <h3 class="heading-sm" style="margin-bottom: 0.5rem; color: var(--color-primary);">No Win, No Fee Guarantee</h3>
+                    <h3 class="heading-sm" style="margin-bottom: 0.5rem; color: var(--color-primary);">No fee unless we win.</h3>
                     <p style="font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.6; margin: 0;">
                         We operate on 100% contingency. You pay zero legal fees upfront and nothing unless we recover compensation.
                     </p>
