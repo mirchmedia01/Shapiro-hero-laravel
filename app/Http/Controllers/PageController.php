@@ -75,12 +75,19 @@ class PageController extends Controller
 
     public function motorVehicle(): View
     {
+        $faqs = PageFaqs::for('mv');
+
         $seo = $this->seoService->forPage(
-            title: 'Car, Truck & Motorcycle Accident Lawyer New York | NYC Accident Attorney',
-            description: 'Need a car or motorcycle accident lawyer in New York? Our NYC accident attorneys handle truck, motorcycle, rideshare, and pedestrian accident claims, helping injured clients pursue compensation after serious crashes.'
+            title: 'Car Accident Lawyer Queens NY | Truck & Pedestrian | Shapiro',
+            description: 'Hurt in a car, truck, rideshare or pedestrian accident in Queens or NYC? Adam Shapiro, a former insurance defense attorney, can help. Call 970-742-7476.',
+            options: [
+                'breadcrumb' => 'Car Accident Lawyer Queens NY',
+                'service' => ['type' => 'Motor vehicle accident law', 'areas' => ['Queens', 'New York City']],
+                'faqs' => $faqs,
+            ]
         );
 
-        return view('pages.practice.motor-vehicle', compact('seo'));
+        return view('pages.practice.motor-vehicle', compact('seo', 'faqs'));
     }
 
     public function slipTripFall(): View

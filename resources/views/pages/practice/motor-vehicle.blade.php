@@ -11,10 +11,10 @@
             <div>
                 <span class="badge badge-accent" style="margin-bottom: 1.25rem;">Motor Vehicle Accident Attorney</span>
                 <h1 class="heading-xl" style="color: #ffffff; margin-bottom: 1.5rem;">
-                    New York Car Accident Lawyer &amp; <span style="color: var(--color-accent-light);">Motor Vehicle Accident Attorney</span> Serving All Five Boroughs
+                    Queens &amp; NYC Car Accident Lawyer — <span style="color: var(--color-accent-light);">Motor Vehicle Accident Attorney</span> for All Five Boroughs
                 </h1>
                 <p style="font-size: 1.125rem; line-height: 1.7; color: #cbd5e1; margin-bottom: 1.5rem;">
-                    Insurance companies move fast after a crash. We move faster. If you were injured in a car, truck, motorcycle, rideshare, or any motor vehicle collision in New York, we fight to recover every dollar you are owed.
+                    Insurance companies move fast after a crash. We move faster. If you were injured in a car, truck, motorcycle, rideshare, or any motor vehicle collision in New York, we fight to recover what you are owed.
                 </p>
                 <div class="btn-action-row" style="flex-wrap: nowrap !important; gap: 1rem;">
                     <a href="tel:+19707427476" class="btn btn-accent btn-md">
@@ -49,7 +49,7 @@
                 </div>
             </div>
             <div class="col-content">
-                <span class="section-subtitle">Maximizing Your Settlement</span>
+                <span class="section-subtitle">Your Rights After a Crash</span>
                 <h2 class="heading-lg" style="margin-bottom: 1.25rem;">Car Accident Claims in New York</h2>
                 <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1rem;">
                     A car accident can upend everything in seconds. Your health. Your income. Your ability to care for your family. What happens in the days immediately following the crash determines how much compensation you recover.
@@ -69,13 +69,52 @@
     </div>
 </section>
 
-{{-- Our Strategy (4-Step Process) --}}
+{{-- What To Do After A Crash --}}
 <section class="section section-alt">
+    <div class="container" style="max-width: 900px;">
+        <div class="section-header">
+            <span class="section-subtitle">First Steps</span>
+            <h2 class="heading-lg">What should you do after a car accident in Queens?</h2>
+        </div>
+        <ol style="list-style: none; padding: 0; margin: 0 0 1.5rem; display: flex; flex-direction: column; gap: 1rem;">
+                <li style="display: flex; gap: 1rem; align-items: flex-start;">
+                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">1</span>
+                    <span style="color: var(--color-text); line-height: 1.7;">Call 911 and get medical care, even if you feel okay. Some injuries show up later.</span>
+                </li>
+                <li style="display: flex; gap: 1rem; align-items: flex-start;">
+                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">2</span>
+                    <span style="color: var(--color-text); line-height: 1.7;">Get the police report number and the other driver's license, plate and insurance.</span>
+                </li>
+                <li style="display: flex; gap: 1rem; align-items: flex-start;">
+                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">3</span>
+                    <span style="color: var(--color-text); line-height: 1.7;">Take photos of the vehicles, the street, traffic signals and your injuries.</span>
+                </li>
+                <li style="display: flex; gap: 1rem; align-items: flex-start;">
+                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">4</span>
+                    <span style="color: var(--color-text); line-height: 1.7;">Get names and phone numbers of witnesses.</span>
+                </li>
+                <li style="display: flex; gap: 1rem; align-items: flex-start;">
+                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">5</span>
+                    <span style="color: var(--color-text); line-height: 1.7;">Notify your own insurer to start a no-fault claim. In New York, the no-fault application generally must be filed within 30 days.</span>
+                </li>
+                <li style="display: flex; gap: 1rem; align-items: flex-start;">
+                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">6</span>
+                    <span style="color: var(--color-text); line-height: 1.7;">Don't give the other driver's insurer a recorded statement before talking to a lawyer.</span>
+                </li>
+        </ol>
+        <p style="color: var(--color-text-muted); margin: 0;">
+            Need the report? <a href="{{ route('blog.show', 'how-to-get-a-copy-of-your-police-accident-report-in-nyc') }}" style="color: var(--color-primary-blue); font-weight: 600;">Here's how to get your NYC police accident report.</a>
+        </p>
+    </div>
+</section>
+
+{{-- Our Strategy (4-Step Process) --}}
+<section class="section">
     <div class="container">
         <div class="section-header">
             <span class="section-subtitle">Battle-Tested Methodology</span>
             <h2 class="heading-lg">Our 4-Step Strategic Blueprint</h2>
-            <p>We systematically deconstruct the defense's playbook to position your case for maximum recovery.</p>
+            <p>We systematically deconstruct the defense's playbook to build the strongest case we can.</p>
         </div>
 
         <div class="grid grid-4" style="gap: 1.5rem;">
@@ -87,7 +126,7 @@
             <div class="card" style="border-top: 4px solid var(--color-primary);">
                 <span style="font-size: 2rem; font-weight: 800; color: var(--color-accent); margin-bottom: 0.5rem; display: block;">02</span>
                 <h3 class="card-title">Expert Consultation</h3>
-                <p class="card-text">We coordinate with top orthopedic surgeons, neurologists, and accident reconstruction engineers to validate your injuries.</p>
+                <p class="card-text">We work with orthopedic surgeons, neurologists, and accident reconstruction engineers to validate your injuries.</p>
             </div>
             <div class="card" style="border-top: 4px solid var(--color-primary);">
                 <span style="font-size: 2rem; font-weight: 800; color: var(--color-accent); margin-bottom: 0.5rem; display: block;">03</span>
@@ -96,7 +135,7 @@
             </div>
             <div class="card" style="border-top: 4px solid var(--color-primary);">
                 <span style="font-size: 2rem; font-weight: 800; color: var(--color-accent); margin-bottom: 0.5rem; display: block;">04</span>
-                <h3 class="card-title">Maximum Results</h3>
+                <h3 class="card-title">Negotiation &amp; Trial</h3>
                 <p class="card-text">Negotiating from an unyielding position of strength, ready and willing to take the defendant to trial if their offer falls short.</p>
             </div>
         </div>
@@ -155,7 +194,7 @@
                         Commercial truck accidents involve severe injuries and complex federal FMCSA regulations. Unlike standard passenger car claims, liability often extends across multiple entities: the driver, the trucking company, the cargo loader, and equipment manufacturers.
                     </p>
                     <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.25rem;">
-                        Commercial carriers carry commercial policies from $1M to $10M+. We act immediately to secure vital telemetry, driver electronic logs, and maintenance records before they can be altered or erased.
+                        Commercial carriers often carry much larger policies. We act immediately to secure vital telemetry, driver electronic logs, and maintenance records before they can be altered or erased.
                     </p>
                     <div class="btn-action-row" style="margin-top: auto; padding-top: 1.25rem; flex-wrap: nowrap !important; gap: 1rem;">
                         <a href="{{ route('contact') }}" class="btn btn-accent btn-md">Free Truck Claim Review &rarr;</a>
@@ -166,7 +205,7 @@
         </div>
 
         {{-- Specialized Areas (Motorcycle, Rideshare, Hit and Run) in One Clean Row --}}
-        <div class="grid grid-3" style="gap: 1.5rem;">
+        <div class="grid grid-4" style="gap: 1.5rem;">
             <div class="card" style="padding: 1.75rem;">
                 <span class="badge badge-red" style="margin-bottom: 0.75rem; align-self: flex-start;">Rider Defense</span>
                 <h4 class="card-title">Motorcycle Accidents</h4>
@@ -179,7 +218,15 @@
                 <span class="badge badge-gold" style="margin-bottom: 0.75rem; align-self: flex-start;">Uber &amp; Lyft</span>
                 <h4 class="card-title">Rideshare Collisions</h4>
                 <p class="card-text" style="line-height: 1.6; margin-bottom: 0;">
-                    Coverage depends on driver app status — whether waiting for a fare or transporting passengers under a $1M corporate policy. We maximize recovery under every applicable tier.
+                    Coverage depends on driver app status — whether waiting for a fare or transporting passengers under the rideshare company's policy. We maximize recovery under every applicable tier.
+                </p>
+            </div>
+
+            <div class="card" style="padding: 1.75rem;">
+                <span class="badge badge-gold" style="margin-bottom: 0.75rem; align-self: flex-start;">City &amp; Transit</span>
+                <h4 class="card-title">Bus Accidents</h4>
+                <p class="card-text" style="line-height: 1.6; margin-bottom: 0;">
+                    If a city vehicle or the MTA was involved, a Notice of Claim is usually due within 90 days.
                 </p>
             </div>
 
@@ -191,6 +238,10 @@
                 </p>
             </div>
         </div>
+
+        <p style="text-align: center; color: var(--color-text-muted); font-size: 0.95rem; margin: 2rem 0 0;">
+            Also see <a href="{{ route('practice.ebike-scooter') }}" style="color: var(--color-primary-blue); font-weight: 600;">e-bike and scooter crashes</a>. If a loved one was killed in a crash, see <a href="{{ route('practice.wrongful-death') }}" style="color: var(--color-primary-blue); font-weight: 600;">fatal car accidents and wrongful death claims</a>.
+        </p>
     </div>
 </section>
 
@@ -241,57 +292,7 @@
             <p>Straightforward guidance on New York motor vehicle accident litigation.</p>
         </div>
 
-        <div class="faq-list" style="max-width: 900px; margin: 0 auto;">
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What should I do immediately after a car accident in New York?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Call the police and ensure an official report is filed. Seek medical attention immediately even if you feel fine — an initial gap in treatment is the primary weapon insurers use to devalue claims. Document the scene with photos, gather witness info, and call us before speaking to any insurance adjuster.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>How much is a car accident worth in New York?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>It depends on injury severity, duration of treatment, lost income, and available insurance coverage. What is consistent is that the first offer is almost never the right number. We evaluate every factor and fight for what your case is actually worth.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>How long will my case take?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Straightforward cases can settle in months. Cases involving serious injuries or disputed fault can take longer and may go to trial. We keep you informed at every stage and never push you toward a fast settlement that undervalues your claim.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if I was partially at fault?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>You can still recover under New York's comparative fault law. Your recovery is reduced proportionally by your percentage of fault, but not eliminated. We fight to ensure your assigned fault percentage strictly reflects the actual facts.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if the driver who hit me had no insurance?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>We pursue recovery through your own uninsured motorist coverage and through New York's Motor Vehicle Accident Indemnification Corporation (MVAIC). An uninsured driver does not mean an uncompensated victim.</p>
-                </div>
-            </div>
-        </div>
+        @include('partials.faq-list', ['faqs' => $faqs])
     </div>
 </section>
 
@@ -304,6 +305,9 @@
                 <h2 class="heading-lg" style="margin-bottom: 1.25rem;">Talk to Adam Before You Talk to the Insurance Company</h2>
                 <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.5rem;">
                     Before you give a recorded statement, accept a quick settlement offer, or sign any insurance documents, call us first. The consultation is free, and there is zero fee unless we win.
+                </p>
+                <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.5rem;">
+                    Learn more about <a href="{{ route('practice.personal-injury') }}" style="color: var(--color-primary-blue); font-weight: 600;">New York personal injury cases</a> or <a href="{{ route('about') }}" style="color: var(--color-primary-blue); font-weight: 600;">Adam's background</a>.
                 </p>
                 <div style="background: #ffffff; padding: 1.75rem; border-radius: var(--radius-lg); margin-bottom: 2rem; border-left: 4px solid var(--color-accent); box-shadow: var(--shadow-sm);">
                     <div style="font-weight: 700; color: var(--color-primary); font-size: 1.15rem; margin-bottom: 0.5rem;">Direct Access to Adam Shapiro</div>
