@@ -4,6 +4,8 @@ namespace App\Http\Controllers;
 
 use App\Services\BlogService;
 use App\Services\SeoService;
+use App\Support\PageFaqs;
+use App\Support\SiteUrl;
 use Illuminate\View\View;
 
 class PageController extends Controller
@@ -15,12 +17,33 @@ class PageController extends Controller
 
     public function about(): View
     {
+        $faqs = PageFaqs::for('about');
+        $base = SiteUrl::base();
+
         $seo = $this->seoService->forPage(
-            title: 'About Adam L.Shapiro Personal Injury Attorney Since 1994 Shapiro',
-            description: 'Attorney Adam L. Shapiro has been fighting for New York & Florida injury victims since 1994. Former defense attorney for Lloyds of London and Harley Davidson — now exclusively on your side. Free consultation.'
+            title: 'Adam L. Shapiro, Personal Injury Lawyer | Shapiro the Hero',
+            description: 'Meet Adam L. Shapiro: Queens native, former insurance defense attorney and the personal injury lawyer behind "Need a Hero? Call Shapiro" in Forest Hills.',
+            options: [
+                'webpage_type' => 'ProfilePage',
+                'breadcrumb' => 'About Adam L. Shapiro',
+                'main_entity' => $base.'/about-us/#adam-shapiro',
+                'faqs' => $faqs,
+                'nodes' => [[
+                    '@type' => 'Person',
+                    '@id' => $base.'/about-us/#adam-shapiro',
+                    'name' => 'Adam L. Shapiro',
+                    'jobTitle' => 'Founder & Managing Attorney',
+                    'url' => $base.'/about-us/',
+                    'worksFor' => ['@id' => $base.'/#organization'],
+                    'alumniOf' => [
+                        ['@type' => 'CollegeOrUniversity', 'name' => 'University of Miami School of Law'],
+                        ['@type' => 'CollegeOrUniversity', 'name' => 'University at Albany (SUNY)'],
+                    ],
+                ]],
+            ]
         );
 
-        return view('pages.about', compact('seo'));
+        return view('pages.about', compact('seo', 'faqs'));
     }
 
     public function services(): View

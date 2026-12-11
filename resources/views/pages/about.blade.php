@@ -13,7 +13,7 @@
             <div>
                 <span class="badge badge-gold" style="margin-bottom: 1.25rem;">Founding Attorney Biography</span>
                 <h1 class="heading-xl about-hero-heading" style="color: #ffffff; font-size: clamp(2rem, 3.2vw, 2.75rem); line-height: 1.25; margin-bottom: 1.35rem;">
-                    Meet Adam L. Shapiro &mdash; <span style="color: var(--color-accent-light);">Personal Injury Attorney</span> Licensed in New York &amp; Florida
+                    Meet Adam L. Shapiro &mdash; <span style="color: var(--color-accent-light);">Queens Personal Injury Attorney</span> Licensed in New York &amp; Florida
                 </h1>
                 <p style="font-size: 1.125rem; line-height: 1.8; color: #cbd5e1; margin-bottom: 1.25rem;">
                     Adam L. Shapiro has been fighting for injured New Yorkers since 1994. Based in Forest Hills, Queens, he represents accident victims, injured workers, and families across New York and Florida. Car crashes. Construction falls. Slip and fall injuries. Medical malpractice. Workers’ comp. Wrongful death.
@@ -124,7 +124,7 @@
                 30 Years of Civil Litigation &mdash; Representing Both Plaintiffs and Defendants
             </h2>
             <p style="font-size: 1.125rem; line-height: 1.8; color: var(--color-text-muted);">
-                A storied legal career forged across high-stakes corporate courtrooms, aviation disaster investigations, and over three decades of tenacious trial advocacy for New York's injured victims.
+                A storied legal career forged across high-stakes corporate courtrooms, aviation litigation, and over three decades of tenacious trial advocacy for New York's injured victims.
             </p>
         </div>
 
@@ -133,13 +133,13 @@
             {{-- Left Column: Timeline Journey --}}
             <div>
                 <div class="litigation-timeline">
-                    {{-- 1993 --}}
+                    {{-- 1994 --}}
                     <div class="timeline-step">
                         <div class="timeline-marker"></div>
-                        <span class="timeline-year-tag">1993 &bull; Miami, Florida</span>
+                        <span class="timeline-year-tag">1994 &bull; Miami, Florida</span>
                         <h4>Florida Foundations &amp; Aviation Litigation</h4>
                         <p>
-                            Adam started his legal career in Florida in 1993. Criminal defense first. Then, insurance and aviation litigation at two major Miami firms, representing institutional clients in high-stakes national and international cases.
+                            Adam started his legal career in Florida in 1994. Criminal defense first. Then, insurance and aviation litigation at two major Miami firms, representing institutional clients in high-stakes national and international cases.
                         </p>
                     </div>
 
@@ -411,7 +411,7 @@
                                 <span style="font-size: 0.8125rem; color: var(--color-text-muted);">Multi-State Jurisdictional Reach</span>
                             </div>
                         </div>
-                        <span style="background: #e0f2fe; color: #0369a1; font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.65rem; border-radius: 999px; white-space: nowrap;">Licensed 1993</span>
+                        <span style="background: #e0f2fe; color: #0369a1; font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.65rem; border-radius: 999px; white-space: nowrap;">Licensed 1994</span>
                     </div>
 
                     {{-- US District Courts --}}
@@ -440,7 +440,7 @@
                         Bar Admissions, Associations &amp; Awards
                     </h3>
                     <p style="font-size: 0.9375rem; color: var(--color-text-muted); margin: 0.35rem 0 0 0;">
-                        Adam is recognized nationally and locally as one of New York’s top personal injury attorneys:
+                        Adam's memberships and honors include:
                     </p>
                 </div>
                 <div class="btn-action-row" style="margin: 0; flex-wrap: nowrap !important;">
@@ -497,6 +497,31 @@
 </section>
 
 {{-- =========================================================================
+     5b. CELEBRATING JUSTICE PODCAST + FAQ
+     ========================================================================= --}}
+<section class="section" style="background: #ffffff;">
+    <div class="container" style="max-width: 900px;">
+        <div class="section-header" style="text-align: center; margin: 0 auto 2.5rem;">
+            <span class="section-subtitle">In His Own Words</span>
+            <h2 class="heading-lg" style="margin-bottom: 1rem;">Hear Adam on the Celebrating Justice podcast</h2>
+            <p style="font-size: 1.0625rem; line-height: 1.8; color: var(--color-text-muted);">
+                Adam talked with host Chad Sands of Trial Lawyers Journal about his switch from defense to plaintiff work, the hard early years, and why returning calls matters.
+            </p>
+            @if(config('site.podcast_episode_url'))
+            <p style="margin-top: 1rem;"><a href="{{ config('site.podcast_episode_url') }}" target="_blank" rel="noopener" style="font-weight: 700; color: var(--color-primary-blue); text-decoration: none;">Listen to the Celebrating Justice episode &rarr;</a></p>
+            @endif
+        </div>
+
+        <h3 style="font-size: 1.35rem; font-weight: 800; color: var(--color-primary); text-align: center; margin: 0 0 1.5rem; font-family: var(--font-heading);">Frequently Asked Questions</h3>
+        @include('partials.faq-list', ['faqs' => $faqs])
+
+        <p style="text-align: center; margin-top: 2rem;">
+            <a href="{{ route('references') }}" style="font-weight: 700; color: var(--color-primary-blue); text-decoration: none;">Read client reviews &rarr;</a>
+        </p>
+    </div>
+</section>
+
+{{-- =========================================================================
      6. AREAS OF PRACTICE & FREE CONSULTATION
      ========================================================================= --}}
 <section class="section section-alt">
@@ -511,13 +536,14 @@
                     Adam fights for victims across every major personal injury category in New York:
                 </p>
                 <ul style="padding-left: 1.25rem; font-size: 0.95rem; color: var(--color-text-muted); line-height: 1.8; margin-bottom: 1.5rem;">
-                    <li>Car, truck, motorcycle, and rideshare accidents</li>
-                    <li>Construction site accidents and scaffold injuries</li>
-                    <li>Slip and fall on private or public property</li>
-                    <li>Workers’ compensation claims</li>
-                    <li>Medical malpractice</li>
-                    <li>Wrongful death</li>
-                    <li>Defective products</li>
+                    <li><a href="{{ route('practice.motor-vehicle') }}" style="color: var(--color-primary-blue); font-weight: 600;">Car, truck, motorcycle, and rideshare accidents</a></li>
+                    <li><a href="{{ route('practice.construction-accident') }}" style="color: var(--color-primary-blue); font-weight: 600;">Construction site accidents and scaffold injuries</a></li>
+                    <li><a href="{{ route('practice.slip-trip-fall') }}" style="color: var(--color-primary-blue); font-weight: 600;">Slip and fall on private or public property</a></li>
+                    <li><a href="{{ route('practice.workers-compensation') }}" style="color: var(--color-primary-blue); font-weight: 600;">Workers’ compensation claims</a></li>
+                    <li><a href="{{ route('practice.medical-malpractice') }}" style="color: var(--color-primary-blue); font-weight: 600;">Medical malpractice</a></li>
+                    <li><a href="{{ route('practice.wrongful-death') }}" style="color: var(--color-primary-blue); font-weight: 600;">Wrongful death</a></li>
+                    <li><a href="{{ route('practice.ebike-scooter') }}" style="color: var(--color-primary-blue); font-weight: 600;">E-bike and electric scooter accidents</a></li>
+                    <li><a href="{{ route('practice.personal-injury') }}" style="color: var(--color-primary-blue); font-weight: 600;">Defective products</a></li>
                 </ul>
                 <p style="font-size: 1.05rem; font-weight: 700; color: var(--color-primary);">
                     Hurt badly or slightly, Adam treats every case like war.

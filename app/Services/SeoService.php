@@ -14,7 +14,7 @@ class SeoService
     /**
      * Build SEO data for a static page.
      *
-     * @param  array{breadcrumb?: string, webpage_type?: string, nodes?: array<int, array<string, mixed>>, service?: array{type: string, areas: array<int, string>}, faqs?: array<int, array{q: string, a: string}>}  $options
+     * @param  array{breadcrumb?: string, main_entity?: string, webpage_type?: string, nodes?: array<int, array<string, mixed>>, service?: array{type: string, areas: array<int, string>}, faqs?: array<int, array{q: string, a: string}>}  $options
      * @return array<string, mixed>
      */
     public function forPage(string $title, string $description, ?string $canonicalUrl = null, ?string $image = null, array $options = []): array
@@ -50,6 +50,10 @@ class SeoService
             'about' => ['@id' => $base.'/#organization'],
             'breadcrumb' => ['@id' => $canonical.'#breadcrumb'],
         ];
+
+        if (! empty($options['main_entity'])) {
+            $webPage['mainEntity'] = ['@id' => $options['main_entity']];
+        }
 
         $graph = [
             $this->legalService($base),
