@@ -25,13 +25,15 @@
                     <p style="font-size: 0.85rem; color: var(--color-text-muted); margin: 0; line-height: 1.5;">Forest Hills &bull; Flushing &bull; Astoria &bull; Jamaica &bull; Bayside</p>
                 </div>
 
+                @empty($hideBrooklyn)
                 <div style="background: var(--color-bg-alt); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; border-left: 4px solid var(--color-primary-blue);">
-                    <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.35rem;">
+                <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.35rem;">
                         <h4 style="font-size: 1.05rem; font-weight: 800; color: var(--color-primary); margin: 0;">Brooklyn</h4>
                         <span style="font-size: 0.75rem; font-weight: 700; color: var(--color-primary-blue);">Kings County</span>
                     </div>
                     <p style="font-size: 0.85rem; color: var(--color-text-muted); margin: 0; line-height: 1.5;">Downtown &bull; Crown Heights &bull; Flatbush &bull; Bay Ridge &bull; Bushwick</p>
                 </div>
+                @endempty
 
                 <div style="background: var(--color-bg-alt); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 1.25rem 1.5rem; border-left: 4px solid var(--color-accent);">
                     <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.35rem;">

@@ -136,12 +136,19 @@ class PageController extends Controller
 
     public function wrongfulDeath(): View
     {
+        $faqs = PageFaqs::for('wd');
+
         $seo = $this->seoService->forPage(
-            title: 'Wrongful Death Attorney in New York | Need a Hero? Call Shapiro!',
-            description: 'Wrongful Death Attorney New York helping families pursue compensation for funeral expenses, lost income, and family support. Shapiro offers a free consultation with no fee unless we win.'
+            title: 'Wrongful Death Lawyer Queens NY | NYC Families | Shapiro',
+            description: 'Lost a loved one because of someone\'s negligence in Queens or NYC? Adam Shapiro explains who can file, deadlines and next steps. Call 970-742-7476.',
+            options: [
+                'breadcrumb' => 'Wrongful Death Lawyer Queens NY',
+                'service' => ['type' => 'Wrongful death law', 'areas' => ['Queens', 'New York City']],
+                'faqs' => $faqs,
+            ]
         );
 
-        return view('pages.practice.wrongful-death', compact('seo'));
+        return view('pages.practice.wrongful-death', compact('seo', 'faqs'));
     }
 
     public function constructionAccident(): View

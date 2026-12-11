@@ -12,9 +12,9 @@
     <div class="container">
         <div class="hero-grid">
             <div>
-                <span class="badge badge-accent" style="margin-bottom: 1.25rem;">Compassionate &amp; Relentless Advocacy</span>
+                <span class="badge badge-accent" style="margin-bottom: 1.25rem;">Compassionate Advocacy for Families</span>
                 <h1 class="heading-xl" style="color: #ffffff; margin-bottom: 1.5rem;">
-                    Wrongful Death Lawyer New York City — <span style="color: var(--color-accent-light);">NYC Wrongful Death Attorney</span> Serving Queens, Brooklyn, Manhattan &amp; All Five Boroughs
+                    Wrongful Death Lawyer for <span style="color: var(--color-accent-light);">Queens &amp; New York City Families</span>
                 </h1>
                 <p style="font-size: 1.125rem; line-height: 1.7; color: #cbd5e1; margin-bottom: 1.25rem;">
                     Someone took a life they had no right to take. The law gives your family one path to justice. We have been walking that path with New York families since 1994.
@@ -96,19 +96,19 @@
 
         <div class="grid grid-4" style="gap: 1.5rem; margin-bottom: 3.5rem;">
             <div class="card" style="border-top: 4px solid var(--color-primary); padding: 1.75rem;">
-                <h4 class="card-title">Motor Vehicle Crashes</h4>
+                <h4 class="card-title"><a href="{{ route('practice.motor-vehicle') }}" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-accent);">Motor Vehicle Crashes</a></h4>
                 <p class="card-text">Fatal car, truck, motorcycle, bicycle, pedestrian, and rideshare accidents across NYC expressways and city streets.</p>
             </div>
             <div class="card" style="border-top: 4px solid var(--color-primary); padding: 1.75rem;">
-                <h4 class="card-title">Construction Catastrophes</h4>
+                <h4 class="card-title"><a href="{{ route('practice.construction-accident') }}" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-accent);">Construction Catastrophes</a></h4>
                 <p class="card-text">Construction site deaths under NY Labor Law §240 and §241, scaffold collapses, crane failures, and excavation cave-ins.</p>
             </div>
             <div class="card" style="border-top: 4px solid var(--color-primary); padding: 1.75rem;">
-                <h4 class="card-title">Medical Malpractice</h4>
-                <p class="card-text">Surgical errors, anesthesia deaths, missed and delayed cancer diagnoses, and fatal emergency room discharges.</p>
+                <h4 class="card-title"><a href="{{ route('practice.medical-malpractice') }}" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-accent);">Medical Malpractice</a></h4>
+                <p class="card-text">Surgical errors, missed and delayed cancer diagnoses, and fatal emergency room discharges.</p>
             </div>
             <div class="card" style="border-top: 4px solid var(--color-primary); padding: 1.75rem;">
-                <h4 class="card-title">Premises Liability</h4>
+                <h4 class="card-title"><a href="{{ route('practice.slip-trip-fall') }}" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-accent);">Premises Liability</a></h4>
                 <p class="card-text">Slip, trip, and fall fatalities on negligent premises, defective elevators, stair collapse, and hazardous building conditions.</p>
             </div>
             <div class="card" style="border-top: 4px solid var(--color-primary); padding: 1.75rem;">
@@ -120,12 +120,12 @@
                 <p class="card-text">Defective industrial equipment failures, dangerous automotive components, and lithium-ion battery fire fatalities.</p>
             </div>
             <div class="card" style="border-top: 4px solid var(--color-primary); padding: 1.75rem;">
-                <h4 class="card-title">Pedestrian &amp; E-Bikes</h4>
+                <h4 class="card-title"><a href="{{ route('practice.ebike-scooter') }}" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-accent);">Pedestrian &amp; E-Bikes</a></h4>
                 <p class="card-text">Pedestrian and bicycle fatalities caused by speeding motorists, commercial delivery e-bikes, and bus collisions.</p>
             </div>
             <div class="card" style="border-top: 4px solid var(--color-primary); padding: 1.75rem;">
-                <h4 class="card-title">Workplace Accidents</h4>
-                <p class="card-text">Industrial and workplace accidents involving gross employer or third-party subcontractor negligence.</p>
+                <h4 class="card-title"><a href="{{ route('practice.workers-compensation') }}" style="color: inherit; text-decoration: underline; text-decoration-color: var(--color-accent);">Workplace Accidents</a></h4>
+                <p class="card-text">Industrial and workplace accidents involving gross employer or third-party subcontractor negligence. Families may also qualify for workers' comp death benefits.</p>
             </div>
         </div>
 
@@ -202,13 +202,48 @@
                     </p>
                     <a href="tel:+19707427476" class="btn btn-accent btn-md">Preserve Evidence Today</a>
                 </div>
+            </div>
+        </div>
+    </div>
+</section>
 
-                <div class="card" style="padding: 2rem; background: #ffffff; border: 1px solid var(--color-border);">
-                    <h4 style="color: var(--color-primary); font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem;">Wrongful Death in New York vs. Other States</h4>
-                    <p style="color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.7; margin: 0;">
-                        New York is one of the few states that still restricts wrongful death damages to economic losses only. Grief, emotional suffering, and loss of companionship are not currently compensable under state law, though legislative efforts like the Grieving Families Act have sought to change this for years. What that means practically: the financial case has to be built with precision. Lost income projections, lifetime earnings calculations, economic expert testimony. We build that record thoroughly. The law limits the categories. It does not limit how hard we fight within them.
-                    </p>
-                </div>
+{{-- Who Can File & Step By Step --}}
+<section class="section">
+    <div class="container">
+        <div class="grid grid-2" style="gap: 2rem; align-items: stretch;">
+            <div class="card" style="padding: 2.5rem; background: var(--color-bg-alt);">
+                <span class="badge badge-blue" style="margin-bottom: 1rem; align-self: flex-start;">The Estate</span>
+                <h2 class="heading-md" style="margin-bottom: 1rem;">Who can file a wrongful death claim in New York?</h2>
+                <p style="color: var(--color-text-muted); line-height: 1.7; margin: 0 0 1rem;">
+                    In New York, the claim is filed by the personal representative of the person's estate: the executor named in a will, or an administrator appointed by the Surrogate's Court if there's no will. Any money recovered goes to the surviving family members the law recognizes, such as a spouse, children or parents. If no representative has been appointed yet, Adam can help the family start that process.
+                </p>
+                <p style="margin: 0;"><a href="{{ route('blog.show', 'who-can-file-a-wrongful-death-lawsuit-in-new-york') }}" style="color: var(--color-primary-blue); font-weight: 700;">More on who can file a wrongful death lawsuit in New York &rarr;</a></p>
+            </div>
+            <div class="card" style="padding: 2.5rem; background: var(--color-bg-alt);">
+                <span class="badge badge-gold" style="margin-bottom: 1rem; align-self: flex-start;">What To Expect</span>
+                <h2 class="heading-md" style="margin-bottom: 1rem;">How does a wrongful death case work, step by step?</h2>
+                <ol style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 1rem;">
+                <li style="display: flex; gap: 1rem; align-items: flex-start;">
+                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">1</span>
+                    <span style="color: var(--color-text-muted); line-height: 1.7;"><strong style="color: var(--color-primary);">A first conversation.</strong> You tell Adam what happened, at your own pace. He explains the family's options.</span>
+                </li>
+                <li style="display: flex; gap: 1rem; align-items: flex-start;">
+                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">2</span>
+                    <span style="color: var(--color-text-muted); line-height: 1.7;"><strong style="color: var(--color-primary);">Estate paperwork.</strong> If needed, a family member is appointed personal representative through the Surrogate's Court.</span>
+                </li>
+                <li style="display: flex; gap: 1rem; align-items: flex-start;">
+                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">3</span>
+                    <span style="color: var(--color-text-muted); line-height: 1.7;"><strong style="color: var(--color-primary);">Investigation.</strong> The firm gathers police, medical and accident records and identifies everyone responsible.</span>
+                </li>
+                <li style="display: flex; gap: 1rem; align-items: flex-start;">
+                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">4</span>
+                    <span style="color: var(--color-text-muted); line-height: 1.7;"><strong style="color: var(--color-primary);">The claim.</strong> Adam presents the claim to the insurers and, if needed, files a lawsuit before the deadline.</span>
+                </li>
+                <li style="display: flex; gap: 1rem; align-items: flex-start;">
+                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">5</span>
+                    <span style="color: var(--color-text-muted); line-height: 1.7;"><strong style="color: var(--color-primary);">Resolution.</strong> Most cases settle; some go to trial.</span>
+                </li>
+                </ol>
             </div>
         </div>
     </div>
@@ -223,67 +258,7 @@
             <p>Answers to difficult legal questions during a challenging time.</p>
         </div>
 
-        <div class="faq-list" style="max-width: 900px; margin: 0 auto;">
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Who files the wrongful death lawsuit if there is no will?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>The court appoints a personal representative for the estate. We help families navigate that process immediately so no deadlines are jeopardized.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Can multiple family members share in a wrongful death recovery?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Yes. The estate representative files the claim and any recovery is distributed among the eligible beneficiaries, typically the spouse, children, and parents of the deceased, according to New York law.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if the person who caused the death is facing criminal charges?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>The civil wrongful death case runs separately from any criminal prosecution. A criminal conviction is not required to win a civil wrongful death claim. The standard of proof is lower in civil court.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if my loved one was partly at fault for the accident?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>New York’s comparative fault rules apply. Recovery is reduced proportionally by the deceased’s share of fault but is not eliminated entirely. We fight to keep that percentage as close to the actual facts as possible.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What does it cost to hire a wrongful death attorney?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Nothing upfront. We work on contingency. No win, no fee.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>How long does a wrongful death case take?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>It depends on the complexity of the case and whether the defendant’s insurer is willing to pay what the case is worth. Straightforward cases can resolve in months. Cases involving disputed liability or serious damages often take longer and may go to trial. We do not push families toward fast settlements that undervalue their loss.</p>
-                </div>
-            </div>
-        </div>
+        @include('partials.faq-list', ['faqs' => $faqs])
     </div>
 </section>
 
@@ -293,7 +268,7 @@
         <div class="grid grid-2" style="gap: 3.5rem; align-items: flex-start;">
             <div>
                 <span class="section-subtitle">The First Call Costs Nothing</span>
-                <h2 class="heading-lg" style="margin-bottom: 1.25rem;">Demand Justice For Your Family</h2>
+                <h2 class="heading-lg" style="margin-bottom: 1.25rem;">Talk with Adam About Your Family's Options</h2>
                 <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.5rem;">
                     Your family has already paid enough. The consultation is free. Adam is reachable from the first call. No pressure, no obligation, strictly confidential.
                 </p>
@@ -303,6 +278,9 @@
                         Before you speak to any insurance adjuster, sign anything, or accept anything, call us first.
                     </p>
                 </div>
+                <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.5rem;">
+                    Learn more about <a href="{{ route('about') }}" style="color: var(--color-primary-blue); font-weight: 600;">Adam</a> or about <a href="{{ route('practice.personal-injury') }}" style="color: var(--color-primary-blue); font-weight: 600;">New York personal injury cases</a>.
+                </p>
                 <div style="display: flex; flex-direction: column; gap: 0.75rem;">
                     <a href="tel:+19707427476" class="btn btn-primary btn-lg" style="display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem; text-decoration: none;">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
@@ -320,7 +298,7 @@
 </section>
 
 {{-- Five Boroughs and Long Island Section --}}
-@include('partials.jurisdiction-reach')
+@include('partials.jurisdiction-reach', ['hideBrooklyn' => true])
 
 {{-- Cases We Handle Matrix --}}
 @include('partials.cases-we-handle')
