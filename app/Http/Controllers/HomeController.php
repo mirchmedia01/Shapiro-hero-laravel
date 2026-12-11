@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Services\BlogService;
 use App\Services\SeoService;
+use App\Support\PageFaqs;
 use Illuminate\View\View;
 
 class HomeController extends Controller
@@ -17,12 +18,15 @@ class HomeController extends Controller
     {
         $recentPosts = $this->blogService->getRecentPosts(3);
 
+        $faqs = PageFaqs::for('home');
+
         $seo = $this->seoService->forPage(
-            title: 'New York Personal Injury Attorney for Accident & Injury Claims | Shapiro',
-            description: 'Injured in New York? Shapiro the Hero helps victims pursue compensation for car accidents, slip and falls, construction injuries, and workers’ compensation claims. Get your free consultation today.',
-            canonicalUrl: url('/')
+            title: 'Personal Injury Lawyer Queens & NY | Shapiro the Hero',
+            description: 'Need a Hero? Call Shapiro. Adam L. Shapiro, a former insurance defense lawyer, helps people hurt in Queens and across New York. Call (970) 742-7476.',
+            canonicalUrl: url('/'),
+            options: ['faqs' => $faqs]
         );
 
-        return view('pages.home', compact('recentPosts', 'seo'));
+        return view('pages.home', compact('recentPosts', 'seo', 'faqs'));
     }
 }

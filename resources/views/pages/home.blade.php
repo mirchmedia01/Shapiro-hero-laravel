@@ -18,13 +18,13 @@
                 </div>
 
                 <h1 class="heading-xl" style="color: #ffffff; margin-bottom: 1.5rem; letter-spacing: -0.02em;">
-                    New York Personal <br>
+                    Queens &amp; New York Personal <br>
                     <span style="color: #ffffff;">Injury Lawyer</span> <br>
                     <span style="display: inline-block; font-size: 0.52em; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: #D62828; border-bottom: 2px solid #D62828; padding-bottom: 0.25rem; margin-top: 0.5rem;">Fighting for You Since 1994</span>
                 </h1>
 
                 <p style="font-size: 1.125rem; line-height: 1.7; color: #cbd5e1; margin-bottom: 2.25rem; max-width: 620px; width: 100%; word-break: normal; overflow-wrap: break-word;">
-                    When you're hit, we hit back harder. Adam L. Shapiro is the shield between you and the insurance giants. Over 30+ years of aggressive trial representation across New York City and Long Island. <strong>No fee unless we win your case.</strong>
+                    When you're hit, we hit back harder. Adam L. Shapiro is the shield between you and the insurance giants. 30+ years of aggressive trial representation for injured people, from our office in Forest Hills, Queens, across all of New York. <strong>No fee unless we win your case.</strong>
                 </p>
 
                 <div class="btn-action-row" style="margin-bottom: 2.5rem;">
@@ -140,7 +140,7 @@
             <span class="section-subtitle">Dedicated Practice Areas</span>
             <h2 class="heading-lg" style="margin-bottom: 0.75rem;">Our Practice Areas</h2>
             <p style="font-size: 1.125rem; line-height: 1.7; color: var(--color-text-muted);">
-                We provide elite legal representation across a wide spectrum of personal injury litigation. When you’ve been wronged, we’re here to right it.
+                We represent people across every major type of personal injury case. When you’ve been wronged, we’re here to right it.
             </p>
         </div>
 
@@ -156,9 +156,43 @@
                         Someone’s negligence put you in a hospital bed. Now their insurance company is working to minimize what they pay you. We fight for injury victims across New York and Florida, from catastrophic accidents to serious injuries that change lives permanently.
                     </p>
                     <p style="font-size: 0.9rem; line-height: 1.65; color: #1e293b; font-weight: 600; margin-bottom: 1.25rem;">
-                        We move fast. We build strong. We recover every dollar available to you.
+                        We move fast. We build strong. We build your case to recover what the law allows.
                     </p>
                     <a href="{{ route('practice.personal-injury') }}" class="practice-card-link">
+                        <span>LEARN MORE</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            {{-- Practice 1b: Motor Vehicle Accidents --}}
+            <div class="practice-card">
+                <div class="practice-card-media">
+                    <img src="{{ asset('assets/media/practice-areas/motor-vehicle-accident-lawyer.jpg') }}" alt="Car Accident Lawyer in Queens" class="practice-card-image" loading="lazy">
+                </div>
+                <div class="practice-card-body">
+                    <h3 class="practice-card-title">Motor Vehicle Accidents</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.65; color: var(--color-text-muted); margin-bottom: 1.25rem;">
+                        Car, truck, motorcycle, rideshare and pedestrian crashes. New York's no-fault rules decide who pays your first medical bills, and the 'serious injury' threshold decides whether you can claim pain and suffering. Adam used to defend insurers, so he knows how they size up a crash claim.
+                    </p>
+                    <a href="{{ route('practice.motor-vehicle') }}" class="practice-card-link">
+                        <span>LEARN MORE</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            {{-- Practice 1c: Construction Accidents --}}
+            <div class="practice-card">
+                <div class="practice-card-media">
+                    <img src="{{ asset('assets/media/practice-areas/construction-accident-lawyer.png') }}" alt="Construction Accident Lawyer NYC" class="practice-card-image" loading="lazy">
+                </div>
+                <div class="practice-card-body">
+                    <h3 class="practice-card-title">Construction Accidents</h3>
+                    <p style="font-size: 0.9rem; line-height: 1.65; color: var(--color-text-muted); margin-bottom: 1.25rem;">
+                        Scaffold and ladder falls, falling objects, trench collapses and electrocution. New York's Labor Law 240 and 241 can make the property owner and general contractor responsible, on top of workers' comp. Union and non-union workers.
+                    </p>
+                    <a href="{{ route('practice.construction-accident') }}" class="practice-card-link">
                         <span>LEARN MORE</span>
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
                     </a>
@@ -213,7 +247,7 @@
                 <div class="practice-card-body">
                     <h3 class="practice-card-title">Workers’ Compensation in New York</h3>
                     <p style="font-size: 0.9rem; line-height: 1.65; color: var(--color-text-muted); margin-bottom: 1.25rem;">
-                        Your employer’s workers’ comp insurer is not neutral. Their job is to close your claim cheap. We handle full compensation proceedings and investigate whether a third party carries separate personal injury liability. That can mean two claims running at once, maximizing everything you recover.
+                        Your employer’s workers’ comp insurer is not neutral. Their job is to close your claim cheap. We handle full compensation proceedings and investigate whether a third party carries separate personal injury liability. That can mean two claims running at once.
                     </p>
                     <a href="{{ route('practice.workers-compensation') }}" class="practice-card-link">
                         <span>LEARN MORE</span>
@@ -230,7 +264,7 @@
                 <div class="practice-card-body">
                     <h3 class="practice-card-title">Medical Malpractice &amp; Surgical Errors</h3>
                     <p style="font-size: 0.9rem; line-height: 1.65; color: var(--color-text-muted); margin-bottom: 1.25rem;">
-                        Surgical errors. Misdiagnoses. Birth injuries. Medication mistakes. These cases require medical experts and a team that will not back down when the hospital’s legal department shows up. Adam spent years inside the machine. He knows how institutional defendants fight these claims.
+                        Surgical errors. Misdiagnoses. Medication mistakes. These cases require medical experts and a team that will not back down when the hospital’s legal department shows up. Adam spent years inside the machine. He knows how institutional defendants fight these claims.
                     </p>
                     <a href="{{ route('practice.medical-malpractice') }}" class="practice-card-link">
                         <span>LEARN MORE</span>
@@ -364,7 +398,7 @@
                 </div>
                 <h3 style="font-size: 1.15rem; font-weight: 800; color: var(--color-primary); margin-bottom: 0.5rem; font-family: var(--font-heading);">Confidence</h3>
                 <p style="font-size: 0.875rem; line-height: 1.6; color: var(--color-text-muted); margin-bottom: 1.25rem; flex-grow: 1;">
-                    Clients are encouraged to have full confidence in the firm’s ability, thanks to decades of experience, honest advice, and proven results.
+                    Clients are encouraged to have full confidence in the firm’s ability, thanks to decades of experience and honest advice.
                 </p>
                 <a href="{{ route('about') }}" style="font-size: 0.875rem; font-weight: 700; color: var(--color-primary-blue); text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem;">
                     <span>Read More</span>
@@ -406,9 +440,9 @@
         {{-- Consultation Call-To-Action Banner --}}
         <div style="margin-top: 3.5rem; background: linear-gradient(135deg, #1e3a8a 0%, #0b1b3d 100%); border-radius: var(--radius-xl); padding: 3rem 2.5rem; color: #ffffff; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 2rem; box-shadow: var(--shadow-lg);">
             <div style="max-width: 680px;">
-                <h3 style="font-size: 1.85rem; font-weight: 900; color: #ffffff; margin-bottom: 0.5rem; font-family: var(--font-heading);">Ready to seek Justice?</h3>
+                <h3 style="font-size: 1.85rem; font-weight: 900; color: #ffffff; margin-bottom: 0.5rem; font-family: var(--font-heading);">Ready to seek justice?</h3>
                 <p style="font-size: 1.05rem; color: #cbd5e1; margin: 0; line-height: 1.6;">
-                    Join thousands of satisfied clients who turned their tragedy into a legal victory. We are here Monday to Friday, 8am to 7pm to hear your story.
+                    Tell us what happened. We are here Monday to Friday, 8am to 7pm to hear your story.
                 </p>
             </div>
             <div>
@@ -433,7 +467,7 @@
                     Learn More About Us
                 </h2>
                 <p style="font-size: 1.0625rem; line-height: 1.8; color: var(--color-text-muted); margin-bottom: 1.5rem;">
-                    Our firm is a leading provider of comprehensive legal services, renowned for our commitment to excellence and client-centric approach. With a rich history of delivering outstanding results, we offer a diverse range of practice areas and industry expertise to meet the unique needs of our clients. Our firm achieving favourable outcomes for our clients.
+                    Adam L. Shapiro grew up in Queens and has practiced law since 1994. Before he represented injured people, he defended insurance companies, including Lloyd's of London, Harley Davidson and Ford Motor Credit, so he knows how an adjuster values a claim and what has to be in the file before they pay. Since 1997 he has used that experience for the other side. From the firm's office on Austin Street in Forest Hills, Adam handles car, truck and pedestrian accidents, construction accidents under New York Labor Law 240 and 241, slip and falls, workers' compensation, medical malpractice and wrongful death cases for people across all of New York. You speak with Adam directly, and if he's out when you call, he calls you back. No fee unless we win.
                 </p>
                 <div style="font-weight: 700; font-size: 1.15rem; color: #1e3a8a; border-left: 3px solid #d62828; padding-left: 1.25rem; margin-bottom: 2rem; line-height: 1.6;">
                     Exemplary legal expertise tailored to your unique needs and challenges
@@ -555,7 +589,7 @@
                         <span style="width: 24px; height: 24px; border-radius: 50%; background: #d62828; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
                         </span>
-                        <span>Proven Legal Expertise</span>
+                        <span>30+ Years of Legal Experience</span>
                     </li>
                     <li style="display: flex; align-items: center; gap: 0.75rem; font-size: 1.05rem; font-weight: 700; color: #ffffff;">
                         <span style="width: 24px; height: 24px; border-radius: 50%; background: #d62828; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
@@ -579,7 +613,7 @@
                         <span style="width: 24px; height: 24px; border-radius: 50%; background: #d62828; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
                         </span>
-                        <span>Maximum Compensation Pursuit</span>
+                        <span>Calls Returned Promptly</span>
                     </li>
                 </ul>
 
@@ -1125,6 +1159,8 @@
             <button type="button" class="client-dot" data-index="5" aria-label="Slide 6"></button>
         </div>
 
+        <p style="text-align: center; margin: 1.5rem 0 0;"><a href="{{ route('references') }}" style="font-weight: 700; color: var(--color-primary-blue); text-decoration: none;">Read more client reviews &rarr;</a></p>
+
         <div style="text-align: center;"><x-results-disclaimer /></div>
 
         {{-- Trust Rating Badges Pill (Google 4.5/5, Yelp Top Pro, AVVO Superb from Live Site) --}}
@@ -1178,45 +1214,17 @@
 
             {{-- Right Column: Accordion --}}
             <div class="faq-accordion home-faq-list">
-                <div class="faq-item active">
-                    <button type="button" class="faq-question" onclick="toggleFaq(this)" aria-expanded="true">
-                        <span>How much do you charge for a consultation?</span>
+                @foreach($faqs as $faq)
+                <div class="faq-item{{ $loop->first ? ' active' : '' }}">
+                    <button type="button" class="faq-question" onclick="toggleFaq(this)" aria-expanded="{{ $loop->first ? 'true' : 'false' }}">
+                        <span>{{ $faq['q'] }}</span>
                         <span class="faq-icon" aria-hidden="true">+</span>
                     </button>
                     <div class="faq-answer">
-                        <p>Consultations are 100% free and confidential. We want to hear your story and help you understand your legal options without any upfront cost.</p>
+                        <p>{{ $faq['a'] }}</p>
                     </div>
                 </div>
-
-                <div class="faq-item">
-                    <button type="button" class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
-                        <span>What are your business hours?</span>
-                        <span class="faq-icon" aria-hidden="true">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Our main office is open Monday through Friday from 8:00 AM to 7:00 PM. You can reach us at (970) 742-7476 during those hours.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <button type="button" class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
-                        <span>Where is Shapiro Law Office located?</span>
-                        <span class="faq-icon" aria-hidden="true">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Our main office is located in the heart of Forest Hills at 70-20 Austin St, Suite 111, Forest Hills, NY 11375.</p>
-                    </div>
-                </div>
-
-                <div class="faq-item">
-                    <button type="button" class="faq-question" onclick="toggleFaq(this)" aria-expanded="false">
-                        <span>How does the "No Win, No Fee" policy work?</span>
-                        <span class="faq-icon" aria-hidden="true">+</span>
-                    </button>
-                    <div class="faq-answer">
-                        <p>No Win, No Fee. We fight, you win. We advance all litigation costs, medical expert fees, and filing charges. If we do not recover money for your claim, you owe us nothing.</p>
-                    </div>
-                </div>
+                @endforeach
             </div>
         </div>
     </div>
@@ -1253,7 +1261,7 @@
                 <div class="card-icon-box card-icon-red card-icon-on-dark" style="margin: 0 auto 0.75rem;">
                     <x-icon name="trophy" size="24" />
                 </div>
-                <h3 style="font-size: 1.05rem; font-weight: 800; color: #ffffff; margin: 0; font-family: var(--font-heading);">We Fight, You Win</h3>
+                <h3 style="font-size: 1.05rem; font-weight: 800; color: #ffffff; margin: 0; font-family: var(--font-heading);">Direct Attorney Access</h3>
             </div>
         </div>
     </div>
@@ -1271,7 +1279,7 @@
                     Book A Consultation
                 </h2>
                 <p style="font-size: 1.125rem; line-height: 1.7; color: var(--color-text-muted); margin-bottom: 2rem;">
-                    Join thousands of satisfied clients who turned their tragedy into a legal victory. We are here Monday to Friday, 8am to 7pm to hear your story. Time is critical in personal injury cases due to strict New York statutes of limitations. Do not speak with insurance adjusters before knowing your true rights.
+                    Tell us what happened. We are here Monday to Friday, 8am to 7pm to hear your story. Time is critical in personal injury cases due to strict New York statutes of limitations. Do not speak with insurance adjusters before knowing your true rights.
                 </p>
 
                 <div style="display: flex; flex-direction: column; gap: 1.25rem; margin-bottom: 2.5rem;">
@@ -1299,7 +1307,7 @@
                 <div style="background: #ffffff; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 1.25rem; display: flex; align-items: center; gap: 1rem;">
                     <img src="{{ asset('assets/media/branding/google-reviews-badge.png') }}" alt="Google 5-Star Reviews" style="height: 36px; width: auto;">
                     <div style="font-size: 0.875rem; color: var(--color-text);">
-                        <strong>5.0 Star Rated Legal Advocacy</strong> across New York City and Long Island.
+                        <strong>5.0 Star Rated Legal Advocacy</strong> across New York.
                     </div>
                 </div>
             </div>
