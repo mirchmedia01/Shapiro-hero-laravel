@@ -18,7 +18,7 @@
                 </p>
                 <div class="btn-action-row">
                     <a href="#directory" class="btn btn-accent">Explore Practice Areas</a>
-                    <a href="{{ route('contact') }}" class="btn btn-outline-white">Free Consultation</a>
+                    <a href="{{ route('contact') }}" class="btn btn-outline-white">Free case review</a>
                 </div>
             </div>
 
@@ -116,7 +116,7 @@
             {{-- 5. Medical Malpractice --}}
             <div class="practice-card">
                 <div class="practice-card-media">
-                    <img src="{{ asset('assets/media/practice-areas/medical-malpractice-attorney.png') }}" alt="Medical Malpractice" class="practice-card-image" loading="lazy">
+                    <img src="{{ asset('assets/media/practice-areas/medical-malpractice-attorney.webp') }}" alt="Medical Malpractice" class="practice-card-image" loading="lazy">
                 </div>
                 <div class="practice-card-body">
                     <span class="badge badge-red" style="margin-bottom: 0.5rem; align-self: flex-start;">Medical Neglect</span>
@@ -258,10 +258,10 @@
 {{-- Ready to seek Justice? Section --}}
 <section class="section section-dark">
     <div class="container container-narrow" style="text-align: center;">
-        <span class="badge badge-gold" style="margin-bottom: 1rem;">24/7 Rapid Response</span>
+        <span class="badge badge-gold" style="margin-bottom: 1rem;">Monday to Friday, 8am to 7pm</span>
         <h2 class="heading-lg" style="color: #ffffff; margin-bottom: 1.25rem;">Ready to Seek Justice?</h2>
         <p style="color: #cbd5e1; font-size: 1.125rem; line-height: 1.7; margin-bottom: 2.25rem;">
-            Join thousands of satisfied clients who turned their tragedy into a legal victory. We are available 24/7 to hear your story. No win, no fee.
+            Join thousands of satisfied clients who turned their tragedy into a legal victory. We are here Monday to Friday, 8am to 7pm to hear your story. No fee unless we win.
         </p>
         <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
             <a href="tel:+19707427476" class="btn btn-accent btn-lg">Call (970) SHAPIRO</a>

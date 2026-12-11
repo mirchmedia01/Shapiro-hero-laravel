@@ -69,7 +69,39 @@ class Post extends Model
         // Strip chatgpt tracking params from internal links, then force www on links and images.
         $value = preg_replace('#(https?://(?:www\.)?shapirothehero\.com/?)\?utm_source=chatgpt\.com#i', '$1', $value);
 
-        return SiteUrl::www($value);
+        $value = $this->legacyImages($value);
+
+        return SiteUrl::webp(SiteUrl::www($value));
+    }
+
+    // Old WordPress upload URLs 301 to the home page; point each straight at the final local file (SH-F11).
+    protected function legacyImages(string $html): string
+    {
+        if (stripos($html, 'wp-content/uploads') === false) {
+            return $html;
+        }
+
+        static $map = null;
+        $map ??= json_decode((string) @file_get_contents(database_path('data/legacy_blog_images.json')), true) ?: [];
+        $target = $map[$this->attributes['slug'] ?? ''] ?? null;
+
+        if (! $target) {
+            return $html;
+        }
+
+        return preg_replace_callback('#<img\b[^>]*>#i', function (array $m) use ($target) {
+            if (stripos($m[0], 'wp-content/uploads') === false) {
+                return $m[0];
+            }
+            $tag = preg_replace('#\s(?:srcset|sizes)="[^"]*"#i', '', $m[0]);
+
+            return preg_replace('#\ssrc="[^"]*"#i', ' src="'.$target.'"', $tag);
+        }, $html);
+    }
+
+    public function getFeaturedImageAttribute(?string $value): ?string
+    {
+        return SiteUrl::webp($value);
     }
 
     public function getCanonicalUrlAttribute(?string $value): ?string

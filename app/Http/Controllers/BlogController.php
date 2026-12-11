@@ -6,6 +6,7 @@ use App\Models\Tag;
 use App\Services\BlogService;
 use App\Services\SeoService;
 use Illuminate\Http\Request;
+use Illuminate\Http\Response;
 use Illuminate\View\View;
 
 class BlogController extends Controller
@@ -64,7 +65,7 @@ class BlogController extends Controller
         return view('blog.show', compact('post', 'relatedPosts', 'recentPosts', 'tags', 'seo'));
     }
 
-    public function byTag(Request $request, string $slug, ?int $page = null): View
+    public function byTag(Request $request, string $slug, ?int $page = null): Response
     {
         $tag = Tag::where('slug', $slug)->firstOrFail();
         $currentPage = $page ?: (int) $request->query('page', 1);
@@ -89,8 +90,11 @@ class BlogController extends Controller
             description: $seoDescription,
             canonicalUrl: $canonical
         );
+        $seo['noindex'] = true;
 
-        return view('blog.index', compact('posts', 'recentPosts', 'tags', 'tag', 'seo'));
+        return response()
+            ->view('blog.index', compact('posts', 'recentPosts', 'tags', 'tag', 'seo'))
+            ->header('X-Robots-Tag', 'noindex, follow');
     }
 
     public function service(string $slug): View
@@ -103,7 +107,7 @@ class BlogController extends Controller
                 'description' => "Surgical errors. Misdiagnoses. Birth injuries. Medication mistakes. These cases require medical experts and a team that will not back down when the hospital\u{2019}s legal department shows up. Adam spent years inside the machine. He knows how institutional defendants fight these claims.",
                 'heading' => 'Medical Malpractice & Surgical Errors',
                 'content' => "<p><span style=\"font-weight: 400;\">Surgical errors. Misdiagnoses. Birth injuries. Medication mistakes. These cases require medical experts and a team that will not back down when the hospital\u{2019}s legal department shows up. Adam spent years inside the machine. He knows how institutional defendants fight these claims.</span></p>",
-                'image' => '/assets/media/practice-areas/medical-malpractice-attorney.png',
+                'image' => '/assets/media/practice-areas/medical-malpractice-attorney.webp',
                 'image_alt' => 'Medical Malpractice & Surgical Errors',
                 'practice_url' => '/medical-malpractice/',
                 'practice_title' => 'Explore Full Medical Malpractice Practice Area',

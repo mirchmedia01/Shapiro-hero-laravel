@@ -14,6 +14,24 @@ class SiteUrl
         return preg_replace('#https?://shapirothehero\.com(?![\w.-])#i', 'https://www.shapirothehero.com', $value);
     }
 
+    // Serve the WebP twin of a local /assets/...png when one exists (originals stay in place for old links).
+    public static function webp(?string $value): ?string
+    {
+        if ($value === null || $value === '') {
+            return $value;
+        }
+
+        return preg_replace_callback(
+            '#((?:https?://(?:www\.)?shapirothehero\.com)?/?assets/[^"\'\s)]+?)\.png(?![\w])#i',
+            function (array $m) {
+                $path = preg_replace('#^https?://(?:www\.)?shapirothehero\.com#i', '', $m[1]);
+
+                return is_file(public_path(ltrim($path, '/').'.webp')) ? $m[1].'.webp' : $m[0];
+            },
+            $value
+        );
+    }
+
     // Site origin, no trailing slash; production (or any apex/www host) is pinned to the www origin.
     public static function base(): string
     {
