@@ -14,7 +14,7 @@
             <div>
                 <span class="badge badge-accent" style="margin-bottom: 1.25rem;">NYC Construction Injury Attorney</span>
                 <h1 class="heading-xl" style="color: #ffffff; margin-bottom: 1.5rem;">
-                    Construction Accident Lawyer New York — <span style="color: var(--color-accent-light);">NYC Construction Injury Attorney</span> Queens, Brooklyn, Manhattan &amp; Beyond
+                    Construction Accident Lawyer NYC — <span style="color: var(--color-accent-light);">Construction Injury Attorney</span> for All Five Boroughs
                 </h1>
                 <p style="font-size: 1.125rem; line-height: 1.7; color: #cbd5e1; margin-bottom: 1.25rem;">
                     New York gives injured construction workers some of the strongest legal protections in the country. But those protections have deadlines. And they only work if you know how to use them.
@@ -95,6 +95,9 @@
                 <div style="padding: 2.25rem; display: flex; flex-direction: column; flex-grow: 1;">
                     <span class="badge badge-red" style="margin-bottom: 1rem; align-self: flex-start;">Absolute Liability</span>
                     <h3 class="heading-md" style="margin-bottom: 1rem;">New York Labor Law 240 — The Scaffold Law and Absolute Liability</h3>
+                    <p style="color: var(--color-primary); font-weight: 600; line-height: 1.7; margin-bottom: 1rem;">
+                        Short answer: <a href="https://www.nysenate.gov/legislation/laws/LAB/240" target="_blank" rel="noopener" style="color: var(--color-primary-blue); text-decoration: underline;">Labor Law 240</a>(1) makes property owners and general contractors responsible when a worker is hurt in a fall from a height or by a falling object because proper safety devices weren't provided.
+                    </p>
                     <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1rem;">
                         Labor Law 240 is one of the most powerful worker protections in the country. It imposes <strong>absolute liability</strong> on property owners and general contractors when a worker is injured in a fall from a height or is struck by a falling object.
                     </p>
@@ -169,7 +172,7 @@
             </div>
             <div class="card" style="border-top: 4px solid var(--color-primary); padding: 1.75rem;">
                 <h4 class="card-title">Construction Wrongful Death</h4>
-                <p class="card-text">Catastrophic fatalities demanding full lifetime wage recovery and survival action damages for surviving families.</p>
+                <p class="card-text">Catastrophic fatalities demanding full lifetime wage recovery and survival action damages for surviving families. <a href="{{ route('practice.wrongful-death') }}" style="color: var(--color-primary-blue); font-weight: 600;">When a construction accident is fatal</a>, families may have a wrongful death claim.</p>
             </div>
             <div class="card" style="border-top: 4px solid var(--color-primary); padding: 1.75rem;">
                 <h4 class="card-title">Municipal &amp; Government Sites</h4>
@@ -228,6 +231,9 @@
                     <p style="color: #cbd5e1; line-height: 1.7; margin-bottom: 1.5rem;">
                         A third-party personal injury lawsuit runs parallel to your workers’ comp claim and recovers damages workers’ comp will never pay. We pursue both paths simultaneously from the first consultation. You should not have to choose between them.
                     </p>
+                    <p style="color: #cbd5e1; line-height: 1.7; margin-bottom: 1.5rem;">
+                        <a href="{{ route('practice.workers-compensation') }}" style="color: #ffffff; font-weight: 700; text-decoration: underline;">See how workers' comp and a third-party claim work together &rarr;</a>
+                    </p>
                     <div class="btn-action-row" style="flex-wrap: nowrap !important; gap: 1rem;">
                         <a href="{{ route('contact') }}" class="btn btn-accent btn-md">Free Construction Review &rarr;</a>
                         <a href="tel:+19707427476" class="btn btn-outline-white btn-md">Call (970) SHAPIRO &rarr;</a>
@@ -254,57 +260,7 @@
             <p>Essential legal answers for New York construction accident victims.</p>
         </div>
 
-        <div class="faq-list" style="max-width: 900px; margin: 0 auto;">
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Do I need a lawyer if I was injured on a job site?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Yes, especially if parties beyond your direct employer contributed to the accident. Workers’ comp caps your recovery and excludes pain and suffering entirely. A third-party lawsuit can recover significantly more. We evaluate both from the first call.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>How long do I have to file a construction accident claim in New York?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Three years for most construction accident claims. If a government entity owns the site, a Notice of Claim must be filed within 90 days of the accident. Do not wait.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>How are damages calculated in a construction accident case?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Based on injury severity, lost income, future medical needs, and impact on quality of life. We work with medical and economic experts to build a damage picture that reflects the full long-term cost, not just the immediate bills.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if I was partly at fault for the accident?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Under Labor Law 240, your own conduct is generally not a defense the property owner can use against you. Under Labor Law 241, your recovery is reduced proportionally but not eliminated. Either way, you have a case worth fighting.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Do construction accident attorneys work on contingency?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Yes. We charge nothing unless we recover money for you. No upfront fees. No hourly charges. The consultation is free.</p>
-                </div>
-            </div>
-        </div>
+        @include('partials.faq-list', ['faqs' => $faqs])
     </div>
 </section>
 
@@ -317,6 +273,9 @@
                 <h2 class="heading-lg" style="margin-bottom: 1.25rem;">Talk to Adam Before Anyone Else Does</h2>
                 <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.5rem;">
                     The contractor’s insurance company starts building their defense the same day your accident happens. Before you give a recorded statement, sign anything, or accept any offer, call us first.
+                </p>
+                <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.5rem;">
+                    Learn more about <a href="{{ route('practice.personal-injury') }}" style="color: var(--color-primary-blue); font-weight: 600;">New York personal injury cases</a>, <a href="{{ route('about') }}" style="color: var(--color-primary-blue); font-weight: 600;">Adam's background</a>, or <a href="{{ route('blog.show', 'top-mistakes-to-avoid-after-a-construction-injury') }}" style="color: var(--color-primary-blue); font-weight: 600;">top mistakes to avoid after a construction injury</a>.
                 </p>
                 <div style="background: #ffffff; padding: 1.75rem; border-radius: var(--radius-lg); margin-bottom: 2rem; border-left: 4px solid var(--color-accent); box-shadow: var(--shadow-sm);">
                     <div style="font-weight: 700; color: var(--color-primary); font-size: 1.15rem; margin-bottom: 0.5rem;">Free Direct Attorney Consultation</div>

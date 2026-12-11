@@ -125,12 +125,19 @@ class PageController extends Controller
 
     public function constructionAccident(): View
     {
+        $faqs = PageFaqs::for('construction');
+
         $seo = $this->seoService->forPage(
-            title: 'Construction Accident Lawyer NYC | Labor Law 240 & 241 Claims | Shapiro',
-            description: 'Injured in a NYC construction accident? Shapiro the Hero handles construction injury claims involving scaffolds, ladders, machinery, falls, and New York Labor Laws 240 and 241.'
+            title: 'Construction Accident Lawyer NYC | Labor Law 240 | Shapiro',
+            description: 'Hurt on a NYC construction site? Adam Shapiro handles scaffold and ladder falls and Labor Law 240 and 241 claims for union and non-union workers.',
+            options: [
+                'breadcrumb' => 'Construction Accident Lawyer NYC',
+                'service' => ['type' => 'Construction accident law', 'areas' => ['New York City']],
+                'faqs' => $faqs,
+            ]
         );
 
-        return view('pages.practice.construction-accident', compact('seo'));
+        return view('pages.practice.construction-accident', compact('seo', 'faqs'));
     }
 
     public function ebikeScooter(): View
