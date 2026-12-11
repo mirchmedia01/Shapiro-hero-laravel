@@ -36,6 +36,13 @@ Route::prefix('/')->group(function () {
     Route::get('/electrical-bicycle-scooter', [PageController::class, 'ebikeScooter'])->name('practice.ebike-scooter');
 });
 
+// Old URLs still indexed by Google (they returned 404). 301 to the live equivalents.
+Route::redirect('/aboutus', '/about-us/', 301);
+Route::redirect('/practice-areas-new', '/services/', 301);
+Route::redirect('/area-of-practices', '/services/', 301);
+Route::redirect('/always-accessible', '/about-us/', 301);
+Route::redirect('/no-recovery-no-attorneys-fees', '/', 301);
+
 // Retired blog service archives and the old non-breaking-hyphen tag URL (SH-F10). Must precede the blog group.
 Route::redirect('/blog/service/any-motor-vehicle', '/any-motor-vehicle/', 301);
 Route::redirect('/blog/service/motor-vehicle-accidents', '/electrical-bicycle-scooter/', 301);

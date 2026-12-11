@@ -1,5 +1,5 @@
 {{-- =========================================================================
-     NYC JURISDICTION & REACH (All Five Boroughs & Long Island)
+     NYC JURISDICTION & REACH (We Serve All of New York)
      ========================================================================= --}}
 <section class="section section-alt jurisdiction-reach-section" style="padding: 4.5rem 0;">
     <div class="container">
@@ -8,7 +8,7 @@
             <div style="text-align: center; max-width: 780px; margin: 0 auto 2.5rem;">
                 <span class="section-subtitle" style="display: inline-block; margin-bottom: 0.5rem;">NYC Jurisdiction &amp; Local Reach</span>
                 <h2 class="heading-lg" style="margin-bottom: 1rem;">
-                    We Fight Across All Five Boroughs &amp; Long Island
+                    We Serve All of New York
                 </h2>
                 <p style="font-size: 1.0625rem; line-height: 1.7; color: var(--color-text-muted); margin: 0;">
                     From our headquarters in Forest Hills, Queens, Attorney Adam L. Shapiro relentlessly advocates for injured victims across the entire New York metropolitan area. Wherever your accident occurred, we come for the people responsible.

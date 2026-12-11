@@ -14,7 +14,7 @@
                         Searching For A Professional Law Firm?
                     </h3>
                     <p class="pre-footer-subtext">
-                        Speak directly with Attorney Adam L. Shapiro. We review your case details, deal with insurance adjusters, and fight for maximum financial recovery.
+                        Speak directly with Attorney Adam L. Shapiro. We review your case details, deal with insurance adjusters, and fight for fair compensation.
                     </p>
                     <div class="pre-footer-trust-pills">
                         <span class="trust-pill">
@@ -110,6 +110,7 @@
                     <li><a href="{{ route('about') }}" class="footer-link">About Us</a></li>
                     <li><a href="{{ route('awards') }}" class="footer-link">Awards &amp; Recognition</a></li>
                     <li><a href="{{ route('high-profiles-cases') }}" class="footer-link">High Profile Cases</a></li>
+                    <li><a href="{{ route('references') }}" class="footer-link">Client Reviews</a></li>
                     <li><a href="{{ route('career') }}" class="footer-link">Career</a></li>
                     <li><a href="{{ route('blog.index') }}" class="footer-link">Legal Insights Blog</a></li>
                     <li><a href="{{ route('contact') }}" class="footer-link">Contact Us</a></li>

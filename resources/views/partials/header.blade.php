@@ -4,7 +4,7 @@
         <div class="container header-top-inner">
             <div class="header-top-left">
                 <span class="badge badge-gold" style="font-size: 0.7rem; padding: 0.2rem 0.6rem;">Monday to Friday, 8am to 7pm</span>
-                <span style="display: none;" class="sm-inline">Need A Hero? Call Shapiro &bull; NYC &amp; Long Island Injury Lawyers</span>
+                <span style="display: none;" class="sm-inline">Need A Hero? Call Shapiro &bull; Queens &amp; NYC Injury Lawyers</span>
             </div>
             <div class="header-top-right">
                 <a href="tel:+19707427476" class="top-hotline" aria-label="Call Shapiro Law Office">
