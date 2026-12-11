@@ -11,13 +11,13 @@
             <div>
                 <span class="badge badge-accent" style="margin-bottom: 1.25rem;">NYC Workplace Injury Attorney</span>
                 <h1 class="heading-xl" style="color: #ffffff; margin-bottom: 1.5rem;">
-                    Workers' Compensation Lawyer New York City — <span style="color: var(--color-accent-light);">NYC Workplace Injury Attorney</span> Queens, Brooklyn, Manhattan &amp; All Five Boroughs
+                    Workers' Compensation Lawyer for Queens &amp; NYC — <span style="color: var(--color-accent-light);">Workplace Injury Attorney</span> for All Five Boroughs
                 </h1>
                 <p style="font-size: 1.125rem; line-height: 1.7; color: #cbd5e1; margin-bottom: 1.5rem;">
                     You got hurt on the job. Now your employer's insurance company is deciding what your injury is worth. Their number and the real number are rarely the same.
                 </p>
                 <p style="font-size: 1.05rem; line-height: 1.7; color: #e2e8f0; margin-bottom: 2rem;">
-                    We fight for injured workers across New York City. Adam Shapiro has spent 30+ years on both sides of these claims. He knows exactly how insurers minimize payouts and how to secure every dollar you are owed.
+                    We fight for injured workers across New York City. Adam Shapiro has spent 30+ years on both sides of these claims. He knows exactly how insurers minimize payouts and how to get you the benefits the law provides.
                 </p>
                 <div class="btn-action-row">
                     <a href="tel:+19707427476" class="btn btn-accent btn-lg">
@@ -64,7 +64,7 @@
                 <span class="badge badge-gold" style="margin-bottom: 1rem; align-self: flex-start;">Rate Updates</span>
                 <h3 class="card-title">Wage Replacement</h3>
                 <p class="card-text">
-                    If your injury keeps you out of work or reduces your hours, you are entitled to two-thirds of your Average Weekly Wage, subject to the state maximum. As of July 1, 2025, the maximum weekly benefit rate is <strong>$1,222.42</strong> (through June 30, 2026). The statutory minimum is <strong>$325/week</strong>.
+                    If your injury keeps you out of work or reduces your hours, you are entitled to two-thirds of your Average Weekly Wage, up to the state's weekly maximum, which the Workers' Compensation Board updates every July 1.
                 </p>
             </div>
 
@@ -200,6 +200,81 @@
     </div>
 </section>
 
+{{-- Schedule Loss of Use & Death Benefits --}}
+<section class="section section-alt">
+    <div class="container">
+        <div class="grid grid-2" style="gap: 2rem; align-items: stretch;">
+            <div class="card" style="padding: 2.5rem;">
+                <span class="badge badge-gold" style="margin-bottom: 1rem; align-self: flex-start;">Permanent Injuries</span>
+                <h2 class="heading-md" style="margin-bottom: 1rem;">What is a schedule loss of use (SLU) award?</h2>
+                <p style="color: var(--color-text-muted); line-height: 1.7; margin: 0 0 1rem;">
+                    If your injury leaves permanent damage to an arm, leg, hand, foot, finger, toe, eye or your hearing, New York may pay a schedule loss of use award. Each body part is assigned a set number of weeks of benefits (the "body part values"), and the award depends on the percentage of use you lost and your wage rate. The percentage is usually decided after you reach maximum medical improvement, and insurers often dispute it. That's where a lawyer helps.
+                </p>
+                <p style="margin: 0;"><a href="https://www.wcb.ny.gov/content/main/Workers/ScheduledLossUse.jsp" target="_blank" rel="noopener" style="color: var(--color-primary-blue); font-weight: 700;">Workers' Compensation Board: schedule loss of use &rarr;</a></p>
+            </div>
+            <div class="card" style="padding: 2.5rem;">
+                <span class="badge badge-blue" style="margin-bottom: 1rem; align-self: flex-start;">For Families</span>
+                <h2 class="heading-md" style="margin-bottom: 1rem;">What death benefits does NY workers' comp pay?</h2>
+                <p style="color: var(--color-text-muted); line-height: 1.7; margin: 0 0 1rem;">
+                    When a worker dies from a job injury or illness, New York workers' comp can pay weekly benefits to a surviving spouse and dependent children, and help with funeral expenses up to a set limit. If someone other than the employer caused the death, the family may also have a wrongful death claim.
+                </p>
+                <p style="margin: 0;"><a href="{{ route('practice.wrongful-death') }}" style="color: var(--color-primary-blue); font-weight: 700;">When a workplace accident is fatal &rarr;</a></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+{{-- Workers' Comp vs Third-Party Claim --}}
+<section class="section">
+    <div class="container" style="max-width: 1000px;">
+        <div class="section-header">
+            <span class="section-subtitle">Two Different Claims</span>
+            <h2 class="heading-lg">Workers' comp vs a personal injury lawsuit: what's the difference?</h2>
+        </div>
+        <div style="overflow-x: auto; border: 1px solid var(--color-border); border-radius: var(--radius-lg); background: #ffffff;">
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.95rem; min-width: 560px;">
+                <thead>
+                    <tr style="background: var(--color-primary); color: #ffffff; text-align: left;">
+                        <th style="padding: 1rem 1.25rem;"></th>
+                        <th style="padding: 1rem 1.25rem;">Workers' compensation</th>
+                        <th style="padding: 1rem 1.25rem;">Third-party personal injury claim</th>
+                    </tr>
+                </thead>
+                <tbody style="color: var(--color-text-muted); line-height: 1.6;">
+                    <tr style="border-top: 1px solid var(--color-border);">
+                        <th scope="row" style="padding: 1rem 1.25rem; text-align: left; color: var(--color-primary);">Who pays</th>
+                        <td style="padding: 1rem 1.25rem;">Your employer's insurer</td>
+                        <td style="padding: 1rem 1.25rem;">The party at fault (property owner, contractor, driver, equipment maker) and their insurer</td>
+                    </tr>
+                    <tr style="border-top: 1px solid var(--color-border);">
+                        <th scope="row" style="padding: 1rem 1.25rem; text-align: left; color: var(--color-primary);">Do you have to prove fault?</th>
+                        <td style="padding: 1rem 1.25rem;">No</td>
+                        <td style="padding: 1rem 1.25rem;">Yes</td>
+                    </tr>
+                    <tr style="border-top: 1px solid var(--color-border);">
+                        <th scope="row" style="padding: 1rem 1.25rem; text-align: left; color: var(--color-primary);">Pain and suffering</th>
+                        <td style="padding: 1rem 1.25rem;">Not paid</td>
+                        <td style="padding: 1rem 1.25rem;">Can be recovered</td>
+                    </tr>
+                    <tr style="border-top: 1px solid var(--color-border);">
+                        <th scope="row" style="padding: 1rem 1.25rem; text-align: left; color: var(--color-primary);">Lost wages</th>
+                        <td style="padding: 1rem 1.25rem;">Partial (about two-thirds, capped)</td>
+                        <td style="padding: 1rem 1.25rem;">Full lost earnings, past and future</td>
+                    </tr>
+                    <tr style="border-top: 1px solid var(--color-border);">
+                        <th scope="row" style="padding: 1rem 1.25rem; text-align: left; color: var(--color-primary);">Example</th>
+                        <td style="padding: 1rem 1.25rem;">A warehouse worker hurts their back lifting boxes</td>
+                        <td style="padding: 1rem 1.25rem;">A worker falls from a scaffold on a site the general contractor controls</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p style="color: var(--color-text-muted); line-height: 1.7; margin: 1.5rem 0 0;">
+            You can often have both at the same time. On construction sites in particular, New York's Labor Law can make the owner and general contractor responsible. <a href="{{ route('practice.construction-accident') }}" style="color: var(--color-primary-blue); font-weight: 700;">Learn about construction site injuries and Labor Law 240 &rarr;</a>
+        </p>
+    </div>
+</section>
+
 {{-- FAQ Section --}}
 <section class="section section-alt">
     <div class="container">
@@ -209,77 +284,7 @@
             <p>Direct legal answers regarding New York workplace accidents and board hearings.</p>
         </div>
 
-        <div class="faq-list" style="max-width: 900px; margin: 0 auto;">
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Do I have to prove my employer was negligent to get workers' comp?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>No. Workers' compensation in New York is a no-fault system. If you were injured in the course and scope of your employment, you are generally entitled to statutory benefits regardless of who caused the accident.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Can I be fired for filing a workers' comp claim?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>No. Employer retaliation for filing a workers' comp claim is strictly illegal under New York Workers' Compensation Law § 120. If your employer fires, demotes, or retaliates against you, we pursue additional legal claims against them.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if my workers' comp claim is denied?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>You have the absolute right to appeal before an Administrative Law Judge at the New York State Workers' Compensation Board. We handle the entire hearing and appeals process, gathering medical proof to overturn the denial.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Can I sue my employer directly?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>In most circumstances, workers' compensation is your exclusive remedy against your direct employer. However, it does not prevent you from suing third parties — such as general contractors, property owners, or equipment manufacturers — whose negligence contributed to your harm.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>How much of my wages will I actually receive?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Two-thirds of your average weekly wage, up to the New York state statutory maximum of $1,222.42 per week (for injuries occurring July 1, 2025 through June 30, 2026). The minimum weekly rate is $325. We ensure your AWW is calculated correctly.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if I have a pre-existing condition?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Under New York law, aggravation of a pre-existing condition caused by a job accident or repetitive occupational stress is fully compensable. We work with physicians to document how the workplace event worsened your condition.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Do you charge anything upfront?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Nothing. All legal fees in workers' compensation and third-party injury claims are strictly contingency-based and must be approved by the Workers' Compensation Board or court. You pay nothing out-of-pocket.</p>
-                </div>
-            </div>
-        </div>
+        @include('partials.faq-list', ['faqs' => $faqs])
     </div>
 </section>
 
@@ -292,6 +297,9 @@
                 <h2 class="heading-lg" style="margin-bottom: 1.25rem;">Talk to Adam Before the Insurance Company Closes Your Case</h2>
                 <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.5rem;">
                     The insurer moves fast after a workplace injury. Before you give a recorded statement, sign anything, or accept any benefit offer without legal counsel, call us first.
+                </p>
+                <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.5rem;">
+                    Read about <a href="{{ route('about') }}" style="color: var(--color-primary-blue); font-weight: 600;">Adam</a> or a <a href="{{ route('practice.personal-injury') }}" style="color: var(--color-primary-blue); font-weight: 600;">New York personal injury lawyer</a>. For more, see <a href="{{ route('blog.show', 'understanding-workers-compensation-benefits-and-your-rights') }}" style="color: var(--color-primary-blue); font-weight: 600;">understanding workers' compensation benefits and your rights</a>.
                 </p>
                 <div style="background: var(--color-bg-alt); padding: 1.75rem; border-radius: var(--radius-lg); margin-bottom: 2rem; border-left: 4px solid var(--color-accent);">
                     <div style="font-weight: 700; color: var(--color-primary); font-size: 1.15rem; margin-bottom: 0.5rem;">Free Direct Attorney Consultation</div>

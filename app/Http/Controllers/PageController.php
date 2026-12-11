@@ -102,12 +102,19 @@ class PageController extends Controller
 
     public function workersCompensation(): View
     {
+        $faqs = PageFaqs::for('wc');
+
         $seo = $this->seoService->forPage(
-            title: 'Workers’ Compensation Lawyer NYC | Injured on the Job | Shapiro',
-            description: 'Need a Workers’ Compensation Lawyer NYC? Shapiro helps injured workers pursue medical, wage and disability benefits, handle denied claims and appeals, and investigate third-party liability. Free consultation. No fee unless we win.'
+            title: 'Workers\' Comp Lawyer Queens NY | Injured at Work | Shapiro',
+            description: 'Hurt at work in Queens or NYC? Adam Shapiro helps with workers\' comp benefits, denied claims, loss of use awards and third-party claims. Call 970-742-7476.',
+            options: [
+                'breadcrumb' => 'Workers\' Comp Lawyer Queens NY',
+                'service' => ['type' => 'Workers\' compensation law', 'areas' => ['Queens', 'New York City']],
+                'faqs' => $faqs,
+            ]
         );
 
-        return view('pages.practice.workers-compensation', compact('seo'));
+        return view('pages.practice.workers-compensation', compact('seo', 'faqs'));
     }
 
     public function medicalMalpractice(): View
