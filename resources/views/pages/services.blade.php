@@ -37,7 +37,7 @@
         <div class="section-header">
             <span class="section-subtitle">Comprehensive Coverage</span>
             <h2 class="heading-lg">Our Areas of Legal Focus</h2>
-            <p>Select your accident category below to learn about your legal rights and our aggressive litigation strategies.</p>
+            <p>Select your accident category below to learn about your legal rights and how we handle your case.</p>
         </div>
 
         <div class="grid grid-4 practice-cards-grid">
@@ -50,7 +50,7 @@
                     <span class="badge badge-blue" style="margin-bottom: 0.5rem; align-self: flex-start;">General Tort</span>
                     <h3 class="practice-card-title">Personal Injury</h3>
                     <p style="font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.6; margin-bottom: 1.25rem;">
-                        Someone’s negligence put you in a hospital bed. Now their insurance company is working to minimize what they pay you. We fight for injury victims across NY and FL, recovering every dollar available.
+                        Someone’s negligence put you in a hospital bed. Now their insurance company is working to minimize what they pay you. We fight for injury victims across New York.
                     </p>
                     <a href="{{ route('practice.personal-injury') }}" class="practice-card-link">
                         <span>Learn More</span>
@@ -68,7 +68,7 @@
                     <span class="badge badge-gold" style="margin-bottom: 0.5rem; align-self: flex-start;">Auto Crashes</span>
                     <h3 class="practice-card-title">Motor Vehicle Accidents</h3>
                     <p style="font-size: 0.875rem; color: var(--color-text-muted); line-height: 1.6; margin-bottom: 1.25rem;">
-                        Commercial trucks, multi-car highway pileups, rideshare collisions, and motorcycle accidents across NYC and Long Island. We pursue policy limits from all negligent operators.
+                        Commercial trucks, multi-car highway pileups, rideshare collisions, and motorcycle accidents across New York. We pursue policy limits from all negligent operators.
                     </p>
                     <a href="{{ route('practice.motor-vehicle') }}" class="practice-card-link">
                         <span>Learn More</span>
@@ -203,7 +203,7 @@
                     How much does it cost to hire you?
                 </h3>
                 <p style="font-size: 0.95rem; line-height: 1.7; color: var(--color-text-muted); margin: 0;">
-                    Nothing upfront. Contingency fee only. No win, no fee. We advance all litigation costs and get paid only when we win your compensation.
+                    Nothing upfront. Contingency fee only. No win, no fee. We advance the case costs, and you pay nothing unless we recover compensation for you.
                 </p>
             </div>
 
@@ -261,7 +261,7 @@
         <span class="badge badge-gold" style="margin-bottom: 1rem;">Monday to Friday, 8am to 7pm</span>
         <h2 class="heading-lg" style="color: #ffffff; margin-bottom: 1.25rem;">Ready to Seek Justice?</h2>
         <p style="color: #cbd5e1; font-size: 1.125rem; line-height: 1.7; margin-bottom: 2.25rem;">
-            Join thousands of satisfied clients who turned their tragedy into a legal victory. We are here Monday to Friday, 8am to 7pm to hear your story. No fee unless we win.
+            Tell us what happened. We're here Monday to Friday, 8am to 7pm. No fee unless we win.
         </p>
         <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
             <a href="tel:+19707427476" class="btn btn-accent btn-lg">Call (970) SHAPIRO</a>

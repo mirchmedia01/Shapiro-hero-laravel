@@ -31,12 +31,12 @@ class BlogController extends Controller
             $seoDescription = 'Read expert legal commentary, case breakdowns, and injury rights information from New York personal injury attorneys at Shapiro The Hero.';
             $canonical = url('/blog/');
         } elseif ($currentPage > 1) {
-            $seoTitle = "Blog - Page {$currentPage} of {$posts->lastPage()} - {$siteSuffix}";
+            $seoTitle = "NY Injury Legal Guides - Page {$currentPage} | Shapiro the Hero";
             $seoDescription = "Page {$currentPage} of legal commentary, injury guides, and case strategy insights from Adam L. Shapiro & Associates, P.C. in New York.";
             $canonical = url("/blog/page/{$currentPage}/");
         } else {
-            $seoTitle = "Blog - {$siteSuffix}";
-            $seoDescription = 'Explore legal insights, case updates, and personal injury advice from Adam L. Shapiro & Associates, P.C. — serving Queens and New York City accident victims.';
+            $seoTitle = 'NY Personal Injury Legal Guides | Shapiro the Hero';
+            $seoDescription = 'Legal guides and personal injury advice from Adam L. Shapiro & Associates, P.C., for accident victims in Queens and across New York City.';
             $canonical = url('/blog/');
         }
 

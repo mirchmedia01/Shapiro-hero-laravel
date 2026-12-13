@@ -11,10 +11,10 @@
             <div>
                 <span class="badge badge-accent" style="margin-bottom: 1.25rem;">Premises Liability Lawyer</span>
                 <h1 class="heading-xl" style="color: #ffffff; margin-bottom: 1.5rem;">
-                    Slip and Fall Attorney New York City — <span style="color: var(--color-accent-light);">Premises Liability Lawyer</span> Serving Queens, Brooklyn, Manhattan &amp; All Five Boroughs
+                    Slip and Fall Lawyer for Queens &amp; NYC — <span style="color: var(--color-accent-light);">Premises Liability Attorney</span> for All Five Boroughs
                 </h1>
                 <p style="font-size: 1.125rem; line-height: 1.7; color: #cbd5e1; margin-bottom: 1.5rem;">
-                    Property owners in New York have a strict legal duty to keep their premises safe for visitors and pedestrians. When they neglect hazards and you get hurt, we hold them fully accountable.
+                    Property owners in New York have a strict legal duty to keep their premises safe for visitors and pedestrians. When they neglect hazards and you get hurt, we hold them accountable.
                 </p>
                 <div class="btn-action-row">
                     <a href="tel:+19707427476" class="btn btn-accent btn-lg">
@@ -99,6 +99,7 @@
             <div class="card" style="border-top: 4px solid var(--color-primary);">
                 <h4 class="card-title">Ice &amp; Snow Accumulation</h4>
                 <p class="card-text">Untreated ice patches, uncleared walkways, and dangerous refreeze cycles from defective drainage.</p>
+                <p class="card-text" style="margin-top: 0.75rem;"><a href="{{ url('/blog/slipped-on-ice-or-snow-in-new-york-who-is-responsible/') }}" style="color: var(--color-primary); font-weight: 600; text-decoration: underline;">Who is responsible when you slip on ice or snow &rarr;</a></p>
             </div>
             <div class="card" style="border-top: 4px solid var(--color-primary);">
                 <h4 class="card-title">Staircase &amp; Handrail Defects</h4>
@@ -124,6 +125,18 @@
     </div>
 </section>
 
+@if(config('site.adam_approved'))
+{{-- Ice and snow: who is responsible --}}
+<section class="section">
+    <div class="container">
+        <div class="section-header" style="margin-bottom: 0;">
+            <h2 class="heading-lg">Slipped on ice or snow in New York? Who is responsible?</h2>
+            <p>In New York City, building owners must clear the sidewalk in front of their property after a snowfall – generally within four hours after the snow stops, with overnight hours not counted. If they don't, and you fall on snow or ice they should have cleared, they can be held responsible. Owners usually aren't responsible for a fall that happens while the storm is still going, but ice that was left for days, snow piled into a walkway, or a refreeze from a broken gutter are different. Take photos of the spot, the weather and your shoes, and get the address of the property.</p>
+        </div>
+    </div>
+</section>
+@endif
+
 {{-- Local Law 49 & City Liability --}}
 <section class="section">
     <div class="container">
@@ -137,6 +150,11 @@
                 <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.25rem;">
                     Cracked pavement, raised flags, and missing concrete are the property owner's legal responsibility in most cases — not the City of New York.
                 </p>
+                @if(config('site.adam_approved'))
+                <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.25rem;">
+                    Owners of one-, two- and three-family homes that they live in are usually not responsible for the sidewalk – the City is, and the 90-day Notice of Claim rule applies.
+                </p>
+                @endif
                 <div style="margin-top: auto; background: var(--color-bg-alt); padding: 1.25rem; border-radius: var(--radius-md); border-left: 3px solid var(--color-gold);">
                     <p style="margin: 0; font-size: 0.9rem; color: var(--color-text); font-weight: 500;">
                         We identify the adjacent property owner, search the NYC Department of Transportation database for prior violation notices, and pull maintenance history immediately.
@@ -172,76 +190,20 @@
             <p>Clear guidance on premises liability lawsuits across the five boroughs.</p>
         </div>
 
-        <div class="faq-list" style="max-width: 900px; margin: 0 auto;">
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>How do I prove a property owner is liable?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>You must establish that the owner created the hazard or had actual or constructive notice of it (meaning it existed long enough that they should have discovered and fixed it). We prove this through surveillance video timestamps, maintenance logs, inspection reports, and witness testimony.</p>
-                </div>
-            </div>
+        @include('partials.faq-list', ['faqs' => $faqs])
 
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if I was partly at fault for looking at my phone?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>You can still recover. New York's pure comparative fault rule reduces your compensation by your percentage of fault, but does not eliminate your claim. We fight to keep that percentage as close to zero as possible.</p>
-                </div>
-            </div>
+        <p style="max-width: 900px; margin: 2rem auto 0; text-align: center; color: var(--color-text-muted);">
+            Read more: <a href="{{ url('/blog/what-to-do-after-a-slip-and-fall-accident/') }}" style="color: var(--color-primary); font-weight: 600; text-decoration: underline;">what to do after a slip and fall</a> &middot; <a href="{{ url('/blog/5-signs-you-need-a-slip-and-fall-lawyer/') }}" style="color: var(--color-primary); font-weight: 600; text-decoration: underline;">5 signs you need a slip and fall lawyer</a>
+        </p>
+    </div>
+</section>
 
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>How long do I have to file a slip and fall claim in New York?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Three years from the accident date for private property owners. If a government entity owns or operates the property, a formal Notice of Claim must be served within 90 days. Do not delay.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if the property owner says they had no warning?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>That is the most common defense insurer adjusters raise. We counter it with surveillance footage proving how long the hazard sat unaddressed, employee cleaning records, and prior complaints on record.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Does it matter if there was no wet floor sign?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Yes. The total absence of a yellow warning cone or wet floor sign is direct evidence of negligence, proving the owner failed their basic legal duty to warn visitors of a known dangerous condition.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if I slipped on a public sidewalk?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Under NYC Local Law 49, adjacent commercial and residential building owners are liable for sidewalk maintenance in front of their building. If it is city property, the 90-day Notice of Claim applies. We determine exact ownership from day one.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Do I have a case if I fell in my own apartment building?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Yes. Landlords are legally required to maintain common areas, stairwells, lobbies, and laundry rooms in a safe, code-compliant condition. Tenants have the exact same rights to a safe premises as any visitor.</p>
-                </div>
-            </div>
+{{-- Queens and across NYC --}}
+<section class="section">
+    <div class="container">
+        <div class="section-header" style="margin-bottom: 0;">
+            <h2 class="heading-lg">Slip and fall accidents in Queens and across New York City</h2>
+            <p>The firm's office is on Austin Street in Forest Hills, and Adam handles slip, trip and fall cases throughout Queens – supermarket and store falls, apartment building stairs and lobbies, broken sidewalks and icy walkways – as well as in Brooklyn, Manhattan, the Bronx and Staten Island. If you fell on City property, in a public school, a park or a subway station, the 90-day Notice of Claim deadline applies, so call early.</p>
         </div>
     </div>
 </section>

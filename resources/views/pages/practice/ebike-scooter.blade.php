@@ -14,7 +14,7 @@
             <div>
                 <span class="badge badge-accent" style="margin-bottom: 1.25rem;">NYC Micro-Mobility Litigators</span>
                 <h1 class="heading-xl" style="color: #ffffff; margin-bottom: 1.5rem;">
-                    E-Bike &amp; Electric Scooter Accident Lawyer New York City — <span style="color: var(--color-accent-light);">NYC E-Bike Injury Attorney</span> Queens, Brooklyn, Manhattan &amp; All Five Boroughs
+                    Electric Scooter &amp; E-Bike Accident Lawyer <span style="color: var(--color-accent-light);">for All Five Boroughs</span>
                 </h1>
                 <p style="font-size: 1.125rem; line-height: 1.7; color: #cbd5e1; margin-bottom: 1.25rem;">
                     E-bike and scooter crashes are surging across New York City. The injuries are serious, the insurance rules are complicated, and the other side is already working to pay you as little as possible.
@@ -59,7 +59,7 @@
                 <span class="section-subtitle">A Critical Safety Crisis</span>
                 <h2 class="heading-lg" style="margin-bottom: 1.25rem;">Why E-Bike and Scooter Accident Cases Are More Complicated Than Car Crashes</h2>
                 <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1rem;">
-                    New York City has a problem. Despite representing only about 2.5% of the U.S. population, NYC accounts for <strong>47% of nationwide e-bike fatalities</strong>. Reported e-bike collisions jumped 75% in 2026 compared to the same period in 2025. These are traumatic brain injuries, spinal damage, crush injuries, and wrongful deaths. And when it happens to you, the insurance game starts immediately. We shut it down.
+                    E-bike and electric scooter crashes now happen every day in New York City, and riders have almost nothing between them and the street when they do. These are traumatic brain injuries, spinal damage, crush injuries, and wrongful deaths. And when it happens to you, the insurance game starts immediately. We shut it down.
                 </p>
                 <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.25rem;">
                     Most people assume an e-bike accident works the same way as a car accident. It does not. The legal landscape is different, and the insurance picture is significantly more complicated. E-bikes and scooters do not require traditional motor vehicle insurance. When a collision involves a car, the rider may claim the driver’s no-fault insurance or, if the driver is unidentified, through New York’s Motor Vehicle Accident Indemnification Corporation.
@@ -91,7 +91,7 @@
                         The law governing e-bike and scooter accidents in New York shifted significantly in 2025. You need to know this before you file anything.
                     </p>
                     <p style="color: #cbd5e1; line-height: 1.7; margin: 0; font-size: 0.95rem;">
-                        <strong>Effective July 11, 2025</strong>, New York law requires police to investigate and report e-bike and e-scooter accidents involving physical injury or serious physical injury to the DMV within <strong>5 days</strong> of the crash. E-scooter operators involved in crashes causing death or serious physical injury must report to the DMV within <strong>10 days</strong>.
+                        <strong><a href="https://www.ejustice.ny.gov/LawEnforcement/docs/dmv/P3M22025.pdf" target="_blank" rel="noopener" style="color: inherit; text-decoration: underline;">Effective July 11, 2025</a></strong>, New York law requires police to investigate and report e-bike and e-scooter accidents involving physical injury or serious physical injury to the DMV within <strong>5 days</strong> of the crash. E-scooter operators involved in crashes causing death or serious physical injury must report to the DMV within <strong>10 days</strong>.
                     </p>
                 </div>
                 <div style="background: rgba(255,255,255,0.08); padding: 1.75rem 2rem; border-radius: var(--radius-lg); border: 1px solid rgba(255,255,255,0.15);">
@@ -118,18 +118,27 @@
 
             <div class="card" style="border-top: 4px solid var(--color-primary); padding: 1.75rem;">
                 <h4 class="card-title">The Rental Company</h4>
-                <p class="card-text">If riding a Citi Bike, Lime, or rental e-bike/scooter, liability covers poor maintenance, mechanical failure, or inadequate warnings. We know how to defeat app waivers.</p>
+                <p class="card-text">If riding a Citi Bike, Lime, or rental e-bike/scooter, liability covers poor maintenance, mechanical failure, or inadequate warnings. We review rental app waivers closely; they don't always hold up under New York law.</p>
             </div>
 
             <div class="card" style="border-top: 4px solid var(--color-primary); padding: 1.75rem;">
                 <h4 class="card-title">The Manufacturer</h4>
-                <p class="card-text">Defective brakes and batteries. Of 40 deaths nationwide related to lithium-ion battery fires, 29 occurred in NYC alone. Product liability applies.</p>
+                <p class="card-text">Defective brakes and batteries. Battery fires remain a serious problem in New York City. Product liability applies.</p>
             </div>
 
             <div class="card" style="border-top: 4px solid var(--color-primary); padding: 1.75rem;">
                 <h4 class="card-title">The City or Municipality</h4>
                 <p class="card-text">Potholes, broken pavement, missing bike lane markings, and road hazards. Municipal claims require a Notice of Claim filed within 90 days.</p>
             </div>
+        </div>
+
+        {{-- Hit by an e-bike or scooter as a pedestrian --}}
+        <div class="section-header" style="margin-bottom: 3.5rem;">
+            <h2 class="heading-lg">Hit by an e-bike or scooter as a pedestrian?</h2>
+            @if(config('site.adam_approved'))
+            <p>More New Yorkers are being hurt by e-bikes and scooters on sidewalks, in crosswalks and in bike lanes. If a rider hit you, the claim can be harder to put together than a car crash, because most e-bikes and scooters don't carry the insurance a car does. Depending on what happened, the money for your injuries may come from the rider, the company the rider was delivering for, a rental company, or your own insurance. Adam works out every possible source of payment, and if a delivery company or rental company was involved, he goes after them too.</p>
+            @endif
+            <p>Write down the rider's name, the company name on the bag or the bike, and the time and place, and take photos if you can. Report it to the police &ndash; under the 2025 law, injury crashes involving e-bikes and e-scooters are investigated and reported to the DMV.</p>
         </div>
 
         {{-- Deep Dive: Injuries & Delivery Workers --}}
@@ -172,6 +181,11 @@
                     <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.25rem;">
                         If you were injured as a delivery worker on an e-bike, your rights are the same as any other injury victim. We fight for delivery workers across all five boroughs. Language is not a barrier. We work in English and Spanish. Hablamos Español.
                     </p>
+                    @if(config('site.adam_approved'))
+                    <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1.25rem;">
+                        If you were hurt while making a delivery, you may also be able to claim workers' compensation, depending on how the delivery company classifies you. See <a href="{{ route('practice.workers-compensation') }}">workers' compensation for injured workers</a>.
+                    </p>
+                    @endif
                     <div style="margin-top: auto; background: var(--color-bg-alt); padding: 1.25rem; border-radius: var(--radius-md); border-left: 3px solid var(--color-accent);">
                         <h5 style="color: var(--color-primary); margin-bottom: 0.25rem; font-size: 1rem;">What Happens When the Driver Has No Insurance</h5>
                         <p style="margin: 0; color: var(--color-text-muted); font-size: 0.9rem;">
@@ -196,11 +210,14 @@
                         <li><strong>3. Document the scene:</strong> Photographs of damage, road conditions, and nearby surveillance cameras.</li>
                         <li><strong>4. Call Adam first:</strong> Do not give a recorded statement to any insurance adjuster.</li>
                     </ul>
+                    <p style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.6; margin: 1rem 0 0;">
+                        More detail: <a href="{{ url('/blog/what-to-do-after-an-e-bike-or-electric-scooter-accident-in-new-york/') }}" style="color: var(--color-gold); text-decoration: underline;">what to do after an e-bike or electric scooter accident in New York</a>.
+                    </p>
                 </div>
                 <div style="background: rgba(255,255,255,0.08); padding: 2rem; border-radius: var(--radius-lg); border: 1px solid rgba(255,255,255,0.15);">
                     <h4 style="color: var(--color-gold); font-size: 1.2rem; margin-bottom: 0.75rem;">What You Can Recover</h4>
                     <p style="color: #cbd5e1; font-size: 0.95rem; line-height: 1.6; margin-bottom: 1rem;">
-                        Medical expenses (current and future), lost wages and reduced earning capacity, pain and suffering, property damage, permanent disability compensation, and wrongful death damages. The first offer is almost never the right number.
+                        Medical expenses (current and future), lost wages and reduced earning capacity, pain and suffering, property damage, permanent disability compensation, and <a href="{{ route('practice.wrongful-death') }}" style="color: var(--color-gold); text-decoration: underline;">wrongful death damages</a>. The first offer is almost never the right number.
                     </p>
                     <a href="tel:+19707427476" class="btn btn-accent btn-md">Evaluate Your Claim Free</a>
                 </div>
@@ -218,67 +235,7 @@
             <p>Practical legal answers for e-bike, electric scooter, and delivery rider accidents in New York.</p>
         </div>
 
-        <div class="faq-list" style="max-width: 900px; margin: 0 auto;">
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Do I have a case if I was riding an e-bike and got hit by a car?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Yes. If a driver’s negligence caused the accident, you can pursue their liability insurance for full compensation including pain and suffering, medical bills, and lost wages. Call us before you speak to their insurer.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if no-fault insurance doesn't apply to my e-bike?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>That is common. We identify every other insurance policy and legal avenue available to you, including the driver’s liability coverage, rental company coverage, manufacturer liability, and MVAIC if the driver was uninsured.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if the rental company's app waiver says I cannot sue?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Those waivers are frequently challenged and limited under New York law. We review every waiver and fight its enforceability where the law allows.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>How long do I have to file an e-bike accident claim?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Three years from the accident date for a personal injury claim. Two years for wrongful death. If a government entity or city property was involved, a Notice of Claim must be filed within 90 days. Do not wait.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>What if I was partly at fault?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>New York’s comparative negligence law means you can still recover compensation even if you were partially responsible. Your recovery is reduced proportionally but not eliminated. We fight to keep your assigned fault percentage as close to the actual facts as possible.</p>
-                </div>
-            </div>
-
-            <div class="faq-item">
-                <button class="faq-question" onclick="toggleFaq(this)">
-                    <span>Do you handle cases for commercial delivery workers?</span>
-                    <span class="faq-icon">+</span>
-                </button>
-                <div class="faq-answer">
-                    <p>Yes. We represent delivery workers across all five boroughs. Full services in English and Spanish. Hablamos Español.</p>
-                </div>
-            </div>
-        </div>
+        @include('partials.faq-list', ['faqs' => $faqs])
     </div>
 </section>
 
@@ -310,6 +267,29 @@
             <div>
                 <x-contact-form :caseType="'E-Bike / Electric Scooter Accident'" />
             </div>
+        </div>
+    </div>
+</section>
+
+{{-- E-bike and scooter accidents in every borough --}}
+<section class="section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="heading-lg">E-bike and scooter accidents in every borough</h2>
+        </div>
+        <div style="max-width: 900px; margin: 0 auto; display: flex; flex-direction: column; gap: 1.25rem;">
+            @foreach([
+                ['Manhattan electric scooter and e-bike accidents', "Crowded avenues, busy bike lanes and constant delivery traffic make Manhattan the hardest place in the city to ride. Adam handles crashes involving cars, trucks, taxis, rideshares, other riders and opening car doors."],
+                ['Brooklyn e-bike and scooter accidents', "From Downtown Brooklyn to Park Slope and Bay Ridge, Brooklyn has some of the city's busiest bike routes. Adam represents riders and pedestrians hurt in dooring crashes, intersection collisions and rental e-bike accidents."],
+                ['Bronx e-bike and scooter accidents', "Many Bronx delivery riders work long shifts on busy roads. If you were hit by a driver or hurt by a defective e-bike or battery, Adam can tell you who may be responsible and what your options are."],
+                ['Queens e-bike and scooter accidents', "The firm's office is in Forest Hills. Adam handles e-bike and scooter crashes across Queens, including Queens Boulevard, Jamaica, Flushing and Astoria."],
+                ['Staten Island e-bike and scooter accidents', "Fewer bike lanes and faster traffic make Staten Island crashes especially dangerous. Adam represents riders and pedestrians there too."],
+            ] as [$boroughHeading, $boroughText])
+            <div class="card" style="border-left: 4px solid var(--color-primary); padding: 1.5rem 1.75rem;">
+                <h3 class="card-title" style="margin-bottom: 0.5rem;">{{ $boroughHeading }}</h3>
+                <p class="card-text" style="margin: 0;">{{ $boroughText }}</p>
+            </div>
+            @endforeach
         </div>
     </div>
 </section>

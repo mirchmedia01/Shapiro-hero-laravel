@@ -19,8 +19,9 @@ class ContactController extends Controller
     {
         $seo = $this->seoService->forPage(
             title: 'Contact Shapiro Personal Injury Lawyer Queens (970) 742-7476',
-            description: 'Get in touch with Shapiro the Hero in New York for guidance on your personal injury matters. Call 970 742-7476 or connect via our online form. Available for urgent cases. No fee unless we win.',
-            canonicalUrl: url('/contact-us/')
+            description: 'Contact Shapiro the Hero in Forest Hills, Queens for a free case review. Call (970) 742-7476, Mon–Fri 8am–7pm, or send the form. No fee unless we win.',
+            canonicalUrl: url('/contact-us/'),
+            options: ['webpage_type' => 'ContactPage', 'breadcrumb' => 'Contact']
         );
 
         return view('pages.contact', compact('seo'));

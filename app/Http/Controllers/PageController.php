@@ -49,8 +49,8 @@ class PageController extends Controller
     public function services(): View
     {
         $seo = $this->seoService->forPage(
-            title: 'Personal Injury Practice Areas | NY Accident Lawyer | Shapiro',
-            description: 'At Shapiro the Hero, we fight for injury victims across New York. Practice areas include car accidents, construction accidents, slip & fall, workers\' comp, medical malpractice, and wrongful death. Free consultation — no fee unless we win.'
+            title: 'Personal Injury Practice Areas | NY Injury Lawyer | Shapiro',
+            description: 'Car, construction, slip and fall, e-bike, workers\' comp, medical malpractice and wrongful death cases in Queens and NYC. Call Shapiro: 970-742-7476.'
         );
 
         return view('pages.services', compact('seo'));
@@ -92,12 +92,19 @@ class PageController extends Controller
 
     public function slipTripFall(): View
     {
+        $faqs = PageFaqs::for('slip');
+
         $seo = $this->seoService->forPage(
-            title: 'Slip and Fall Lawyer NYC | Premises Liability Attorney New York | Shapiro',
-            description: 'Shapiro is a trusted slip and fall attorney New York serving injury victims with experienced representation. Our slip and fall lawyer in NYC handles premises liability claims.'
+            title: 'Slip and Fall Lawyer Queens & NYC | Shapiro the Hero',
+            description: 'Slipped on ice, a wet floor or a broken sidewalk in Queens or NYC? Adam Shapiro handles slip and fall cases. Call 970-742-7476.',
+            options: [
+                'breadcrumb' => 'Slip and Fall Lawyer Queens & NYC',
+                'service' => ['type' => 'Slip and fall / premises liability law', 'areas' => ['Queens', 'New York City']],
+                'faqs' => $faqs,
+            ]
         );
 
-        return view('pages.practice.slip-trip-fall', compact('seo'));
+        return view('pages.practice.slip-trip-fall', compact('seo', 'faqs'));
     }
 
     public function workersCompensation(): View
@@ -170,19 +177,27 @@ class PageController extends Controller
 
     public function ebikeScooter(): View
     {
+        $faqs = PageFaqs::for('ebike');
+
         $seo = $this->seoService->forPage(
-            title: 'E-Bike & Electric Scooter Accident Lawyer NYC | Shapiro',
-            description: 'Injured in an e-bike or electric scooter accident in NYC? Shapiro the Hero helps victims pursue compensation for serious injuries, medical expenses, and accident-related losses. Free consultation.'
+            title: 'Electric Scooter & E-Bike Accident Lawyer NYC | Shapiro',
+            description: 'Hurt on an e-bike or electric scooter, or hit by one, anywhere in NYC? Adam Shapiro handles rider, pedestrian and delivery worker cases. Call 970-742-7476.',
+            options: [
+                'breadcrumb' => 'Electric Scooter & E-Bike Accident Lawyer NYC',
+                'service' => ['type' => 'E-bike and electric scooter accident law', 'areas' => ['Manhattan', 'Brooklyn', 'The Bronx', 'Queens', 'Staten Island']],
+                'faqs' => $faqs,
+            ]
         );
 
-        return view('pages.practice.ebike-scooter', compact('seo'));
+        return view('pages.practice.ebike-scooter', compact('seo', 'faqs'));
     }
 
     public function highProfileCases(): View
     {
         $seo = $this->seoService->forPage(
-            title: 'High Profiles Cases | Shapiro The Hero',
-            description: 'High Profiles Cases: Mr. Shapiro has successfully handled many high profile and news worthy cases and matters of public interest.'
+            title: 'High-Profile Cases | Adam L. Shapiro | Shapiro the Hero',
+            description: 'Newsworthy cases Adam L. Shapiro has handled, including the Bronx Zoo lawsuit and the Combs litigation. Prior results do not guarantee a similar outcome.',
+            options: ['breadcrumb' => 'High-Profile Cases']
         );
 
         return view('pages.high-profiles-cases', compact('seo'));
@@ -212,7 +227,7 @@ class PageController extends Controller
     {
         $seo = $this->seoService->forPage(
             title: 'Disclaimer provided by the law firm Shapiro The Hero',
-            description: 'Disclaimer Shapiro The Hero refers to the disclaimer provided by the law firm of Adam L. Shapiro, which uses the marketing slogan "Need a Hero? Call Shapiro!".'
+            description: 'Disclaimer provided by the law firm of Adam L. Shapiro, which uses the marketing slogan "Need a Hero? Call Shapiro!".'
         );
 
         return view('pages.disclaimer', compact('seo'));
