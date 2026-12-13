@@ -788,7 +788,7 @@
 
             {{-- Reel 4: Courtroom & Trial Preparation --}}
             <div class="ig-reel-card">
-                <video class="ig-reel-video" src="{{ asset('assets/media/videos/personal-injury-case-evaluation.mp4') }}#t=0.001" poster="{{ asset('assets/media/videos/reel-4-poster.jpg') }}" playsinline preload="metadata" muted></video>
+                <video class="ig-reel-video" src="{{ asset('assets/media/videos/personal-injury-case-evaluation.mp4') }}?v=2#t=0.001" poster="{{ asset('assets/media/videos/reel-4-poster.jpg') }}?v=2" playsinline preload="metadata" muted></video>
                 <div class="ig-reel-top">
                     <div class="ig-reel-top-left">
                         <span class="ig-reel-badge-pill">
