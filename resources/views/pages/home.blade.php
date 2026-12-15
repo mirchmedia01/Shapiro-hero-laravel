@@ -1538,6 +1538,11 @@ document.addEventListener('DOMContentLoaded', function () {
 @push('styles')
 <style>
     /* Two-column FAQ: intro on the left, accordion on the right */
+    html:has(body.home-page),
+    body.home-page {
+        overflow-x: clip;
+    }
+
     .home-faq-section {
         background: var(--color-bg);
     }
@@ -1558,6 +1563,24 @@ document.addEventListener('DOMContentLoaded', function () {
         .home-faq-intro {
             position: sticky;
             top: 6rem;
+        }
+    }
+
+    @media (max-width: 991px) {
+        .home-faq-layout {
+            display: block;
+        }
+
+        .home-faq-intro {
+            position: sticky;
+            top: 5rem;
+            z-index: 5;
+            padding: 0.75rem 0 1rem;
+            background: var(--color-bg);
+        }
+
+        .home-faq-list {
+            margin-top: 2rem;
         }
     }
 

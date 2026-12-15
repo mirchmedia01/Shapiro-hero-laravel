@@ -38,7 +38,7 @@
 
             <div>
                 <div class="hero-media-card" style="border-radius: 24px; overflow: hidden; -webkit-mask-image: -webkit-radial-gradient(white, black); mask-image: radial-gradient(white, black);">
-                    <img src="{{ asset('assets/media/practice-areas/medical-malpractice-attorney.webp') }}" alt="Medical Malpractice Attorney NYC" loading="eager" style="border-radius: 24px;">
+                    <img src="{{ asset('assets/media/blog/medical-malpractice-proof.webp') }}" alt="Medical Malpractice Attorney NYC" loading="eager" style="border-radius: 24px;">
                 </div>
             </div>
         </div>
@@ -51,7 +51,7 @@
         <div class="two-col-equal-height">
             <div class="col-image">
                 <div class="image-frame">
-                    <img src="{{ asset('assets/media/blog/medical-malpractice-proof.webp') }}" alt="Medical Malpractice Records Review and Evidence in New York">
+                    <img src="{{ asset('assets/media/practice-areas/medical-malpractice-record-review.svg') }}" alt="Medical Malpractice Records Review and Evidence in New York">
                 </div>
             </div>
 
@@ -240,7 +240,7 @@
 {{-- Deadlines & Certificate of Merit & Recoverable Damages --}}
 <section class="section">
     <div class="container">
-        <div class="grid grid-3" style="gap: 2.5rem; align-items: stretch;">
+        <div class="grid grid-3 medical-malpractice-deadlines-grid" style="gap: 2.5rem;">
             <div class="card" style="padding: 2.5rem; display: flex; flex-direction: column;">
                 <span class="badge badge-gold" style="margin-bottom: 1rem; align-self: flex-start;">Strict Limitations</span>
                 <h3 class="heading-md" style="margin-bottom: 1rem;">New York Medical Malpractice Deadlines</h3>
@@ -270,26 +270,31 @@
                         <strong>Mandatory Physician Review:</strong> We cannot file your lawsuit without first having a licensed, board-certified physician in the relevant medical specialty review your complete medical records and certify in writing that there is a reasonable basis for the malpractice action.
                     </p>
                 </div>
-                <p style="color: var(--color-text-muted); line-height: 1.65; font-size: 0.95rem; margin-top: auto;">
+                <p style="color: var(--color-text-muted); line-height: 1.65; font-size: 0.95rem; margin-top: 0;">
                     We retain premier medical experts early to examine imaging, diagnostic charts, and surgical logs. We build an ironclad expert evidentiary foundation from day one.
                 </p>
             </div>
 
-            <div class="card" style="padding: 2.5rem; display: flex; flex-direction: column;">
-                <span class="badge badge-gold" style="margin-bottom: 1rem; align-self: flex-start;">Full Recovery</span>
-                <h3 class="heading-md" style="margin-bottom: 1rem;">What Compensation Can You Recover?</h3>
-                <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1rem;">
-                    Medical malpractice damages in New York cover:
-                </p>
-                <ul style="list-style: none; padding: 0; margin: 0 0 1rem 0; display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.95rem; color: var(--color-text-muted);">
-                    <li>✓ All past and future medical expenses related to the malpractice</li>
-                    <li>✓ Lost income and reduced earning capacity</li>
-                    <li>✓ Pain and suffering</li>
-                    <li>✓ Permanent disability or disfigurement</li>
-                    <li>✓ Long-term care and rehabilitation costs</li>
-                    <li>✓ Wrongful death damages if a loved one was killed</li>
-                </ul>
-                <p style="color: var(--color-text-muted); line-height: 1.7; margin-top: auto; font-size: 0.95rem;">
+            <div class="card medical-malpractice-compensation-card" style="padding: 2.5rem; display: flex; flex-direction: column;">
+                <div class="medical-malpractice-compensation-copy">
+                    <span class="badge badge-gold" style="margin-bottom: 1rem; align-self: flex-start;">Full Recovery</span>
+                    <h3 class="heading-md" style="margin-bottom: 1rem;">What Compensation Can You Recover?</h3>
+                    <p style="color: var(--color-text-muted); line-height: 1.7; margin-bottom: 1rem;">
+                        Medical malpractice damages in New York cover:
+                    </p>
+                    <ul style="list-style: none; padding: 0; margin: 0 0 1rem 0; display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.95rem; color: var(--color-text-muted);">
+                        <li>✓ All past and future medical expenses related to the malpractice</li>
+                        <li>✓ Lost income and reduced earning capacity</li>
+                        <li>✓ Pain and suffering</li>
+                        <li>✓ Permanent disability or disfigurement</li>
+                        <li>✓ Long-term care and rehabilitation costs</li>
+                        <li>✓ Wrongful death damages if a loved one was killed</li>
+                    </ul>
+                </div>
+                <div class="medical-malpractice-compensation-media" style="height: 180px; margin-bottom: 1rem; border-radius: var(--radius-lg); overflow: hidden; background: #edf3f9;">
+                    <img src="{{ asset('assets/media/practice-areas/medical-malpractice-compensation.svg') }}" alt="Illustration of medical costs, lost income, and compensation recovery" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: contain; display: block;">
+                </div>
+                <p class="medical-malpractice-compensation-footer" style="color: var(--color-text-muted); line-height: 1.7; margin-top: 0; font-size: 0.95rem;">
                     We evaluate every category and fight for what the case is actually worth. Not what the hospital’s insurer offers.
                 </p>
             </div>

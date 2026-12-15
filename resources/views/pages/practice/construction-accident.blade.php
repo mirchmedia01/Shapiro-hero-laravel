@@ -51,7 +51,7 @@
         <div class="two-col-equal-height">
             <div class="col-image">
                 <div class="image-frame">
-                    <img src="{{ asset('assets/media/practice-areas/injured-construction-worker.png') }}" alt="Injured Construction Worker Legal Protection NYC">
+                    <img src="{{ asset('assets/media/practice-areas/nyc-workers-compensation-hero.jpg') }}" alt="Construction worker consulting an attorney about a workplace injury">
                 </div>
             </div>
 

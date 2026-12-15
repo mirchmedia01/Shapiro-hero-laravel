@@ -70,40 +70,40 @@
 </section>
 
 {{-- What To Do After A Crash --}}
-<section class="section section-alt">
-    <div class="container" style="max-width: 900px;">
-        <div class="section-header">
+<section class="section section-alt car-accident-steps">
+    <div class="container">
+        <div class="section-header car-accident-steps-header">
             <span class="section-subtitle">First Steps</span>
             <h2 class="heading-lg">What should you do after a car accident in Queens?</h2>
         </div>
-        <ol style="list-style: none; padding: 0; margin: 0 0 1.5rem; display: flex; flex-direction: column; gap: 1rem;">
-                <li style="display: flex; gap: 1rem; align-items: flex-start;">
-                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">1</span>
-                    <span style="color: var(--color-text); line-height: 1.7;">Call 911 and get medical care, even if you feel okay. Some injuries show up later.</span>
+        <ol class="car-accident-steps-list">
+                <li class="car-accident-step">
+                    <span class="car-accident-step-number">1</span>
+                    <span class="car-accident-step-copy">Call 911 and get medical care, even if you feel okay. Some injuries show up later.</span>
                 </li>
-                <li style="display: flex; gap: 1rem; align-items: flex-start;">
-                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">2</span>
-                    <span style="color: var(--color-text); line-height: 1.7;">Get the police report number and the other driver's license, plate and insurance.</span>
+                <li class="car-accident-step">
+                    <span class="car-accident-step-number">2</span>
+                    <span class="car-accident-step-copy">Get the police report number and the other driver's license, plate and insurance.</span>
                 </li>
-                <li style="display: flex; gap: 1rem; align-items: flex-start;">
-                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">3</span>
-                    <span style="color: var(--color-text); line-height: 1.7;">Take photos of the vehicles, the street, traffic signals and your injuries.</span>
+                <li class="car-accident-step">
+                    <span class="car-accident-step-number">3</span>
+                    <span class="car-accident-step-copy">Take photos of the vehicles, the street, traffic signals and your injuries.</span>
                 </li>
-                <li style="display: flex; gap: 1rem; align-items: flex-start;">
-                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">4</span>
-                    <span style="color: var(--color-text); line-height: 1.7;">Get names and phone numbers of witnesses.</span>
+                <li class="car-accident-step">
+                    <span class="car-accident-step-number">4</span>
+                    <span class="car-accident-step-copy">Get names and phone numbers of witnesses.</span>
                 </li>
-                <li style="display: flex; gap: 1rem; align-items: flex-start;">
-                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">5</span>
-                    <span style="color: var(--color-text); line-height: 1.7;">Notify your own insurer to start a no-fault claim. In New York, the no-fault application generally must be filed within 30 days.</span>
+                <li class="car-accident-step">
+                    <span class="car-accident-step-number">5</span>
+                    <span class="car-accident-step-copy">Notify your own insurer to start a no-fault claim. In New York, the no-fault application generally must be filed within 30 days.</span>
                 </li>
-                <li style="display: flex; gap: 1rem; align-items: flex-start;">
-                    <span style="flex-shrink: 0; width: 2rem; height: 2rem; border-radius: 50%; background: var(--color-primary); color: #ffffff; font-weight: 800; display: inline-flex; align-items: center; justify-content: center;">6</span>
-                    <span style="color: var(--color-text); line-height: 1.7;">Don't give the other driver's insurer a recorded statement before talking to a lawyer.</span>
+                <li class="car-accident-step">
+                    <span class="car-accident-step-number">6</span>
+                    <span class="car-accident-step-copy">Don't give the other driver's insurer a recorded statement before talking to a lawyer.</span>
                 </li>
         </ol>
-        <p style="color: var(--color-text-muted); margin: 0;">
-            Need the report? <a href="{{ route('blog.show', 'how-to-get-a-copy-of-your-police-accident-report-in-nyc') }}" style="color: var(--color-primary-blue); font-weight: 600;">Here's how to get your NYC police accident report.</a>
+        <p class="car-accident-report">
+            Need the report? <a href="{{ route('blog.show', 'how-to-get-a-copy-of-your-police-accident-report-in-nyc') }}">Here's how to get your NYC police accident report.</a>
         </p>
     </div>
 </section>

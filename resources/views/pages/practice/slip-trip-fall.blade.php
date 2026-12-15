@@ -188,13 +188,12 @@
             <span class="section-subtitle">Legal Insight</span>
             <h2 class="heading-lg">Frequently Asked Questions</h2>
             <p>Clear guidance on premises liability lawsuits across the five boroughs.</p>
+            <p class="slip-fall-related-reading">
+                Read more: <a href="{{ url('/blog/what-to-do-after-a-slip-and-fall-accident/') }}" style="color: var(--color-primary); font-weight: 600; text-decoration: underline;">what to do after a slip and fall</a> &middot; <a href="{{ url('/blog/5-signs-you-need-a-slip-and-fall-lawyer/') }}" style="color: var(--color-primary); font-weight: 600; text-decoration: underline;">5 signs you need a slip and fall lawyer</a>
+            </p>
         </div>
 
         @include('partials.faq-list', ['faqs' => $faqs])
-
-        <p style="max-width: 900px; margin: 2rem auto 0; text-align: center; color: var(--color-text-muted);">
-            Read more: <a href="{{ url('/blog/what-to-do-after-a-slip-and-fall-accident/') }}" style="color: var(--color-primary); font-weight: 600; text-decoration: underline;">what to do after a slip and fall</a> &middot; <a href="{{ url('/blog/5-signs-you-need-a-slip-and-fall-lawyer/') }}" style="color: var(--color-primary); font-weight: 600; text-decoration: underline;">5 signs you need a slip and fall lawyer</a>
-        </p>
     </div>
 </section>
 
