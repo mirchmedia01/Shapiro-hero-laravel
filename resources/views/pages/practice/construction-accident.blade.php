@@ -45,6 +45,8 @@
     </div>
 </section>
 
+@include('partials.awards-marquee')
+
 {{-- Construction Overview & Job Site Rights --}}
 <section class="section">
     <div class="container">
@@ -114,7 +116,7 @@
 
             <div class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
                 <div class="deep-dive-card-media">
-                    <img src="{{ asset('assets/media/practice-areas/construction-accident-lawyer.png') }}" alt="Demolition and Excavation Industrial Code Claims New York">
+                    <img src="{{ asset('assets/media/practice-areas/injured-construction-worker.png') }}" alt="Demolition and Excavation Industrial Code Claims New York">
                 </div>
                 <div style="padding: 2.25rem; display: flex; flex-direction: column; flex-grow: 1;">
                     <span class="badge badge-gold" style="margin-bottom: 1rem; align-self: flex-start;">Industrial Code Rights</span>

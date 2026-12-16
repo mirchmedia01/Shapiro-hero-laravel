@@ -31,6 +31,8 @@
     </div>
 </section>
 
+@include('partials.awards-marquee')
+
 {{-- Practice Area Directory (8 Cards) --}}
 <section class="section" id="directory">
     <div class="container">

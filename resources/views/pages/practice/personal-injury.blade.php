@@ -42,6 +42,8 @@
     </div>
 </section>
 
+@include('partials.awards-marquee')
+
 {{-- What Personal Injury Means in NY --}}
 <section class="section">
     <div class="container">

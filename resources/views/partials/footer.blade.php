@@ -52,33 +52,6 @@
         </div>
     </div>
 
-    {{-- Awards & Accreditations Showcase --}}
-    <div class="awards-ribbon" style="background: #0b1b3d; border-color: rgba(255,255,255,0.08); padding: 3rem 0;">
-        <div class="container">
-            <div style="text-align: center; margin-bottom: 2rem;">
-                <span class="section-subtitle" style="color: var(--color-accent-light);">Recognized Excellence</span>
-                <h3 style="font-size: 1.5rem; font-weight: 800; color: #ffffff;"><a href="{{ route('awards') }}" style="color: #ffffff; text-decoration: none;">Award-Winning Legal Representation You Can Trust &rarr;</a></h3>
-            </div>
-            
-            <div class="awards-grid">
-                <div class="award-item"><img src="{{ asset('assets/media/awards/10-best-attorneys-2018.png') }}" alt="10 Best Attorneys 2018" loading="lazy"></div>
-                <div class="award-item"><img src="{{ asset('assets/media/awards/20th-anniversary-excellence.png') }}" alt="20th Anniversary Excellence" loading="lazy"></div>
-                <div class="award-item"><img src="{{ asset('assets/media/awards/25-years-experience-silver.png') }}" alt="25 Years Experience" loading="lazy"></div>
-                <div class="award-item"><img src="{{ asset('assets/media/awards/american-academy-attorneys.png') }}" alt="American Academy of Attorneys" loading="lazy"></div>
-                <div class="award-item"><img src="{{ asset('assets/media/awards/american-association-for-justice.png') }}" alt="American Association for Justice" loading="lazy"></div>
-                <div class="award-item"><img src="{{ asset('assets/media/awards/avvo-clients-choice.png') }}" alt="AVVO Client's Choice" loading="lazy"></div>
-                <div class="award-item"><img src="{{ asset('assets/media/awards/best-attorneys-of-america.png') }}" alt="Best Attorneys of America" loading="lazy"></div>
-                <div class="award-item"><img src="{{ asset('assets/media/awards/best-lawyers-award.png') }}" alt="Best Lawyers" loading="lazy"></div>
-                <div class="award-item"><img src="{{ asset('assets/media/awards/businessman-of-the-year.png') }}" alt="Businessman of the Year" loading="lazy"></div>
-                <div class="award-item"><img src="{{ asset('assets/media/awards/global-law-experts.png') }}" alt="Global Law Experts" loading="lazy"></div>
-                <div class="award-item"><img src="{{ asset('assets/media/awards/lawyers-of-distinction.png') }}" alt="Lawyers of Distinction" loading="lazy"></div>
-                <div class="award-item"><img src="{{ asset('assets/media/awards/national-alliance-of-attorneys.png') }}" alt="National Alliance of Attorneys" loading="lazy"></div>
-                <div class="award-item"><img src="{{ asset('assets/media/awards/top-100-trial-lawyers.png') }}" alt="Top 100 Trial Lawyers" loading="lazy"></div>
-                <div class="award-item"><img src="{{ asset('assets/media/awards/top-tier-lawyers.png') }}" alt="Top Tier Lawyers" loading="lazy"></div>
-            </div>
-        </div>
-    </div>
-
     {{-- Main Multi-Column Footer --}}
     <div class="container" style="padding-top: 4rem;">
         <div class="footer-top-grid">

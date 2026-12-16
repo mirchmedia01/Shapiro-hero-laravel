@@ -52,6 +52,8 @@
         </div>
     </section>
 
+    @include('partials.awards-marquee')
+
     {{-- The Hero in the Media (Overview Section) --}}
     <section class="section section-alt">
         <div class="container">

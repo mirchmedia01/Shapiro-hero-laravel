@@ -46,6 +46,8 @@
         </div>
     </section>
 
+    @include('partials.awards-marquee')
+
     {{-- Contact Information & Office Details --}}
     <section class="section" style="background: var(--color-bg); padding: 4rem 0;">
         <div class="container">
@@ -116,23 +118,23 @@
                     <div style="display: flex; flex-direction: column; gap: 0.55rem; font-size: 0.9375rem; flex-grow: 1;">
                         <div style="display: flex; justify-content: space-between; padding-bottom: 0.4rem; border-bottom: 1px solid var(--color-border);">
                             <span style="font-weight: 600; color: var(--color-text);">Monday:</span>
-                            <span style="font-weight: 700; color: var(--color-primary-blue);">8:00 PM – 7:00 AM</span>
+                            <span style="font-weight: 700; color: var(--color-primary-blue);">8:00 AM – 7:00 PM</span>
                         </div>
                         <div style="display: flex; justify-content: space-between; padding-bottom: 0.4rem; border-bottom: 1px solid var(--color-border);">
                             <span style="font-weight: 600; color: var(--color-text);">Tuesday:</span>
-                            <span style="font-weight: 700; color: var(--color-primary-blue);">8:00 PM – 7:00 AM</span>
+                            <span style="font-weight: 700; color: var(--color-primary-blue);">8:00 AM – 7:00 PM</span>
                         </div>
                         <div style="display: flex; justify-content: space-between; padding-bottom: 0.4rem; border-bottom: 1px solid var(--color-border);">
                             <span style="font-weight: 600; color: var(--color-text);">Wednesday:</span>
-                            <span style="font-weight: 700; color: var(--color-primary-blue);">8:00 PM – 7:00 AM</span>
+                            <span style="font-weight: 700; color: var(--color-primary-blue);">8:00 AM – 7:00 PM</span>
                         </div>
                         <div style="display: flex; justify-content: space-between; padding-bottom: 0.4rem; border-bottom: 1px solid var(--color-border);">
                             <span style="font-weight: 600; color: var(--color-text);">Thursday:</span>
-                            <span style="font-weight: 700; color: var(--color-primary-blue);">8:00 PM – 7:00 AM</span>
+                            <span style="font-weight: 700; color: var(--color-primary-blue);">8:00 AM – 7:00 PM</span>
                         </div>
                         <div style="display: flex; justify-content: space-between; padding-bottom: 0.4rem; border-bottom: 1px solid var(--color-border);">
                             <span style="font-weight: 600; color: var(--color-text);">Friday:</span>
-                            <span style="font-weight: 700; color: var(--color-primary-blue);">8:00 PM – 7:00 AM</span>
+                            <span style="font-weight: 700; color: var(--color-primary-blue);">8:00 AM – 7:00 PM</span>
                         </div>
                         <div style="display: flex; justify-content: space-between; padding-bottom: 0.4rem; border-bottom: 1px solid var(--color-border);">
                             <span style="font-weight: 600; color: var(--color-text);">Saturday:</span>

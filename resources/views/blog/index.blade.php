@@ -46,6 +46,8 @@
         </div>
     </section>
 
+    @include('partials.awards-marquee')
+
     {{-- Articles Grid --}}
     <section class="section" style="padding-top: 3.5rem;" id="articles">
         <div class="container">

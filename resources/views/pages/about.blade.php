@@ -38,31 +38,19 @@
                 </div>
             </div>
 
-            <div style="display: flex; align-items: center; justify-content: center; width: 100%;">
-                <div class="about-hero-portrait-card" style="box-shadow: 0 25px 60px -15px rgba(0,0,0,0.7); max-width: 480px; width: 100%; position: relative; border-radius: var(--radius-2xl); overflow: hidden; border: 2.5px solid rgba(212, 163, 115, 0.45); background: #0b1b3d;">
-                    <img src="{{ asset('assets/media/attorneys/adam-shapiro-real-client-hd.png') }}" alt="Adam L. Shapiro, Esq. - Founding Personal Injury Attorney" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center center; display: block;">
-                    
-                    {{-- Experience Floating Badge --}}
-                    <div style="position: absolute; top: 1.25rem; right: 1.25rem; background: rgba(11, 27, 61, 0.9); backdrop-filter: blur(8px); border: 1px solid rgba(212, 163, 115, 0.6); border-radius: 9999px; padding: 0.4rem 0.95rem; display: flex; align-items: center; gap: 0.45rem; box-shadow: 0 4px 15px rgba(0,0,0,0.4);">
-                        <span style="color: var(--color-gold); font-size: 0.9rem;">★</span>
-                        <span style="color: #ffffff; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;">Since 1994</span>
-                    </div>
-
-                    {{-- Bottom Credential Overlay Card --}}
-                    <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(11, 27, 61, 0.97) 0%, rgba(11, 27, 61, 0.82) 65%, transparent 100%); padding: 2rem 1.5rem 1.35rem; text-align: center;">
-                        <div style="font-size: 1.35rem; font-weight: 800; color: #ffffff; letter-spacing: -0.01em;">Adam L. Shapiro, Esq.</div>
-                        <div style="font-size: 0.85rem; color: var(--color-gold); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; margin-top: 0.35rem;">
-                            Founder &amp; Principal Trial Attorney
-                        </div>
-                        <div style="font-size: 0.8rem; color: #cbd5e1; margin-top: 0.25rem;">
-                            Direct Attorney Access &bull; Admitted in NY &amp; FL
-                        </div>
-                    </div>
+            <div style="display: flex; flex-direction: column; align-items: center; width: 100%;">
+                <div class="hero-reel-mockup">
+                    <video src="{{ asset('assets/media/videos/shapiro-law-firm-reel.mp4') }}" controls autoplay muted loop playsinline preload="auto"></video>
+                </div>
+                <div style="display: flex; align-items: center; justify-content: center; width: 100%; max-width: 360px; margin-top: 0.875rem; padding: 0 0.5rem;">
+                    <span style="font-size: 0.875rem; color: #cbd5e1; white-space: nowrap;">Adam L. Shapiro in Action</span>
                 </div>
             </div>
         </div>
     </div>
 </section>
+
+@include('partials.awards-marquee')
 
 {{-- =========================================================================
      2. THE INSIDER DEFENSE ADVANTAGE
@@ -95,7 +83,7 @@
 
             <div style="display: flex; flex-direction: column; align-items: center; width: 100%;">
                 <div class="hero-reel-mockup" style="max-width: 400px; border-radius: 24px; overflow: hidden; -webkit-mask-image: -webkit-radial-gradient(white, black); mask-image: radial-gradient(white, black);">
-                    <video poster="{{ asset('assets/media/attorneys/adam-shapiro-reel-cover.jpg') }}" controls playsinline preload="metadata" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 24px;">
+                    <video controls playsinline preload="auto" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 24px;">
                         <source src="{{ asset('assets/media/videos/hurt-in-accident-advice-short.mp4') }}" type="video/mp4">
                         Your browser does not support HTML5 video.
                     </video>

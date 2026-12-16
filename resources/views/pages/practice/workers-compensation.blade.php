@@ -42,6 +42,8 @@
     </div>
 </section>
 
+@include('partials.awards-marquee')
+
 {{-- What Workers' Comp Covers --}}
 <section class="section">
     <div class="container">

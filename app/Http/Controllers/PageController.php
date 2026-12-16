@@ -206,7 +206,7 @@ class PageController extends Controller
     public function awards(): View
     {
         $seo = $this->seoService->forPage(
-            title: 'Awards & Recognition | Need a Hero? Call Shapiro!',
+            title: 'Awards & Recognition | Adam L. Shapiro | Shapiro the Hero',
             description: 'See the awards and recognition earned by Shapiro the Hero for dedication in New York personal injury law. Our achievements reflect results.'
         );
 
@@ -216,7 +216,7 @@ class PageController extends Controller
     public function career(): View
     {
         $seo = $this->seoService->forPage(
-            title: 'Career for Shapiro The Hero',
+            title: 'Careers | Shapiro the Hero',
             description: 'Searching For A Professional Law Firm? Book Consultation Now. A Reputation Backed by National Recognition and Client Success.'
         );
 

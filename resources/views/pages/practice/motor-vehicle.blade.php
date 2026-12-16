@@ -39,6 +39,8 @@
     </div>
 </section>
 
+@include('partials.awards-marquee')
+
 {{-- Car Accident Claims in NY --}}
 <section class="section">
     <div class="container">
@@ -185,7 +187,7 @@
             {{-- Commercial Truck Collisions Card with Image --}}
             <div class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
                 <div class="deep-dive-card-media">
-                    <img src="{{ asset('assets/media/practice-areas/crash-scene-investigation.jpg') }}" alt="Commercial Truck Collision & Crash Scene Investigation">
+                    <img src="{{ asset('assets/media/cases/case-settlement-truck.png') }}" alt="Commercial Truck Collision & Crash Scene Investigation">
                 </div>
                 <div style="padding: 2.25rem; display: flex; flex-direction: column; flex-grow: 1;">
                     <span class="section-subtitle" style="display: block; margin-bottom: 0.5rem;">Commercial &amp; Complex Collisions</span>

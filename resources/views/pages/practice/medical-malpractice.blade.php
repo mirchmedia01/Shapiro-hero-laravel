@@ -45,6 +45,8 @@
     </div>
 </section>
 
+@include('partials.awards-marquee')
+
 {{-- Defining Medical Malpractice in NY --}}
 <section class="section">
     <div class="container">

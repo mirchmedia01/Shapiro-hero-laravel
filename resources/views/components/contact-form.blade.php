@@ -92,7 +92,7 @@
                         name="phone" 
                         id="{{ $id }}-phone" 
                         class="form-input @error('phone') is-invalid @enderror" 
-                        placeholder="(970) 742-7476" 
+                        placeholder="Your phone number" 
                         value="{{ old('phone') }}" 
                         autocomplete="tel"
                         inputmode="tel"

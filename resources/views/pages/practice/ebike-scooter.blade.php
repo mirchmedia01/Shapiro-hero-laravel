@@ -45,6 +45,8 @@
     </div>
 </section>
 
+@include('partials.awards-marquee')
+
 {{-- Surge & Complexity Section --}}
 <section class="section">
     <div class="container">
@@ -170,7 +172,7 @@
 
             <div class="card" style="padding: 0; overflow: hidden; display: flex; flex-direction: column;">
                 <div class="deep-dive-card-media">
-                    <img src="{{ asset('assets/media/practice-areas/electric-bicycle-scooter-lawyer.jpg') }}" alt="Delivery Workers and Courier Rights NYC">
+                    <img src="{{ asset('assets/media/practice-areas/nyc-workers-compensation-hero.jpg') }}" alt="Delivery Workers and Courier Rights NYC">
                 </div>
                 <div style="padding: 2.25rem; display: flex; flex-direction: column; flex-grow: 1;">
                     <span class="badge badge-gold" style="margin-bottom: 1rem; align-self: flex-start;">Deliveristas Rights</span>

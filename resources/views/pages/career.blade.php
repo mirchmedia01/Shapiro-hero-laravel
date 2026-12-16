@@ -52,6 +52,8 @@
         </div>
     </section>
 
+    @include('partials.awards-marquee')
+
     {{-- Why Join The Hero? --}}
     <section class="section section-alt">
         <div class="container">

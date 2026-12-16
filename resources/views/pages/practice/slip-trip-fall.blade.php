@@ -39,6 +39,8 @@
     </div>
 </section>
 
+@include('partials.awards-marquee')
+
 {{-- Overview Section --}}
 <section class="section">
     <div class="container">

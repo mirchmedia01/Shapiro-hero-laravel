@@ -2049,6 +2049,113 @@ video.video-fluid {
     transform: translateX(4px);
 }
 
+.practice-card-cta {
+    background: linear-gradient(155deg, #0b1f44 0%, #1e3a8a 100%) !important;
+    border-color: rgba(30, 58, 138, 0.9) !important;
+    color: #ffffff;
+    text-decoration: none;
+    cursor: pointer;
+    position: relative;
+}
+
+.practice-card-cta:hover,
+.practice-card-cta:focus-visible {
+    border-color: var(--color-accent-red, #d62828) !important;
+    box-shadow: 0 20px 35px -10px rgba(11, 31, 68, 0.45);
+    outline: none;
+}
+
+.practice-card-cta-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2.5rem 1.75rem;
+    flex-grow: 1;
+    gap: 1rem;
+}
+
+.practice-card-cta-badge {
+    display: inline-block;
+    padding: 0.35rem 0.85rem;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: #fbbf24;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.practice-card-cta-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    margin-top: 0.25rem;
+    transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.practice-card-cta:hover .practice-card-cta-icon {
+    transform: scale(1.06);
+    background: rgba(255, 255, 255, 0.18);
+}
+
+.practice-card-cta-title {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0;
+    line-height: 1.25;
+}
+
+.practice-card-cta-text {
+    font-size: 0.9375rem;
+    line-height: 1.65;
+    color: #cbd5e1;
+    margin: 0;
+    max-width: 30ch;
+}
+
+.practice-card-cta-action {
+    margin-top: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    padding: 0.9rem 1.25rem;
+    background: var(--color-accent-red, #d62828);
+    color: #ffffff;
+    border-radius: 10px;
+    font-weight: 800;
+    font-size: 0.9375rem;
+    letter-spacing: 0.02em;
+    box-shadow: 0 4px 14px rgba(214, 40, 40, 0.35);
+    transition: background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.practice-card-cta:hover .practice-card-cta-action {
+    background: #b91c1c;
+    box-shadow: 0 6px 20px rgba(214, 40, 40, 0.45);
+    transform: translateY(-2px);
+}
+
+.practice-card-cta-action svg {
+    transition: transform 0.25s ease;
+}
+
+.practice-card-cta:hover .practice-card-cta-action svg {
+    transform: translateX(4px);
+}
+
 /* ==========================================================================
    Interactive FAQ Accordion & FAQ List
    ========================================================================== */

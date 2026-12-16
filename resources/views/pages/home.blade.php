@@ -58,7 +58,7 @@
             {{-- Right Column: Featured Video Reel --}}
             <div style="display: flex; flex-direction: column; align-items: center; width: 100%;">
                 <div class="hero-reel-mockup" id="hero-reel-container">
-                    <video id="hero-main-video" src="{{ asset('assets/media/videos/shapiro-law-firm-reel.mp4') }}" poster="{{ asset('assets/media/attorneys/adam-shapiro-reel-cover.jpg') }}" controls autoplay muted loop playsinline preload="auto"></video>
+                    <video id="hero-main-video" src="{{ asset('assets/media/videos/shapiro-law-firm-reel.mp4') }}" controls autoplay muted loop playsinline preload="auto"></video>
                     <div class="hero-video-play-overlay is-hidden" id="hero-video-play-btn" title="Click to Play Video">
                         <div class="hero-video-play-icon">
                             <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
@@ -73,63 +73,7 @@
     </div>
 </section>
 
-{{-- =========================================================================
-     2. RECOGNITION & AWARDS (14 Accolades Marquee)
-     ========================================================================= --}}
-<div class="awards-marquee-section">
-    <div class="container">
-        <div class="awards-marquee-header">
-            <div class="awards-marquee-heading-group">
-                <span class="awards-marquee-eyebrow">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                    Verified Accolades
-                </span>
-                <h2 class="awards-marquee-title">Recognition <span style="color: #D62828;">&amp;</span> Awards</h2>
-            </div>
-            <a href="{{ route('awards') }}" class="awards-marquee-link">
-                <span>View All 14 Honors</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
-            </a>
-        </div>
-    </div>
-
-    {{-- Seamless Infinite Auto-Scrolling Marquee Track --}}
-    <div class="awards-marquee-wrapper">
-        <div class="awards-marquee-track">
-            {{-- Set 1 (All 14 Badges) --}}
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/10-best-attorneys-2018.png') }}" alt="10 Best 2018" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/20th-anniversary-excellence.png') }}" alt="20th Anniversary" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/25-years-experience-silver.png') }}" alt="25 Years Experience" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/american-academy-attorneys.png') }}" alt="American Academy" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/american-association-for-justice.png') }}" alt="Association of Justice" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/avvo-clients-choice.png') }}" alt="AVVO Client's Choice" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/best-attorneys-of-america.png') }}" alt="Best Attorneys of America" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/best-lawyers-award.png') }}" alt="Best Lawyers" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/businessman-of-the-year.png') }}" alt="Businessman of the Year" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/global-law-experts.png') }}" alt="Global Law Experts" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/lawyers-of-distinction.png') }}" alt="Lawyers of Distinction" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/national-alliance-of-attorneys.png') }}" alt="National Alliance of Attorneys" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/top-100-trial-lawyers.png') }}" alt="Top 100 Trial Lawyers" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/top-tier-lawyers.png') }}" alt="Top Tier Lawyers" loading="lazy"></a>
-
-            {{-- Set 2 (Duplicate for Seamless Loop) --}}
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/10-best-attorneys-2018.png') }}" alt="10 Best 2018" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/20th-anniversary-excellence.png') }}" alt="20th Anniversary" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/25-years-experience-silver.png') }}" alt="25 Years Experience" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/american-academy-attorneys.png') }}" alt="American Academy" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/american-association-for-justice.png') }}" alt="Association of Justice" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/avvo-clients-choice.png') }}" alt="AVVO Client's Choice" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/best-attorneys-of-america.png') }}" alt="Best Attorneys of America" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/best-lawyers-award.png') }}" alt="Best Lawyers" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/businessman-of-the-year.png') }}" alt="Businessman of the Year" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/global-law-experts.png') }}" alt="Global Law Experts" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/lawyers-of-distinction.png') }}" alt="Lawyers of Distinction" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/national-alliance-of-attorneys.png') }}" alt="National Alliance of Attorneys" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/top-100-trial-lawyers.png') }}" alt="Top 100 Trial Lawyers" loading="lazy"></a>
-            <a href="{{ route('awards') }}" class="awards-marquee-item"><img src="{{ asset('assets/media/awards/top-tier-lawyers.png') }}" alt="Top Tier Lawyers" loading="lazy"></a>
-        </div>
-    </div>
-</div>
+@include('partials.awards-marquee')
 
 {{-- =========================================================================
      4. OUR PRACTICE AREAS (6 Live Practice Areas with Exact Live Copy)
@@ -292,11 +236,25 @@
                     </a>
                 </div>
             </div>
-        </div>
 
-        <div style="text-align: center; margin-top: 3rem;">
-            <a href="{{ route('services') }}" class="btn btn-primary btn-lg">
-                <span>View Full Services &rarr;</span>
+            {{-- Practice 7: See Our Services Card Button (Balances 3x3 Grid) --}}
+            <a href="{{ route('services') }}" class="practice-card practice-card-cta">
+                <div class="practice-card-cta-inner">
+                    <span class="practice-card-cta-badge">All Practice Areas</span>
+                    <div class="practice-card-cta-icon" aria-hidden="true">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 3v18M3 7h18M5 7l-2 7h4l-2-7zm14 0l-2 7h4l-2-7zM8 21h8"/>
+                        </svg>
+                    </div>
+                    <h3 class="practice-card-cta-title">See Our Services</h3>
+                    <p class="practice-card-cta-text">
+                        Explore our complete directory of New York personal injury practice areas and find out how we fight for maximum compensation.
+                    </p>
+                    <span class="practice-card-cta-action">
+                        <span>VIEW FULL SERVICES</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+                    </span>
+                </div>
             </a>
         </div>
     </div>
@@ -484,7 +442,7 @@
 
             <div style="display: flex; flex-direction: column; align-items: center; width: 100%;">
                 <div class="hero-reel-mockup" style="border: 2.5px solid rgba(11, 27, 61, 0.2); box-shadow: var(--shadow-2xl); width: 100%; max-width: 400px; border-radius: 24px; overflow: hidden; -webkit-mask-image: -webkit-radial-gradient(white, black); mask-image: radial-gradient(white, black);">
-                    <video poster="{{ asset('assets/media/attorneys/adam-shapiro-reel-cover.jpg') }}" controls playsinline preload="metadata" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 24px;">
+                    <video controls playsinline preload="auto" style="width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 24px;">
                         <source src="{{ asset('assets/media/videos/hurt-in-accident-advice-short.mp4') }}" type="video/mp4">
                         Your browser does not support HTML5 video.
                     </video>
@@ -504,15 +462,9 @@
     <div class="container">
         <div class="responsive-two-col ratio-1-11" style="align-items: center; gap: 3.5rem;">
             <div>
-                <div class="champion-portrait-wrapper" style="box-shadow: 0 20px 40px rgba(0,0,0,0.5); max-width: 420px; margin: 0 auto; position: relative; border-radius: var(--radius-xl); overflow: hidden;">
-                    <img src="{{ asset('assets/media/attorneys/adam-shapiro-real-client-hd.png') }}" alt="Adam L. Shapiro, Esq." class="champion-portrait-img" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center top; display: block;">
-                    {{-- Dual Identity Hero Badge --}}
-                    <div style="position: absolute; bottom: 16px; right: 16px; background: rgba(11, 27, 61, 0.92); border: 1.5px solid rgba(214, 40, 40, 0.6); padding: 0.45rem 0.9rem; border-radius: 9999px; display: flex; align-items: center; gap: 0.6rem; backdrop-filter: blur(8px); box-shadow: 0 8px 24px rgba(0,0,0,0.6);">
-                        <img src="{{ asset('assets/media/branding/shapiro-badge-round.png') }}" alt="The Shapiro Shield" style="width: 28px; height: 28px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 2px;">
-                        <div style="text-align: left; line-height: 1.2;">
-                            <span style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #ffffff; display: block; letter-spacing: 0.05em;">The Shapiro Shield</span>
-                            <span style="font-size: 0.65rem; color: #fca5a5; font-weight: 600;">Two Sides. One Mission.</span>
-                        </div>
+                <div style="display: flex; flex-direction: column; align-items: center; width: 100%;">
+                    <div class="hero-reel-mockup">
+                        <video src="{{ asset('assets/media/videos/shapiro-law-firm-reel.mp4') }}" controls autoplay muted loop playsinline preload="auto"></video>
                     </div>
                 </div>
                 <blockquote style="border-left: 4px solid var(--color-accent-red); margin: 1.5rem 0 0; font-style: italic; font-size: 1.05rem; color: #f1f5f9; line-height: 1.7; background: rgba(255,255,255,0.05); padding: 1.25rem 1.5rem; border-radius: 0 var(--radius-md) var(--radius-md) 0;">
@@ -1197,7 +1149,7 @@
                 <span class="badge badge-navy">Clear Answers</span>
                 <h2 class="heading-lg">Frequently Asked Questions</h2>
                 <p>
-                    Everything you need to know about starting your claim with Shapiro Law Office. Straight answers from 30+ years of New York courtroom experience.
+                    Everything you need to know about starting your claim with Shapiro the Hero. Straight answers from 30+ years of New York courtroom experience.
                 </p>
 
                 <div class="home-faq-help">

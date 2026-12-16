@@ -45,6 +45,8 @@
     </div>
 </section>
 
+@include('partials.awards-marquee')
+
 {{-- Defining Wrongful Death in NY & Who Can File --}}
 <section class="section">
     <div class="container">

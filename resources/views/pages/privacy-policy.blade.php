@@ -14,6 +14,8 @@
     </div>
 </section>
 
+@include('partials.awards-marquee')
+
     {{-- Content Section --}}
     <section class="section" style="background:var(--color-white);">
         <div class="container">
