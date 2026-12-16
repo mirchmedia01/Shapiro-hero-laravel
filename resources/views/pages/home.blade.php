@@ -462,9 +462,15 @@
     <div class="container">
         <div class="responsive-two-col ratio-1-11" style="align-items: center; gap: 3.5rem;">
             <div>
-                <div style="display: flex; flex-direction: column; align-items: center; width: 100%;">
-                    <div class="hero-reel-mockup">
-                        <video src="{{ asset('assets/media/videos/shapiro-law-firm-reel.mp4') }}" controls autoplay muted loop playsinline preload="auto"></video>
+                <div class="champion-portrait-wrapper" style="box-shadow: 0 20px 40px rgba(0,0,0,0.5); max-width: 420px; margin: 0 auto; position: relative; border-radius: var(--radius-xl); overflow: hidden;">
+                    <img src="{{ asset('assets/media/attorneys/adam-shapiro-real-client-hd.png') }}" alt="Adam L. Shapiro, Esq." class="champion-portrait-img" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center top; display: block;">
+                    {{-- Dual Identity Hero Badge --}}
+                    <div style="position: absolute; bottom: 16px; right: 16px; background: rgba(11, 27, 61, 0.92); border: 1.5px solid rgba(214, 40, 40, 0.6); padding: 0.45rem 0.9rem; border-radius: 9999px; display: flex; align-items: center; gap: 0.6rem; backdrop-filter: blur(8px); box-shadow: 0 8px 24px rgba(0,0,0,0.6);">
+                        <img src="{{ asset('assets/media/branding/shapiro-badge-round.png') }}" alt="The Shapiro Shield" style="width: 28px; height: 28px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 2px;">
+                        <div style="text-align: left; line-height: 1.2;">
+                            <span style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #ffffff; display: block; letter-spacing: 0.05em;">The Shapiro Shield</span>
+                            <span style="font-size: 0.65rem; color: #fca5a5; font-weight: 600;">Two Sides. One Mission.</span>
+                        </div>
                     </div>
                 </div>
                 <blockquote style="border-left: 4px solid var(--color-accent-red); margin: 1.5rem 0 0; font-style: italic; font-size: 1.05rem; color: #f1f5f9; line-height: 1.7; background: rgba(255,255,255,0.05); padding: 1.25rem 1.5rem; border-radius: 0 var(--radius-md) var(--radius-md) 0;">
