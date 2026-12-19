@@ -149,7 +149,7 @@
 
                         <div style="display: flex; align-items: center; justify-content: space-between; gap: 1rem; color: #64748b; font-size: 0.9375rem; padding-bottom: 1.5rem; border-bottom: 1px solid #e2e8f0; flex-wrap: wrap;">
                             <div style="display: flex; align-items: center; gap: 0.75rem;">
-                                <img src="{{ asset('assets/media/branding/shapiro-badge-round.png') }}" alt="Adam L. Shapiro" style="width: 36px; height: 36px; border-radius: 50%; object-fit: contain; border: 1.5px solid #0f172a; background: #ffffff;">
+                                <img src="{{ asset('assets/media/attorneys/adam-shapiro-byline.jpg') }}" alt="Adam L. Shapiro" style="width: 36px; height: 36px; border-radius: 50%; object-fit: cover; object-position: center top; border: 1.5px solid #0f172a; background: #ffffff;">
                                 <div>
                                     <span style="display: block; font-size: 0.75rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700;">Written By</span>
                                     <strong style="color: #0f172a; font-size: 0.9375rem;">{{ (!empty($post->author_name) && strtolower($post->author_name) !== 'admin') ? $post->author_name : 'Attorney Adam L. Shapiro' }}</strong>
@@ -196,7 +196,7 @@
                     {{-- Redesigned Author Profile Box (Solves media_1790187369464.png) --}}
                     <div class="blog-author-box">
                         <div class="blog-author-avatar-wrap">
-                            <img src="{{ asset('assets/media/branding/shapiro-badge-round.png') }}" alt="Adam L. Shapiro" class="blog-author-avatar">
+                            <img src="{{ asset('assets/media/attorneys/adam-shapiro-real-client-hd.png') }}" alt="Adam L. Shapiro" class="blog-author-avatar" onerror="this.onerror=null;this.src='{{ asset('assets/media/branding/shapiro-badge-round.png') }}';">
                         </div>
                         <div class="blog-author-info">
                             <div class="blog-author-header">

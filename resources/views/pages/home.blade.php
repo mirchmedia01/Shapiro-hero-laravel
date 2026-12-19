@@ -311,7 +311,7 @@
                 </div>
                 <h3 style="font-size: 1.15rem; font-weight: 800; color: var(--color-primary); margin-bottom: 0.5rem; font-family: var(--font-heading);">Philosophy</h3>
                 <p style="font-size: 0.875rem; line-height: 1.6; color: var(--color-text-muted); margin-bottom: 1.25rem; flex-grow: 1;">
-                    Shapiro Law Office operates on a client-first philosophy—offering aggressive representation, honest communication, and individualized legal strategies.
+                    Adam L. Shapiro &amp; Associates operates on a client-first philosophy—offering aggressive representation, honest communication, and individualized legal strategies.
                 </p>
                 <a href="{{ route('services') }}" style="font-size: 0.875rem; font-weight: 700; color: var(--color-primary-blue); text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem;">
                     <span>Read More</span>
@@ -462,15 +462,9 @@
     <div class="container">
         <div class="responsive-two-col ratio-1-11" style="align-items: center; gap: 3.5rem;">
             <div>
-                <div class="champion-portrait-wrapper" style="box-shadow: 0 20px 40px rgba(0,0,0,0.5); max-width: 420px; margin: 0 auto; position: relative; border-radius: var(--radius-xl); overflow: hidden;">
-                    <img src="{{ asset('assets/media/attorneys/adam-shapiro-real-client-hd.png') }}" alt="Adam L. Shapiro, Esq." class="champion-portrait-img" style="width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center top; display: block;">
-                    {{-- Dual Identity Hero Badge --}}
-                    <div style="position: absolute; bottom: 16px; right: 16px; background: rgba(11, 27, 61, 0.92); border: 1.5px solid rgba(214, 40, 40, 0.6); padding: 0.45rem 0.9rem; border-radius: 9999px; display: flex; align-items: center; gap: 0.6rem; backdrop-filter: blur(8px); box-shadow: 0 8px 24px rgba(0,0,0,0.6);">
-                        <img src="{{ asset('assets/media/branding/shapiro-badge-round.png') }}" alt="The Shapiro Shield" style="width: 28px; height: 28px; object-fit: contain; background: #ffffff; border-radius: 50%; padding: 2px;">
-                        <div style="text-align: left; line-height: 1.2;">
-                            <span style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; color: #ffffff; display: block; letter-spacing: 0.05em;">The Shapiro Shield</span>
-                            <span style="font-size: 0.65rem; color: #fca5a5; font-weight: 600;">Two Sides. One Mission.</span>
-                        </div>
+                <div style="display: flex; flex-direction: column; align-items: center; width: 100%;">
+                    <div class="hero-reel-mockup">
+                        <video src="{{ asset('assets/media/videos/shapiro-law-firm-reel.mp4') }}" controls autoplay muted loop playsinline preload="auto"></video>
                     </div>
                 </div>
                 <blockquote style="border-left: 4px solid var(--color-accent-red); margin: 1.5rem 0 0; font-style: italic; font-size: 1.05rem; color: #f1f5f9; line-height: 1.7; background: rgba(255,255,255,0.05); padding: 1.25rem 1.5rem; border-radius: 0 var(--radius-md) var(--radius-md) 0;">
@@ -495,7 +489,7 @@
                 </h3>
 
                 <p style="font-size: 1.0625rem; line-height: 1.8; color: #cbd5e1; margin-bottom: 2rem;">
-                    Shapiro Law Office isn’t just a business—it’s a sanctuary for the injured. We combine meticulous legal strategy with the relentless energy of a champion. When insurance giants try to crush you, we deploy the Shapiro Shield.
+                    Adam L. Shapiro &amp; Associates isn’t just a business—it’s a sanctuary for the injured. We combine meticulous legal strategy with the relentless energy of a champion. When insurance giants try to crush you, we deploy the Shapiro Shield.
                 </p>
 
                 <div class="btn-action-row">
@@ -661,7 +655,7 @@
                     <p class="ig-reel-caption">Essential steps to document the scene, preserve witness contacts, and avoid insurance traps.</p>
                     <div class="ig-reel-audio">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-                        <span>Original Audio &bull; Shapiro Law Office</span>
+                        <span>Original Audio &bull; Adam L. Shapiro &amp; Associates</span>
                     </div>
                 </div>
             </div>
@@ -700,7 +694,7 @@
                     <p class="ig-reel-caption">How pain and suffering, lost income, and long-term care are properly evaluated in New York courts.</p>
                     <div class="ig-reel-audio">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-                        <span>Original Audio &bull; Shapiro Law Office</span>
+                        <span>Original Audio &bull; Adam L. Shapiro &amp; Associates</span>
                     </div>
                 </div>
             </div>
@@ -739,7 +733,7 @@
                     <p class="ig-reel-caption">How we review police reports, interview witnesses, and assess liability with $0 upfront costs.</p>
                     <div class="ig-reel-audio">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-                        <span>Original Audio &bull; Shapiro Law Office</span>
+                        <span>Original Audio &bull; Adam L. Shapiro &amp; Associates</span>
                     </div>
                 </div>
             </div>
@@ -778,7 +772,7 @@
                     <p class="ig-reel-caption">Why insurance companies settle: we prepare every client file as if it will be argued before a jury.</p>
                     <div class="ig-reel-audio">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-                        <span>Original Audio &bull; Shapiro Law Office</span>
+                        <span>Original Audio &bull; Adam L. Shapiro &amp; Associates</span>
                     </div>
                 </div>
             </div>
@@ -817,7 +811,7 @@
                     <p class="ig-reel-caption">30+ years fighting passionately for injury victims across Manhattan, Brooklyn, Queens, Bronx, and Long Island.</p>
                     <div class="ig-reel-audio">
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-                        <span>Original Audio &bull; Shapiro Law Office</span>
+                        <span>Original Audio &bull; Adam L. Shapiro &amp; Associates</span>
                     </div>
                 </div>
             </div>
