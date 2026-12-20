@@ -61,7 +61,7 @@
                 <span class="section-subtitle">Our Firm Culture</span>
                 <h2 class="heading-lg">Why Join <span style="color: var(--color-accent-red);">The Hero?</span></h2>
                 <p>
-                    At Shapiro Law Office, we don't just practice law—we fight for justice. We are looking for relentless, disciplined, and passionate professionals who want to make a real difference in people's lives.
+                    At Adam L. Shapiro & Associates, we don't just practice law—we fight for justice. We are looking for relentless, disciplined, and passionate professionals who want to make a real difference in people's lives.
                 </p>
             </div>
 
