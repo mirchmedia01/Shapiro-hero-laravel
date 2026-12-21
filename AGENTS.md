@@ -1,3 +1,49 @@
+<!-- mirch-team-rules:v1 -->
+# Team rules (read first, apply to every person and every AI agent)
+
+Scope: consumer-facing website only. Never touch the Fast Track system or any API/CRM/platform repo from here.
+
+## Stay fresh
+- Run `git fetch --all` and `git pull --ff-only` before you start and again right before you push, so you always see the latest work.
+
+## Who may change what
+- **Abdullah**: owner and senior developer; reviews and approves.
+- **KB (Khushboo)**: full development access, no restraint on code, within the safety rules below.
+- **Vivek**: copy and content only: page text, headings, meta titles and descriptions, FAQ and blog content, image alt text, and image files used by that content. Content lives in content/lang JSON files or Blade copy. No code, routes, config, CSS or JS, `.env`, dependencies, migrations or deploy settings.
+
+## Safety rules (everyone, no exceptions)
+- No destructive actions: never `git push --force` or `--force-with-lease`, never rewrite pushed history (`reset --hard` on shared commits, rebase of pushed commits, `filter-branch`), never delete branches or tags, never bulk-delete files, never drop tables or run destructive migrations/seeders on production.
+- Never commit secrets, `.env` files, tokens or database connection strings (DSNs).
+- `main` deploys. Merging or pushing to `main` is allowed, but only for work you have tested locally (see Workflow) and are confident does not break anything.
+- Every time you merge or push to `main`, email marketing@mirchmedia.com (your agents may send it) with: repo, branch, commit hashes, and one line per change (which pages were affected).
+- Databases (for example Mongo, or SEO data in a SQL container) work through the app's existing configuration. Do not ask for, copy or print credentials. If you are blocked, contact Abdullah; he supplies access if truly needed. Avoid it.
+
+## Workflow (everyone, Vivek included)
+1. `git fetch --all && git pull --ff-only` on `main`.
+2. Branch: `git switch -c <short-descriptive-name>` (for example `copy-about-hours`). Work and commit on the branch.
+3. Spin the site up locally (see Local setup) and check every page you touched at phone and desktop widths.
+4. Only when it all works and you are confident nothing breaks: `git switch main && git pull --ff-only && git merge --no-ff <branch> && git push origin main`. If `main` moved, merge it into your branch, re-test, then merge.
+5. Email marketing@mirchmedia.com as described above.
+
+## Local setup (Docker)
+- Each site has a `Dockerfile` and a `.env.example`. Copy `.env.example` to `.env` (never commit `.env`), then:
+  `docker build -t site . && docker run --rm -p 8080:8080 -e PORT=8080 --env-file .env site`
+  and open http://localhost:8080.
+- Content-only changes (JSON, language files, Blade copy) show on a refresh when the repo folder is mounted: add `-v "$PWD":/var/www/html` (use the app path from the Dockerfile) if you want edits without rebuilding.
+- Real secrets and database access are not needed for copy work. If a page truly needs them, ask Abdullah.
+
+## Commits
+- One focused change per commit. The subject says what changed and where, in plain words (for example "About: fix trainer count to match the team list"). Add a body line for why when it is not obvious.
+- Do not commit screenshots, plots, logs, scratch files or throwaway test files.
+
+## Code and design
+- DRY, SOLID, clean architecture, clean code. Lean: the smallest implementation that does the job. No redundant copy, components or CSS; reuse what exists before adding anything.
+- Model every UI and flow state as a finite state machine: a closed list of named states or variants per component (an enum or an allowed-values list), with explicit transitions. No implicit variants, no stacked boolean flags that create hidden combinations.
+- Everything must be cohesive with the brand guidelines of the site: existing design tokens, type scale, spacing, buttons, cards and image shapes. Do not invent one-off styles or move away from the brand.
+<!-- /mirch-team-rules -->
+
+---
+
 <laravel-boost-guidelines>
 === foundation rules ===
 
