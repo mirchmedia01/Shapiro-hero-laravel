@@ -38,6 +38,12 @@
             <td style="padding: 8px; border: 1px solid #ddd; font-weight: bold; vertical-align: top;">Message:</td>
             <td style="padding: 8px; border: 1px solid #ddd;">{!! nl2br(e($submission->message)) !!}</td>
         </tr>
+        @if($source = implode(' / ', array_filter($submission->only(\App\Models\ContactSubmission::UTM_FIELDS))))
+        <tr>
+            <td style="padding: 8px; border: 1px solid #ddd; font-weight: bold;">Came From:</td>
+            <td style="padding: 8px; border: 1px solid #ddd;">{{ $source }}</td>
+        </tr>
+        @endif
         <tr>
             <td style="padding: 8px; border: 1px solid #ddd; font-weight: bold;">Submitted At:</td>
             <td style="padding: 8px; border: 1px solid #ddd;">{{ $submission->created_at->format('F j, Y, g:i a') }}</td>

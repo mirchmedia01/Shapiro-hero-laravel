@@ -9,6 +9,8 @@ class ContactSubmission extends Model
 {
     use HasFactory;
 
+    public const UTM_FIELDS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+
     protected $fillable = [
         'name',
         'phone',
@@ -18,6 +20,7 @@ class ContactSubmission extends Model
         'ip_address',
         'user_agent',
         'is_read',
+        ...self::UTM_FIELDS,
     ];
 
     protected $casts = [

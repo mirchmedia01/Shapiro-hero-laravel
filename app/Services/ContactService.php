@@ -5,6 +5,7 @@ namespace App\Services;
 use App\Mail\ContactSubmittedMail;
 use App\Models\ContactSubmission;
 use Illuminate\Http\Request;
+use Illuminate\Support\Arr;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Mail;
 
@@ -23,7 +24,18 @@ class ContactService
             'user_agent' => $request->userAgent(),
         ]);
 
-        // 2. Dispatch notification email if configured
+        // 2. Campaign source, saved separately so a problem here can never cost us the lead
+        try {
+            $utm = array_filter(Arr::only($data, ContactSubmission::UTM_FIELDS));
+            if ($utm) {
+                $submission->update(array_map(strip_tags(...), $utm));
+            }
+        } catch (\Throwable $e) {
+            Log::warning('Could not save UTM data: '.$e->getMessage());
+            $submission->refresh();
+        }
+
+        // 3. Dispatch notification email if configured
         try {
             $adminEmail = config('mail.from.address', 'contact@shapirothehero.com');
             if ($adminEmail && config('mail.default') !== 'log') {

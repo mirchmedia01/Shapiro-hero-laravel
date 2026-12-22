@@ -35,4 +35,9 @@ return [
         ],
     ],
 
+    // GA4 property "ShapirotheHero"; the measurement ID is public (it is printed in every page).
+    'ga' => [
+        'id' => env('GA_MEASUREMENT_ID', 'G-L36CE4GSB5'),
+    ],
+
 ];

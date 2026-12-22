@@ -58,6 +58,11 @@
             <input type="text" name="website_hp" id="{{ $id }}-website-hp" autocomplete="off" tabindex="-1">
         </div>
 
+        {{-- Campaign source, filled by assets/js/tracking.js --}}
+        @foreach(\App\Models\ContactSubmission::UTM_FIELDS as $utmField)
+            <input type="hidden" name="{{ $utmField }}" value="{{ old($utmField) }}">
+        @endforeach
+
         <div class="contact-form-fields">
             {{-- Row 1: Full Name and Phone Number --}}
             <div class="form-grid-2col">

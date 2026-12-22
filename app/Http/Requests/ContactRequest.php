@@ -2,6 +2,7 @@
 
 namespace App\Http\Requests;
 
+use App\Models\ContactSubmission;
 use Illuminate\Foundation\Http\FormRequest;
 
 class ContactRequest extends FormRequest
@@ -21,6 +22,7 @@ class ContactRequest extends FormRequest
             'case_type' => ['nullable', 'string', 'max:100'],
             // Honeypot field - should remain empty
             'website_hp' => ['nullable', 'max:0'],
+            ...array_fill_keys(ContactSubmission::UTM_FIELDS, ['nullable', 'string', 'max:255']),
         ];
     }
 

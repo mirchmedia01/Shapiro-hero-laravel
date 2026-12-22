@@ -165,6 +165,25 @@ class SiteTest extends TestCase
         ]);
     }
 
+    public function test_contact_form_saves_the_campaign_source_and_marks_the_lead(): void
+    {
+        $this->followingRedirects()->post('/contact-us', [
+            'name' => 'Utm Test',
+            'phone' => '970-555-0123',
+            'message' => 'Found you through an ad.',
+            'utm_source' => 'google',
+            'utm_campaign' => 'pi_ads',
+        ])->assertSee('data-lead-saved', false);
+
+        $this->assertDatabaseHas('contact_submissions', ['name' => 'Utm Test', 'utm_source' => 'google', 'utm_campaign' => 'pi_ads', 'utm_term' => null]);
+    }
+
+    public function test_google_tag_loads_on_the_live_host_only(): void
+    {
+        $this->get('https://www.shapirothehero.com/')->assertSee('gtag/js?id=G-L36CE4GSB5', false)->assertDontSee('data-lead-saved', false);
+        $this->get('http://localhost/')->assertDontSee('googletagmanager', false)->assertSee('assets/js/tracking.js', false);
+    }
+
     public function test_contact_form_honeypot_rejects_bots(): void
     {
         $payload = [

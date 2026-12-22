@@ -33,6 +33,7 @@ class ContactController extends Controller
 
         return redirect()
             ->route('contact')
+            ->with('lead_saved', true)
             ->with('success', 'Thank you! Your case evaluation request has been submitted successfully. An attorney will contact you shortly.');
     }
 }

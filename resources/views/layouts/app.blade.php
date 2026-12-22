@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     
+    @include('partials.analytics')
+
     {{-- SEO Standards --}}
     @include('partials.seo')
 
@@ -87,6 +89,7 @@
         }
     </script>
 
+    <script defer src="{{ asset('assets/js/tracking.js') }}?v={{ filemtime(public_path('assets/js/tracking.js')) }}"></script>
     @stack('scripts')
 </body>
 </html>

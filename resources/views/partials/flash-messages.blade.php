@@ -1,5 +1,5 @@
 @if(session('success'))
-<div style="background-color: #d1fae5; border-left: 5px solid #10b981; color: #065f46; padding: 16px 24px; margin: 20px auto; max-width: 1200px; border-radius: 8px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); font-family: var(--font-body);">
+<div @if(session('lead_saved')) data-lead-saved @endif style="background-color: #d1fae5; border-left: 5px solid #10b981; color: #065f46; padding: 16px 24px; margin: 20px auto; max-width: 1200px; border-radius: 8px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); font-family: var(--font-body);">
     <div style="display: flex; align-items: center; justify-content: space-between;">
         <div style="display: flex; align-items: center; gap: 12px;">
             <svg style="width: 24px; height: 24px; color: #10b981; flex-shrink: 0;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
