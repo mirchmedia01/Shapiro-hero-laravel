@@ -146,7 +146,7 @@
                 <a href="{{ route('attorney-advertising') }}" style="color: #64748b; hover:color: #ffffff;">Attorney Advertising</a>
             </div>
             <div>
-                Designed by <a href="https://mirchmedia.com/" target="_blank" rel="noopener noreferrer" style="color: #94a3b8; font-weight: 600;">Mirchmedia</a>
+                Made with love by <a href="https://www.mirchmedia.com" target="_blank" rel="noopener" style="color: #94a3b8; font-weight: 600;">Mirch Media</a>
             </div>
         </div>
     </div>
